@@ -39,7 +39,7 @@ topic_v2:
     internal-label: Behavioral data
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 614a234f8db9783dacaf9d2f3c21a5afd5ea02ef
+source-git-commit: a46dfefa38e5c4d7f4daa51871b4de75bf5304e1
 workflow-type: tm+mt
 source-wordcount: '1189'
 ht-degree: 14%
@@ -181,4 +181,4 @@ Adobe Adobe Analyticsを導入する際は、次の点に重点を置いて徹�
 
 ## 推奨されるアップグレード手順に従います
 
-アップグレード プロセスを開始する準備ができたら、[推奨されるアップグレード手順](/help/getting-started/cja-upgrade/cja-upgrade-recommendations.md#recommended-upgrade-steps-for-most-organizations)またはCustomer Journey Analytics アップグレード ガイドの動的に生成されるアップグレード手順に従ってください。 Customer Journey Analytics からガイドにアクセスするには、「**[!UICONTROL Workspace]**」タブを選択し、左側のパネルで「**[!UICONTROL Customer Journey Analytics にアップグレード]**」を選択します。 画面の指示に従います。
+アップグレード プロセスを開始する準備ができたら、[推奨されるアップグレード手順](/help/getting-started/cja-upgrade/cja-upgrade-recommendations.md#upgrade-process)またはCustomer Journey Analytics アップグレード ガイドの動的に生成されるアップグレード手順に従ってください。 Customer Journey Analytics からガイドにアクセスするには、「**[!UICONTROL Workspace]**」タブを選択し、左側のパネルで「**[!UICONTROL Customer Journey Analytics にアップグレード]**」を選択します。 画面の指示に従います。

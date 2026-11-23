@@ -45,14 +45,14 @@ topic_v2:
     internal-label: Data collection
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 06501e010875aa3838948e7b977f85b508f66299
+source-git-commit: a46dfefa38e5c4d7f4daa51871b4de75bf5304e1
 workflow-type: tm+mt
-source-wordcount: '3365'
-ht-degree: 90%
+source-wordcount: '3941'
+ht-degree: 73%
 ---
 # Adobe Analytics から Customer Journey Analytics へのアップグレード
 
-Adobe Analytics から Customer Journey Analytics にアップグレードする際は、[推奨されるアップグレード手順](#recommended-upgrade-steps-for-most-organizations)に従ってください。 または、組織の一意の状況に合わせて[アップグレード手順を動的に生成](#dynamically-generate-upgrade-steps-for-your-organization)することもできます。
+Adobe Analytics から Customer Journey Analytics にアップグレードする際は、[推奨されるアップグレード手順](#upgrade-process)に従ってください。 または、組織の一意の状況に合わせて[アップグレード手順を動的に生成](#dynamically-generate-upgrade-steps-for-your-organization)することもできます。
 
 ## ほとんどの組織に推奨されるアップグレード手順 {#upgrade-process}
 
@@ -62,7 +62,7 @@ Experience Platform Web SDK を使用して十分な履歴データを取得し�
 
 >[!NOTE]
 >
->この節で説明するアップグレード手順が組織にとって実用的でない場合は、Customer Journey Analytics アップグレードガイドを使用して、組織の一意の状況に合わせて調整されたアップグレード手順を動的に生成します。 （Customer Journey Analytics からガイドにアクセスするには、「**[!UICONTROL Workspace]**」タブを選択し、左側のパネルで「**[!UICONTROL Customer Journey Analytics にアップグレード]**」を選択します。 画面の指示に従ってください。）
+>この節で説明するアップグレード手順が組織にとって実用的でない場合は、組織の固有の状況に合わせてカスタマイズされたアップグレード手順[動的に生成できます](#dynamically-generate-upgrade-steps-for-your-organization)。
 
 ### 高レベルの推奨アップグレードプロセス {#high-level-upgade-process}
 
@@ -161,7 +161,13 @@ Experience Platform Web SDK を使用して十分な履歴データを取得し�
 
    +++
 
-1. [Web SDK 実装がデータセットにデータを送信していることを検証します](/help/getting-started/cja-upgrade/cja-upgrade-dataset-ingestion.md){target="_blank"}。
+1. Web SDKの実装がデータセットにデータを送信しており、データが正しいことを確認します。
+
+   1. [Experience Platform UI](/help/getting-started/cja-upgrade/cja-upgrade-dataset-ingestion.md){target="_blank"}でデータセットの取り込みを監視して、バッチがデータセットに正常に取り込まれることを確認します。
+
+   1. データセットの値が期待どおりであることを確認します。 Experience Platform UI[&#128279;](https://experienceleague.adobe.com/ja/docs/experience-platform/catalog/datasets/user-guide#preview){target="_blank"}でデータセットを プレビューするか、Adobe CX Enterprise Coworkerにアクセスできる場合は、[Experience Platform データをCoworker](https://experienceleague.adobe.com/ja/docs/coworker/content/chat/use-cases/data-insights/intelligent-implementation-and-administration/data-validation-aep){target="_blank"}と検証して、最近のデータのサンプルでnull値と値が想定されたフォーマットに一致しないかどうかを確認できます。
+
+   1. （条件付き）ストリーミングメディアデータを含める場合は、メディアセッションがデータセットに到達していることを確認します。 [&#x200B; ストリーミングメディアイベント用のデータセットを確認するか、](https://experienceleague.adobe.com/ja/docs/media-analytics/using/implementation/edge/reporting-schema#validate-your-implementation){target="_blank"}Coworkerにアクセスできる場合は、[Coworker](https://experienceleague.adobe.com/ja/docs/coworker/content/chat/use-cases/data-insights/intelligent-implementation-and-administration/streaming-media-validation){target="_blank"}でストリーミングメディアの実装を検証して、データストリーム、スキーマ、データセット設定および最近のメディアセッションを確認できます。
 
 1. [Customer Journey Analytics で接続を作成します](/help/getting-started/cja-upgrade/cja-upgrade-connection.md){target="_blank"}。
 
@@ -171,7 +177,9 @@ Experience Platform Web SDK を使用して十分な履歴データを取得し�
 
 1. [Customer Journey Analytics でデータビューを作成します](/help/getting-started/cja-upgrade/cja-upgrade-dataview.md){target="_blank"}。
 
-1. [Customer Journey Analytics でデータビューへのデータのフローを検証します](/help/getting-started/cja-upgrade/cja-upgrade-validate.md){target="_blank"}。
+1. Customer Journey Analyticsのデータビューにデータが流れ込んでいることを検証します。
+
+   [Customer Journey Analytics](/help/getting-started/cja-upgrade/cja-upgrade-validate.md){target="_blank"}で接続の詳細を確認するか、Coworkerにアクセスできる場合は、[Coworker](https://experienceleague.adobe.com/ja/docs/coworker/content/chat/use-cases/data-insights/intelligent-implementation-and-administration/validate-dataset-quality-for-cja){target="_blank"}でCustomer Journey Analytics データを検証して、どのデータセットが接続とデータビューにフィードしているかを確認し、その中のデータの品質を確認できます。
 
 1. Adobe Analytics 環境では、[Analytics インベントリを使用](https://experienceleague.adobe.com/ja/docs/analytics/admin/admin-tools/analytics-inventory){target="_blank"}して、プロジェクトとコンポーネント、レポートスイート、ユーザーの数など、Adobe Analytics 環境の包括的な概要を確認します。
 
@@ -187,7 +195,11 @@ Experience Platform Web SDK を使用して十分な履歴データを取得し�
 
    派生フィールドの[マーケティングチャネル機能テンプレート](/help/data-views/derived-fields/derived-fields.md#marketing-channels){target="_blank"}を使用して、マーケティングチャネルの派生フィールドをすばやく作成します。
 
-1. [Adobe Analyticsのデータを、古い実装のデータと新しい実装のデータをCustomer Journey Analyticsのデータと比較して](https://experienceleague.adobe.com/ja/docs/coworker/content/chat/use-cases/data-insights/data-validation-aa-cja)し、違いとその理由を理解していることを確認します。
+1. Adobe Analyticsのデータを、従来の導入から新しい導入のCustomer Journey Analyticsのデータと比較し、違いとその理由を把握する必要があります。
+
+   製品の両方で同じレポートをAnalysis Workspaceで作成し、主要な指標とディメンションを比較するか、Coworkerにアクセスできる場合は、[Coworker](https://experienceleague.adobe.com/ja/docs/coworker/content/chat/use-cases/data-insights/intelligent-implementation-and-administration/data-validation-aa-cja){target="_blank"}でデータを検証して、レポートスイートをデータビューと比較し、違いの原因を特定できます。
+
+   データが異なる理由について詳しくは、[Adobe AnalyticsとCustomer Journey Analyticsのデータ処理の比較](/help/getting-started/aa-vs-cja/data-processing-comparisons.md){target="_blank"}を参照してください。
 
 1. Analytics ソースコネクタを使用して、Adobe Analytics から履歴データを取り込みます。
 
@@ -225,9 +237,29 @@ Experience Platform Web SDK を使用して十分な履歴データを取得し�
 
 ## 組織に合わせたアップグレード手順を動的に生成する
 
-タイムラインやリソースの制約などのいくつかの要因によっては、[推奨されるアップグレード手順について](#recommended-upgrade-steps-for-most-organizations)で説明されている推奨されるアップグレード手順が組織にとって実用的ではない可能性があります。 この場合、組織の一意の状況に合わせてアップグレード手順を動的に生成できます。 これらの手順を生成するプロセスは、既に Customer Journey Analytics へのアクセス権を持っているかどうかによって異なります。
+タイムラインやリソースの制約など、いくつかの要因に応じて、[ほとんどの組織に推奨されるアップグレード手順](#upgrade-process)で説明されている推奨アップグレード手順は、組織にとって実用的ではない可能性があります。 この場合、組織の一意の状況に合わせてアップグレード手順を動的に生成できます。
 
-### Customer Journey Analytics へのアクセス権を持っているお客様の場合
+次の各メソッドは、同じカスタムアップグレード手順を生成します。 ステップを完了するにつれて、どの程度のサポートを受けられるかが異なります。
+
+* **Coworker （最も単純）:**&#x200B;実装に関する質問に回答し、Coworkerがアップグレード手順を生成します。 また、各ステップをガイドし、進捗状況を追跡できます。
+
+* **Customer Journey Analyticsのアップグレードガイド：**&#x200B;導入に関する質問に答えると、Customer Journey Analyticsがアップグレード手順を生成します。 あなたは自分で各ステップを追跡します。
+
+* **お客様のAdobe Account Team:** CoworkerまたはCustomer Journey Analyticsにアクセスできない場合は、Adobe Account Teamがアップグレードガイドを通じてアップグレード手順をお送りします。
+
+### Coworkerを使用してアップグレード手順を生成
+
+Coworkerにアクセスできる場合は、これを使用してアップグレード手順を動的に生成できます。
+
+1. Coworkerで、新しいチャットを開始し、Coworkerに対して、Adobe AnalyticsからCustomer Journey Analyticsへのアップグレード計画を支援するよう依頼します。 詳しくは、[同僚との実装の計画](https://experienceleague.adobe.com/ja/docs/coworker/content/chat/use-cases/data-insights/intelligent-implementation-and-administration/implementation-guide#adobe-analytics-to-customer-journey-analytics-upgrade){target="_blank"}を参照してください。
+
+   環境と目標について従業員から質問を受け、その結果、企業固有のアップグレードプランを作成します。 プランは、各ステップの所有者、労力の見積もり、依存関係などを含むインタラクティブなチェックリストとして利用できます。 プランをCSV、Jira、Workfront、またはMarkdown ファイルとしてダウンロードすることもできます。
+
+1. プランの手順に従って、Customer Journey Analyticsにアップグレードします。
+
+   各ステップの進捗状況を追跡するには、計画を同僚プロジェクトに変える必要があります。 詳しくは、[同僚プロジェクトを使用した実装チェックリストの生成](https://experienceleague.adobe.com/ja/docs/coworker/content/chat/use-cases/data-insights/intelligent-implementation-and-administration/intelligent-checklist){target="_blank"}を参照してください。
+
+### Customer Journey Analyticsのアップグレードガイドを使用して、アップグレード手順を生成する
 
 組織の一意の状況に合わせてアップグレード手順を動的に生成するには：
 
@@ -239,7 +271,7 @@ Experience Platform Web SDK を使用して十分な履歴データを取得し�
 
 1. 生成された段階的な手順に従って、Customer Journey Analytics にアップグレードします。
 
-### Customer Journey Analytics へのアクセス権をまだ持っていないお客様の場合
+### Adobe アカウントチームと連携して、アップグレード手順を生成します
 
 組織の独自の状況に応じてアップグレード手順を動的に生成するには：
 

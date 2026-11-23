@@ -55,10 +55,10 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 930ce593b744f0afc0e97dda1acf48e009e9e30a
+source-git-commit: a46dfefa38e5c4d7f4daa51871b4de75bf5304e1
 workflow-type: tm+mt
-source-wordcount: '7485'
-ht-degree: 92%
+source-wordcount: '7516'
+ht-degree: 91%
 ---
 
 # Customer Journey Analytics - ドキュメントのアップデート
@@ -70,6 +70,7 @@ Customer Journey Analytics ドキュメントには、初回リリース以降�
 | 機能 | 説明 |
 |---|---|
 | **2026年11月** | |
+| Customer Journey Analyticsにアップグレードする際にCoworkerを使用する | アップグレード手順の生成やデータの検証など、新しいAdobe CX Enterprise Coworker機能へのリンクを含む[Adobe AnalyticsからCustomer Journey Analytics](/help/getting-started/cja-upgrade/cja-upgrade-recommendations.md)へのアップグレードを更新しました。 |
 | 指標の重複排除の範囲 | [指標の重複排除スコープがPerson](/help/data-views/component-settings/metric-deduplication.md)に設定された際に適用された注意を削除しました。この際、指標は完全な暦月で評価されたと記載されていました。 重複排除スコープが「個人」に設定されている指標の場合、重複排除は、選択したレポートウィンドウ内でのみ適用されるようになりました。 |
 | **2026年10月** | |
 | データビューのガードレール | 組織のデータビューの最大数（2,000から5,000まで）の[guadrail](/help/technotes/guardrails.md)を更新しました。 |
@@ -162,7 +163,7 @@ Customer Journey Analytics ドキュメントには、初回リリース以降�
 | **2025年3月** | |
 | Quantum Metric のユースケース | [量子指標](/help/use-cases/third-party/quantum-metric/qm-overview.md)からデータを収集するためのユースケースを追加しました。 |
 | 製品使用状況テンプレート | 新しい Workspace テンプレートを使用すると、組織内で Customer Journey Analytics がどのように利用されているかを表示できます。 [学習を増やす](https://experienceleague.adobe.com/ja/docs/analytics-platform/using/cja-workspace/templates/use-templates)。 |
-| Customer Journey Analytics アップグレードガイド | Adobe Analytics から Customer Journey Analytics にアップグレードするためのステップバイステップガイドを生成できます。 カスタムガイドの生成を開始するには、[!DNL Customer Journey Analytics] にログインし、「**[!UICONTROL ワークスペース]**」タブで「**[!UICONTROL Customer Journey Analytics にアップグレード]**」を選択します。 [詳細情報](https://experienceleague.adobe.com/ja/docs/analytics-platform/using/compare-aa-cja/upgrade-to-cja/cja-upgrade-recommendations#recommended-upgrade-steps-for-most-organizations) |
+| Customer Journey Analytics アップグレードガイド | Adobe Analytics から Customer Journey Analytics にアップグレードするためのステップバイステップガイドを生成できます。 カスタムガイドの生成を開始するには、[!DNL Customer Journey Analytics] にログインし、「**[!UICONTROL ワークスペース]**」タブで「**[!UICONTROL Customer Journey Analytics にアップグレード]**」を選択します。 [詳細情報](https://experienceleague.adobe.com/ja/docs/analytics-platform/using/compare-aa-cja/upgrade-to-cja/cja-upgrade-recommendations#upgrade-process) |
 | 数値ディメンションの「値なし」行項目の更新 | 数値ディメンションの場合、この更新により、セグメントで「値なし」ディメンション項目を使用して「値なし」行項目に関するレポートで分類を実行できます。 [詳細情報](https://experienceleague.adobe.com/ja/docs/analytics-platform/using/cja-dataviews/component-settings/no-value-options#numeric) |
 | メディアコレクション：新しいメディアレポート XDM 用のアドビソースコネクタの更新 | Analytics ソースコネクタは、Adobe Analytics のストリーミングメディアデータを、Web SDK で使用される同じフィールドに自動的にマッピングします。 以前は、データは古い場所と新しい場所の両方にマッピングされていましたが、今後は新しい場所のみが使用されます。 [詳細情報](https://experienceleague.adobe.com/ja/docs/analytics/implementation/aep-edge/xdm-var-mapping) |
 | **2025年2月** |  |

@@ -1,5 +1,5 @@
 ---
-source-git-commit: 06501e010875aa3838948e7b977f85b508f66299
+source-git-commit: a46dfefa38e5c4d7f4daa51871b4de75bf5304e1
 workflow-type: tm+mt
 source-wordcount: '5607'
 ht-degree: 95%
@@ -206,7 +206,7 @@ Customer Journey Analytics の様々なビジュアライゼーションは、�
 
 ## アップグレードチェックリストの最終手順 {#upgrade-final-step}
 
-1. 引き続き『Customer Journey Analytics アップグレードガイド』の [推奨されるアップグレード手順](/help/getting-started/cja-upgrade/cja-upgrade-recommendations.md#recommended-upgrade-steps-for-most-organizations)または動的に生成されるアップグレード手順に従います。 Customer Journey Analytics からガイドにアクセスするには、「**[!UICONTROL Workspace]**」タブを選択し、左側のパネルで「**[!UICONTROL Customer Journey Analytics にアップグレード]**」を選択します。 画面の指示に従います。
+1. 引き続き『Customer Journey Analytics アップグレードガイド』の [推奨されるアップグレード手順](/help/getting-started/cja-upgrade/cja-upgrade-recommendations.md#upgrade-process)または動的に生成されるアップグレード手順に従います。 Customer Journey Analytics からガイドにアクセスするには、「**[!UICONTROL Workspace]**」タブを選択し、左側のパネルで「**[!UICONTROL Customer Journey Analytics にアップグレード]**」を選択します。 画面の指示に従います。
 
 
 ## Content Analytics ドキュメント（ドラフト） {#draft-aca}
