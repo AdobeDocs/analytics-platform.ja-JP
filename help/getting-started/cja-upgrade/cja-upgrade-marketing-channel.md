@@ -27,7 +27,7 @@ role_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: 1f480cda20e0b2d54dd42b909bfa8bf8a2bc0c95
+source-git-commit: da6fd038a1ec8a662550b5c31382e18dca18a9c3
 workflow-type: tm+mt
 source-wordcount: '397'
 ht-degree: 57%
@@ -72,11 +72,11 @@ Customer Journey AnalyticsのマーケティングチャネルをExperience Plat
 
 {{upgrade-final-step}}
 
-&#x200B;# Adobe Adobe AnalyticsとCustomer Journey Analyticsのマーケティングチャネルの違い
+## Adobe Adobe AnalyticsとCustomer Journey Analyticsのマーケティングチャネルの違い
 
 派生フィールドは、Adobe Analyticsのマーケティングチャネルに対して同様のルールベースの処理ロジックを提供しますが、2つのプラットフォーム間のアーキテクチャの違いにより、2つのプラットフォーム間で結果が異なる場合があります。
 
-* [&#x200B; ラストタッチチャネルの上書き](https://experienceleague.adobe.com/ja/docs/analytics/admin/admin-tools/manage-report-suites/edit-report-suite/marketing-channels/c-channels#override-best-practices)設定は、Adobe Analyticsでのみサポートされています
+* [ ラストタッチチャネルの上書き](https://experienceleague.adobe.com/en/docs/analytics/admin/admin-tools/manage-report-suites/edit-report-suite/marketing-channels/c-channels#override-best-practices)設定は、Adobe Analyticsでのみサポートされています
 
-* [&#x200B; マーケティングチャネルの有効期限](https://experienceleague.adobe.com/ja/docs/analytics/admin/admin-tools/manage-report-suites/edit-report-suite/marketing-channels/visitor-engagement)は、非アクティブな期間の後に開始されますが、Customer Journey Analyticsの永続性の有効期限は、値のインスタンス化に基づきます。
+* [ マーケティングチャネルの有効期限](https://experienceleague.adobe.com/en/docs/analytics/admin/admin-tools/manage-report-suites/edit-report-suite/marketing-channels/visitor-engagement)は、非アクティブな期間の後に開始されますが、Customer Journey Analyticsの永続性の有効期限は、値のインスタンス化に基づきます。
 

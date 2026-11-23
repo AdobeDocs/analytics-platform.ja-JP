@@ -39,14 +39,14 @@ topic_v2:
     internal-label: Behavioral data
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 614a234f8db9783dacaf9d2f3c21a5afd5ea02ef
+source-git-commit: a46dfefa38e5c4d7f4daa51871b4de75bf5304e1
 workflow-type: tm+mt
 source-wordcount: '1189'
 ht-degree: 14%
 ---
 # 組織が Customer Journey Analytics にアップグレードするための準備
 
-アップグレードを成功させる一環として、（[Adobe AnalyticsからCustomer Journey Analyticsへのアップグレード &#x200B;](/help/getting-started/cja-upgrade/cja-upgrade-recommendations.md)で説明しているように）特定の運用上の考慮事項に焦点を当てて組織を準備します。 組織を準備するには、次のことをお勧めします。
+アップグレードを成功させる一環として、（[Adobe AnalyticsからCustomer Journey Analyticsへのアップグレード ](/help/getting-started/cja-upgrade/cja-upgrade-recommendations.md)で説明しているように）特定の運用上の考慮事項に焦点を当てて組織を準備します。 組織を準備するには、次のことをお勧めします。
 
 * 主要な関係者からの同意と調整の獲得
 
@@ -173,7 +173,7 @@ Adobe Adobe Analyticsを導入する際は、次の点に重点を置いて徹�
 
   * [Customer Journey Analytics チュートリアル](https://experienceleague.adobe.com/ja/docs/customer-journey-analytics-learn/tutorials/overview)
 
-  * [Customer Journey Analytics とは](https://experienceleague.adobe.com/ja/docs/customer-journey-analytics-learn/tutorials/cja-basics/what-is-customer-journey-analytics)
+  * [Customer Journey Analytics とは](https://experienceleague.adobe.com/en/docs/customer-journey-analytics-learn/tutorials/cja-basics/what-is-customer-journey-analytics)
 
   * [Customer Journey Analytics の概要](https://experienceleague.adobe.com/ja/docs/customer-journey-analytics-learn/tutorials/cja-basics/understanding-customer-journey-analytics)
 
@@ -181,4 +181,4 @@ Adobe Adobe Analyticsを導入する際は、次の点に重点を置いて徹�
 
 ## 推奨されるアップグレード手順に従います
 
-アップグレード プロセスを開始する準備ができたら、[推奨されるアップグレード手順](/help/getting-started/cja-upgrade/cja-upgrade-recommendations.md#recommended-upgrade-steps-for-most-organizations)またはCustomer Journey Analytics アップグレード ガイドの動的に生成されるアップグレード手順に従ってください。 Customer Journey Analytics からガイドにアクセスするには、「**[!UICONTROL Workspace]**」タブを選択し、左側のパネルで「**[!UICONTROL Customer Journey Analytics にアップグレード]**」を選択します。 画面の指示に従います。
+アップグレード プロセスを開始する準備ができたら、[推奨されるアップグレード手順](/help/getting-started/cja-upgrade/cja-upgrade-recommendations.md#upgrade-process)またはCustomer Journey Analytics アップグレード ガイドの動的に生成されるアップグレード手順に従ってください。 Customer Journey Analytics からガイドにアクセスするには、「**[!UICONTROL Workspace]**」タブを選択し、左側のパネルで「**[!UICONTROL Customer Journey Analytics にアップグレード]**」を選択します。 画面の指示に従います。
