@@ -165,9 +165,9 @@ Experience Platform Web SDK を使用して十分な履歴データを取得し�
 
    1. [Experience Platform UI](/help/getting-started/cja-upgrade/cja-upgrade-dataset-ingestion.md){target="_blank"}でデータセットの取り込みを監視して、バッチがデータセットに正常に取り込まれることを確認します。
 
-   1. データセットの値が期待どおりであることを確認します。 Experience Platform UI[&#128279;](https://experienceleague.adobe.com/ja/docs/experience-platform/catalog/datasets/user-guide#preview){target="_blank"}でデータセットを プレビューするか、Adobe CX Enterprise Coworkerにアクセスできる場合は、[Experience Platform データをCoworker](https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/data-insights/intelligent-implementation-and-administration/data-validation-aep){target="_blank"}と検証して、最近のデータのサンプルでnull値と値が想定されたフォーマットに一致しないかどうかを確認できます。
+   1. データセットの値が期待どおりであることを確認します。 Experience Platform UI[&#128279;](https://experienceleague.adobe.com/ja/docs/experience-platform/catalog/datasets/user-guide#preview){target="_blank"}でデータセットを プレビューするか、Adobe CX Enterprise Coworkerにアクセスできる場合は、[Experience Platform データをCoworker](https://experienceleague.adobe.com/ja/docs/coworker/content/chat/use-cases/data-insights/intelligent-implementation-and-administration/data-validation-aep){target="_blank"}と検証して、最近のデータのサンプルでnull値と値が想定されたフォーマットに一致しないかどうかを確認できます。
 
-   1. （条件付き）ストリーミングメディアデータを含める場合は、メディアセッションがデータセットに到達していることを確認します。 [&#x200B; ストリーミングメディアイベント用のデータセットを確認するか、](https://experienceleague.adobe.com/en/docs/media-analytics/using/implementation/edge/reporting-schema#validate-your-implementation){target="_blank"}Coworkerにアクセスできる場合は、[Coworker](https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/data-insights/intelligent-implementation-and-administration/streaming-media-validation){target="_blank"}でストリーミングメディアの実装を検証して、データストリーム、スキーマ、データセット設定および最近のメディアセッションを確認できます。
+   1. （条件付き）ストリーミングメディアデータを含める場合は、メディアセッションがデータセットに到達していることを確認します。 [&#x200B; ストリーミングメディアイベント用のデータセットを確認するか、](https://experienceleague.adobe.com/ja/docs/media-analytics/using/implementation/edge/reporting-schema#validate-your-implementation){target="_blank"}Coworkerにアクセスできる場合は、[Coworker](https://experienceleague.adobe.com/ja/docs/coworker/content/chat/use-cases/data-insights/intelligent-implementation-and-administration/streaming-media-validation){target="_blank"}でストリーミングメディアの実装を検証して、データストリーム、スキーマ、データセット設定および最近のメディアセッションを確認できます。
 
 1. [Customer Journey Analytics で接続を作成します](/help/getting-started/cja-upgrade/cja-upgrade-connection.md){target="_blank"}。
 
@@ -179,7 +179,7 @@ Experience Platform Web SDK を使用して十分な履歴データを取得し�
 
 1. Customer Journey Analyticsのデータビューにデータが流れ込んでいることを検証します。
 
-   [Customer Journey Analytics](/help/getting-started/cja-upgrade/cja-upgrade-validate.md){target="_blank"}で接続の詳細を確認するか、Coworkerにアクセスできる場合は、[Coworker](https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/data-insights/intelligent-implementation-and-administration/validate-dataset-quality-for-cja){target="_blank"}でCustomer Journey Analytics データを検証して、どのデータセットが接続とデータビューにフィードしているかを確認し、その中のデータの品質を確認できます。
+   [Customer Journey Analytics](/help/getting-started/cja-upgrade/cja-upgrade-validate.md){target="_blank"}で接続の詳細を確認するか、Coworkerにアクセスできる場合は、[Coworker](https://experienceleague.adobe.com/ja/docs/coworker/content/chat/use-cases/data-insights/intelligent-implementation-and-administration/validate-dataset-quality-for-cja){target="_blank"}でCustomer Journey Analytics データを検証して、どのデータセットが接続とデータビューにフィードしているかを確認し、その中のデータの品質を確認できます。
 
 1. Adobe Analytics 環境では、[Analytics インベントリを使用](https://experienceleague.adobe.com/ja/docs/analytics/admin/admin-tools/analytics-inventory){target="_blank"}して、プロジェクトとコンポーネント、レポートスイート、ユーザーの数など、Adobe Analytics 環境の包括的な概要を確認します。
 
@@ -197,7 +197,7 @@ Experience Platform Web SDK を使用して十分な履歴データを取得し�
 
 1. Adobe Analyticsのデータを、従来の導入から新しい導入のCustomer Journey Analyticsのデータと比較し、違いとその理由を把握する必要があります。
 
-   製品の両方で同じレポートをAnalysis Workspaceで作成し、主要な指標とディメンションを比較するか、Coworkerにアクセスできる場合は、[Coworker](https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/data-insights/intelligent-implementation-and-administration/data-validation-aa-cja){target="_blank"}でデータを検証して、レポートスイートをデータビューと比較し、違いの原因を特定できます。
+   製品の両方で同じレポートをAnalysis Workspaceで作成し、主要な指標とディメンションを比較するか、Coworkerにアクセスできる場合は、[Coworker](https://experienceleague.adobe.com/ja/docs/coworker/content/chat/use-cases/data-insights/intelligent-implementation-and-administration/data-validation-aa-cja){target="_blank"}でデータを検証して、レポートスイートをデータビューと比較し、違いの原因を特定できます。
 
    データが異なる理由について詳しくは、[Adobe AnalyticsとCustomer Journey Analyticsのデータ処理の比較](/help/getting-started/aa-vs-cja/data-processing-comparisons.md){target="_blank"}を参照してください。
 
@@ -251,13 +251,13 @@ Experience Platform Web SDK を使用して十分な履歴データを取得し�
 
 Coworkerにアクセスできる場合は、これを使用してアップグレード手順を動的に生成できます。
 
-1. Coworkerで、新しいチャットを開始し、Coworkerに対して、Adobe AnalyticsからCustomer Journey Analyticsへのアップグレード計画を支援するよう依頼します。 詳しくは、[同僚との実装の計画](https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/data-insights/intelligent-implementation-and-administration/implementation-guide#adobe-analytics-to-customer-journey-analytics-upgrade){target="_blank"}を参照してください。
+1. Coworkerで、新しいチャットを開始し、Coworkerに対して、Adobe AnalyticsからCustomer Journey Analyticsへのアップグレード計画を支援するよう依頼します。 詳しくは、[同僚との実装の計画](https://experienceleague.adobe.com/ja/docs/coworker/content/chat/use-cases/data-insights/intelligent-implementation-and-administration/implementation-guide#adobe-analytics-to-customer-journey-analytics-upgrade){target="_blank"}を参照してください。
 
    環境と目標について従業員から質問を受け、その結果、企業固有のアップグレードプランを作成します。 プランは、各ステップの所有者、労力の見積もり、依存関係などを含むインタラクティブなチェックリストとして利用できます。 プランをCSV、Jira、Workfront、またはMarkdown ファイルとしてダウンロードすることもできます。
 
 1. プランの手順に従って、Customer Journey Analyticsにアップグレードします。
 
-   各ステップの進捗状況を追跡するには、計画を同僚プロジェクトに変える必要があります。 詳しくは、[同僚プロジェクトを使用した実装チェックリストの生成](https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/data-insights/intelligent-implementation-and-administration/intelligent-checklist){target="_blank"}を参照してください。
+   各ステップの進捗状況を追跡するには、計画を同僚プロジェクトに変える必要があります。 詳しくは、[同僚プロジェクトを使用した実装チェックリストの生成](https://experienceleague.adobe.com/ja/docs/coworker/content/chat/use-cases/data-insights/intelligent-implementation-and-administration/intelligent-checklist){target="_blank"}を参照してください。
 
 ### Customer Journey Analyticsのアップグレードガイドを使用して、アップグレード手順を生成する
 
