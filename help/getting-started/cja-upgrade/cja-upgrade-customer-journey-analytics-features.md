@@ -36,7 +36,7 @@ topic_v2:
 source-git-commit: 86424aaa6a40c7d3fb4f8ae6559f9ec2dfa4c6dd
 workflow-type: tm+mt
 source-wordcount: '589'
-ht-degree: 94%
+ht-degree: 100%
 ---
 # Customer Journey Analytics 独自の機能について理解する {#feature-support-upgrade}
 
@@ -54,7 +54,7 @@ ht-degree: 94%
 >[!CONTEXTUALHELP]
 >id="cja-upgrade-stitch-datasets"
 >title="複数のデータセットからのヒットをステッチ"
->abstract="いずれかのデータセットがプライマリ識別子（ECIDなど）を共有しない場合でも、ログインユーザー名やメールアドレスなどの別のディメンションを使用して、そのデータを結合することができます。"
+>abstract="データセットのいずれかがプライマリ識別子（ECID など）を共有していない場合でも、ログインユーザー名やメールアドレスなどの別のディメンションを使用してそのデータをステッチできます。"
 
 <!-- markdownlint-enable MD034 -->
 
