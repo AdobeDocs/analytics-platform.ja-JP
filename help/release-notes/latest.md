@@ -49,10 +49,10 @@ topic_v2:
     internal-label: Implementation
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 616f285c80b32279ea75f22dabe471831153cf2b
+source-git-commit: abba8ac9f616261dfe6a0996968ff3af4bd10043
 workflow-type: tm+mt
-source-wordcount: '1461'
-ht-degree: 17%
+source-wordcount: '1351'
+ht-degree: 16%
 ---
 # 最新のCustomer Journey Analytics リリースノート（2026年10月～12月）
 
@@ -73,9 +73,7 @@ ht-degree: 17%
 | **CX Enterprise Coworker: コンテンツに関する質問** <br/>Content Analyticsからコンテンツに関する正確な回答を得るために、共同作業者チャットを使用できるようになりました。 「前四半期に最も売上を伸ばした画像は？」などの具体的な質問や、「どのようなコンテンツを優先すればよいか？」などの一般的な質問を考えてみましょう。 Adobe Content Analyticsのデータがどのように構造化されているかを理解し、経験豊富なアナリストならではのレポートルールを適用します。そのため、Content Analyticsの専門知識がなくても、マーケターやビジネスユーザーは信頼性の高い結果を得ることができます。<p></p>詳しくは、[同僚チャットでのコンテンツに関する質問](https://experienceleague.adobe.com/ja/docs/coworker/content/chat/use-cases/data-insights/content-performance/ask-content-questions)を参照してください | 2026年10月14日（PT） | 2026年11月3日（PT） |
 | **Coworkerの製品内エクスペリエンス**<br/> Coworkerは、Analysis Workspaceのチャットパネルで利用できるようになりました。 共同作業者は、開いているプロジェクトをコンテキストとして使用するので、プロジェクトに何が含まれているかを説明せずに分析について質問できます。<p>Adobe Workfrontの製品体験を活用することで、次のことが可能になります。</p><ul><li>進行中のプロジェクトを要約し、インサイトを見つけ出して、根本原因の分析を実行します。</li><li>自然言語プロンプトを使用してプロジェクトを構築および編集します。 例えば、パネルや表を追加したり、データを分類したり、ビジュアライゼーションタイプや日付範囲を変更したり、セグメントを作成したりできます。</li></ul><p>詳しくは、[共同作業者に対する製品内エクスペリエンスの使用](/help/analysis-workspace/coworker.md)を参照してください。</p> | 2026年10月29日（PT） | 未定 |
 | **Customer Journey Analytics API：高度な日付傾向レポート**<br/>&#x200B;日付範囲の比較やセグメントの追加など、日付傾向レポートの高度な機能について説明する新しいガイドです。<p>詳しくは、Customer Journey Analytics API ドキュメントの[高度な日付トレンドレポート &#x200B;](https://developer.adobe.com/cja-apis/docs/endpoints/reporting/advanced)を参照してください。</p> | | 2026年11月1日（PT） |
-| **Customer Journey Analytics API：繰り返しレポートの自動作成**<br/>&#x200B;新しいガイドでは、スケジュールに関する新しい指標を使用して、自動ワークフロー用に繰り返しCustomer Journey Analytics レポートを設定する方法について説明します。<p>（ドキュメントのリンクは以下を参照。）</p> | | 2026年11月30日（PT） |
-| **Customer Journey Analytics API：内訳レポート**<br/>&#x200B;新しいガイドでは、簡単な内訳レポートリクエストについて説明し、例を紹介します。 このガイドでは、単純な分類と[複数ディメンションレポート &#x200B;](https://developer.adobe.com/cja-apis/docs/endpoints/reporting/multidim)の違いについても説明します。<p>（ドキュメントのリンクは以下を参照。）</p> | | 2026年11月30日（PT） |
-| **Customer Journey Analytics API：データビューのベストプラクティス**<br/>&#x200B;新しいガイドでは、複数のAPI サービスをまたいでデータビュー識別子を操作するためのベストプラクティスについて説明します。<p>（ドキュメントのリンクは以下を参照。）</p> | | 2026年11月30日（PT） |
+
 
 
 ### Customer Journey Analytics の修正点
