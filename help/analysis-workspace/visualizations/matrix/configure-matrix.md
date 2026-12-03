@@ -21,7 +21,7 @@ role_v2:
 source-git-commit: 3199a70eee577f4e283208e2c5089c05fe20ed0d
 workflow-type: tm+mt
 source-wordcount: '1323'
-ht-degree: 4%
+ht-degree: 13%
 ---
 
 # 行列ビジュアライゼーションの設定
@@ -46,7 +46,7 @@ ht-degree: 4%
 
    または
 
-   [&#x200B; ビジュアライゼーションの概要](/help/analysis-workspace/visualizations/freeform-analysis-visualizations.md)の「[&#x200B; ビジュアライゼーションをパネル &#x200B;](/help/analysis-workspace/visualizations/freeform-analysis-visualizations.md#add-visualizations-to-a-panel)に追加」セクションで説明されている方法で、行列ビジュアライゼーションを追加します。
+   [ ビジュアライゼーションの概要](/help/analysis-workspace/visualizations/freeform-analysis-visualizations.md)の「[ ビジュアライゼーションをパネル ](/help/analysis-workspace/visualizations/freeform-analysis-visualizations.md#add-visualizations-to-a-panel)に追加」セクションで説明されている方法で、行列ビジュアライゼーションを追加します。
 
    <!-- add screenshot of the Matrix configuration fields -->
 
@@ -75,14 +75,14 @@ ht-degree: 4%
 
 1. 次の節に進み、[重複数または相関強度を表示](#view-overlap-count-or-correlation-strength)します。
 
-## 重複カウントまたは相関強度の表示
+## 重複カウントまたは相関の強さを表示
 
 <!-- markdownlint-disable MD034 -->
 
 >[!CONTEXTUALHELP]
 >id="cja_matrix_overlap_correlation"
->title="重複数と相関強度の比較"
->abstract="<p>**重複数**&#x200B;は、行ディメンション項目と列ディメンション項目が重複する、選択した指標の値です。</p><p>**相関強度**&#x200B;は、2つのディメンション項目の指標が時間の経過とともにどの程度近く移動するかを示す–1から+1までの線形相関関係です。 値が+1の場合は、それらが一緒に立ち上がり、一緒に立ち下がることを意味し、0の場合は関係がないことを意味し、-1の場合は逆方向に移動します。 相関強度は重ね合わせとは別に計算されるので、重なり合いが少ないディメンション項目でも強い相関関係を持つことができます。</p>"
+>title="重複カウントと相関の強さの比較"
+>abstract="<p>**重複カウント**&#x200B;は、行ディメンション項目と列ディメンション項目が重複する、選択した指標の値です。</p><p>**相関の強さ**&#x200B;は、2 つのディメンション項目の指標が時間の経過と共にどの程度連動して推移するかを示す -1 から +1 までの線形相関です。 値が +1 の場合は一緒に上昇および下降することを意味し、0 の場合は関係がないことを意味し、-1 の場合は反対方向に移動することを意味します。 相関の強さは重複とは別に計算されるので、重複がほとんどないディメンション項目でも強い相関を持つ場合があります。</p>"
 
 <!-- markdownlint-enable MD034 -->
 
@@ -94,7 +94,7 @@ ht-degree: 4%
 
    * [!UICONTROL **重複数**]：各列ディメンション項目を含む各行ディメンション項目の重複数を表示します。 各セルには、両方のディメンション項目が発生する人物、セッション、またはイベント（コンテナに応じて）に対して、選択した指標の値が表示されます。
 
-   * [!UICONTROL **相関強度**]：各行ディメンション項目と各列ディメンション項目に対して選択した指標が、パネルの日付範囲でどの程度密接に移動するかを、-1 ～ +1の線形相関関係として示します。 値+1は、2つのディメンション項目が常に一緒に上昇して落下することを意味し、0は関係がないことを意味し、-1は常に逆方向に移動することを意味します。 相関強度は重ね合わせとは別に計算されるので、重なり合いが少ないディメンション項目でも強い相関関係を持つことができます。 相関関係は、[!UICONTROL **相関精度**]&#x200B;設定に表示されている時間の精度で計算されます。<!-- SME CHECK: Confirm that the linear correlation is Pearson. -->
+   * [!UICONTROL **相関強度**]：各行ディメンション項目と各列ディメンション項目に対して選択した指標が、パネルの日付範囲でどの程度密接に移動するかを、-1 ～ +1の線形相関関係として示します。 値+1は、2つのディメンション項目が常に一緒に上昇して落下することを意味し、0は関係がないことを意味し、-1は常に逆方向に移動することを意味します。 相関の強さは重複とは別に計算されるので、重複がほとんどないディメンション項目でも強い相関を持つ場合があります。 相関関係は、[!UICONTROL **相関精度**]&#x200B;設定に表示されている時間の精度で計算されます。<!-- SME CHECK: Confirm that the linear correlation is Pearson. -->
 
    マトリックスのビジュアライゼーションの右上隅にある凡例は、現在のビューのカラースケールを示します。重なり数の場合は低から高、相関強度の場合は負（–1）から正（+1）です。
 
@@ -128,7 +128,7 @@ ht-degree: 4%
 
 ## トレンドデータの表示
 
-[行のビジュアライゼーション &#x200B;](/help/analysis-workspace/visualizations/line.md)で、セルの傾向データを表示できます。 線のビジュアライゼーションは、選択した指標がパネルの日付範囲でどのように変化するかを示します。 表示される行は、行列が[重複数または相関強度](#view-overlap-count-or-correlation-strength)を示すかどうかに応じて異なります。
+[行のビジュアライゼーション ](/help/analysis-workspace/visualizations/line.md)で、セルの傾向データを表示できます。 線のビジュアライゼーションは、選択した指標がパネルの日付範囲でどのように変化するかを示します。 表示される行は、行列が[重複数または相関強度](#view-overlap-count-or-correlation-strength)を示すかどうかに応じて異なります。
 
 トレンドデータを表示するには：
 
@@ -146,15 +146,15 @@ ht-degree: 4%
 
 ## ベンのビジュアライゼーションで重複を表示する
 
-[&#x200B; ベン ビジュアライゼーション &#x200B;](/help/analysis-workspace/visualizations/venn.md)では、行ディメンション項目とセルの列ディメンション項目の重なりを表示できます。
+[ ベン ビジュアライゼーション ](/help/analysis-workspace/visualizations/venn.md)では、行ディメンション項目とセルの列ディメンション項目の重なりを表示できます。
 
-行列のビジュアライゼーションまたはベンのビジュアライゼーションを使用するタイミングについて詳しくは、[行列の概要](/help/analysis-workspace/visualizations/matrix/matrix.md)の行列、フリーフォームテーブル、ベンまたは散布図のビジュアライゼーション [&#128279;](/help/analysis-workspace/visualizations/matrix/matrix.md#choose-between-matrix-freeform-table-venn-or-scatter-visualizations)を参照してください。
+行列のビジュアライゼーションまたはベンのビジュアライゼーションを使用するタイミングについて詳しくは、[行列の概要](/help/analysis-workspace/visualizations/matrix/matrix.md)の行列、フリーフォームテーブル、ベンまたは散布図のビジュアライゼーション ](/help/analysis-workspace/visualizations/matrix/matrix.md#choose-between-matrix-freeform-table-venn-or-scatter-visualizations)を参照してください。[
 
 ベンのビジュアライゼーションでオーバーラップを表示するには：
 
 1. 行列ビジュアライゼーションで、重なり合うセルを右クリックします。
 
-1. 「[!UICONTROL **ベンで表示**]」を選択します。
+1. Select [!UICONTROL **ベン**]&#x200B;に表示します。
 
    ベンのビジュアライゼーションがパネルに追加されます。 1つの円は行ディメンション項目を表し、もう1つの円は列ディメンション項目を表します。 ベンのビジュアライゼーションでは、マトリックスのビジュアライゼーションと同じ指標を使用します。<!-- SME CHECK: Where is the Venn visualization added? Are segments created for each dimension item, and do they use the Matrix container? Is the option available for diagonal cells and in the Correlation strength view? -->
 
