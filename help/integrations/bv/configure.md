@@ -15,9 +15,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e3958dfbad19f5fdd78b2755817d21afad8f8e84
+source-git-commit: 44c643e04886e54c2b3c76133d9a0aee8afea923
 workflow-type: tm+mt
-source-wordcount: '2118'
+source-wordcount: '2154'
 ht-degree: 0%
 ---
 # インバウンド統合の設定と設定
@@ -126,15 +126,15 @@ CDN ログフィードは、ダウンストリームのサマリーデータセ�
 1. Experience Platformで、データセットを作成するサンドボックスを選択します。 サイトは1回だけ割り当てることができるので、このサンドボックスが必要なものであることを確認してください。
 1. **[!UICONTROL ソース]**、次に&#x200B;**[!UICONTROL カタログ]**、次にAdobe アプリケーションに移動します。 **[!UICONTROL Adobe Brand Visibility]** カードで、「**[!UICONTROL 初めて設定]**」を選択します。 その後、カードに「**[!UICONTROL データを追加]**」と表示されます。
 
-   ![&#x200B; ソースからブランドの可視性を選択](assets/aep-sources-select-bv.png)
+   ![&#x200B; ソースからのSelect ブランドの可視性](assets/aep-sources-select-bv.png)
 
-1. 「**[!UICONTROL データを追加]**」を選択します。
+1. Select **[!UICONTROL データを追加]**。
 
    ![ブランドの可視性ソースにデータを追加](assets/aep-sources-bv-add-data.png)
 
-1. ➊ **[!UICONTROL データを選択]**&#x200B;手順：
+1. ➊ **[!UICONTROL Select data]** ステップで：
 
-   1. **[!UICONTROL サイト名]** テーブルからサイトを選択します。 サイトをデータフローに割り当てると、そのサイトやその他のサンドボックスでサイトを再度選択することはできません。
+   1. **[!UICONTROL サイト名]** テーブルからサイトをSelectします。 サイトをデータフローに割り当てると、そのサイトやその他のサンドボックスでサイトを再度選択することはできません。
 
       ![ブランドの可視性ソース設定の手順1](assets/bv-source-step-1.png)
 
@@ -182,7 +182,7 @@ CDN ログフィードは、ダウンストリームのサマリーデータセ�
 
    データフローを作成した後：
    1. **[!UICONTROL Experience Platform]**&#x200B;にログインします。
-   1. データフローを作成したサンドボックスを選択します。
+   1. Select データフローを作成したサンドボックス。
    1. ブランドの可視性サイトのデータセットを&#x200B;**[!UICONTROL データセット]**&#x200B;で探します。
    1. データセットが予想されるブランドの可視性サイトに関連付けられていることを確認します。
    1. **[!UICONTROL データセット ID]**&#x200B;とリンクされた&#x200B;**[!UICONTROL スキーマ]**&#x200B;を記録します。
@@ -210,7 +210,7 @@ CDN ログフィードは、ダウンストリームのサマリーデータセ�
    データセットが接続の一部になった後：
    1. Customer Journey Analyticsにログインします。
    1. [新しいデータビューを作成するか、目的のレポートのユースケースに関連付けられているデータビュー](/help/data-views/create-dataview.md)を編集します。
-   1. 管理ブランドの可視性データセットを含む接続を選択します。
+   1. 管理対象ブランドの可視性データセットを含む接続をSelectします。
    1. 必須スキーマフィールドをディメンションまたは指標として追加します。
    1. 次のような、計画分析に必要なフィールドを含めます。
       * **[!UICONTROL CDN ボットの種類]**
@@ -307,3 +307,8 @@ CDN ログフィードは、ダウンストリームのサマリーデータセ�
 * 目的のCJA Connectionにデータセットを追加しました。
 * 関連するCJA データビューコンポーネントを設定しました。
 
+>[!MORELIKETHIS]
+>
+>* [Adobe Brand Visibility ソースコネクタ &#x200B;](https://experienceleague.adobe.com/ja/docs/experience-platform/sources/connectors/adobe-applications/bv)
+>* [Adobe Brand VisibilityをExperience Platformに接続](https://experienceleague.adobe.com/ja/docs/experience-platform/sources/ui-tutorials/create/adobe-applications/bv)
+>
