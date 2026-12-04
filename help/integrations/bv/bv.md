@@ -15,7 +15,7 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e3958dfbad19f5fdd78b2755817d21afad8f8e84
+source-git-commit: d4e5167bfcb453e16eb83e523f8fe8f704df5ce9
 workflow-type: tm+mt
 source-wordcount: '844'
 ht-degree: 3%
@@ -97,3 +97,4 @@ Experience PlatformでAdobe Brand Visibility ソースを有効にします。 �
 ## アウトバウンド統合
 
 アウトバウンド統合について詳しくは、Adobe Brand Visibility ドキュメントの[Customer Journey Analytics統合](https://experienceleague.adobe.com/ja/docs/brand-visibility/using/resources/customer-journey-analytics-integration){target="_blank"}を参照してください。
+

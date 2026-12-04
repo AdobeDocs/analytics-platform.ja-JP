@@ -15,7 +15,7 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 44c643e04886e54c2b3c76133d9a0aee8afea923
+source-git-commit: d4e5167bfcb453e16eb83e523f8fe8f704df5ce9
 workflow-type: tm+mt
 source-wordcount: '2154'
 ht-degree: 0%
@@ -312,3 +312,4 @@ CDN ログフィードは、ダウンストリームのサマリーデータセ�
 >* [Adobe Brand Visibility ソースコネクタ &#x200B;](https://experienceleague.adobe.com/ja/docs/experience-platform/sources/connectors/adobe-applications/bv)
 >* [Adobe Brand VisibilityをExperience Platformに接続](https://experienceleague.adobe.com/ja/docs/experience-platform/sources/ui-tutorials/create/adobe-applications/bv)
 >
+
