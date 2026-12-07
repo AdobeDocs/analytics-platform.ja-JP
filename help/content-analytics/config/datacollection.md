@@ -51,7 +51,7 @@ ht-degree: 36%
   * **web** チャネルの場合、エクスペリエンスはweb ページ全体のテキストコンテンツとして定義されます。 データ収集の場合、Content Analyticsはページ URLに基づくエクスペリエンス IDを記録します。 その後、ページ上のテキストが取得サービスを通じて取得されます。
   * **mobile** チャネルでは、Adobe Experience Platform Mobile SDKのContent Analytics拡張機能を使用して、モバイルアプリでエクスペリエンスが定義および追跡されます。
 * **エクスペリエンス ID**:
-  * Web チャネルの場合、エクスペリエンス IDは、関連するURL （ベース URLとページ上のコンテンツを駆動するパラメーター）と[ エクスペリエンス バージョン ](manual.md#versioning)の一意の組み合わせです。
+  * Web チャネルの場合、エクスペリエンス IDは、関連するURL （ベース URLとページ上のコンテンツを駆動するパラメーター）と[&#x200B; エクスペリエンス バージョン &#x200B;](manual.md#versioning)の一意の組み合わせです。
     * [設定](configuration.md)の一部として、特定の完全な URL に関連するパラメーターを指定します。
     * 使用する[バージョン識別子](manual.md#versioning)を定義して、エクスペリエンスに対する変更を適切に収集します。
   * **mobile** チャネルの場合、エクスペリエンス IDは、`registerExperience` API呼び出しを使用したの戻り値です。
@@ -90,7 +90,7 @@ Assetsは、ページの表示時にHTMLに表示されるアセット URLに基
 
 ## Content Analytics イベント
 
-この節では、web Content Analytics イベントの詳細について説明します。 モバイル Content Analytics イベントの詳細については、[ エクスペリエンスのトラッキング ](https://developer.adobe.com/client-sdks/solution/adobe-content-analytics/experience-tracking)を参照してください。
+この節では、web Content Analytics イベントの詳細について説明します。 モバイル Content Analytics イベントの詳細については、[&#x200B; エクスペリエンスのトラッキング &#x200B;](https://developer.adobe.com/client-sdks/solution/adobe-content-analytics/experience-tracking)を参照してください。
 Content Analytics イベントは、以下で構成されます。
 
 * 標準フィールド
@@ -103,7 +103,7 @@ Content Analytics イベントは、以下で構成されます。
 
 Content Analytics イベントは、次のシーケンスとして収集されます。
 
-1. [録画ビューまたはクリック ](#recorded-view-or-click)。
+1. [録画ビューまたはクリック &#x200B;](#recorded-view-or-click)。
 1. Content Analytics イベントを送信するための[トリガー](#trigger-to-send-a-content-analytics-event)。
 
 Content Analyticsは、ビューを収集したり、そのビューまたはクリックの直後のイベントを個別に収集したりする代わりに、このシーケンスでデータを収集します。 Content Analyticsを使用すれば、収集されるデータ量を削減できます。
@@ -163,7 +163,7 @@ Content Analyticsは、次の方法でweb チャネルのIDを処理します。
 * スキーマがシステムによって管理されているため、フィールドベースのステッチはサポートされていません。 フィールドベースの合成をサポートするには、別のフィールドをスキーマに追加することはできません。
 
 
-Content Analytics ID データとWeb SDK ID データがフィールドレベルで正しく結合されていることを確認するには、イベント send](https://experienceleague.adobe.com/en/docs/experience-platform/collection/js/commands/configure/onbeforeeventsend){target="_blank"} コールバックの前にWeb SDK [を変更します。
+Content Analytics ID データとWeb SDK ID データがフィールドレベルで正しく結合されていることを確認するには、イベント send[&#128279;](https://experienceleague.adobe.com/en/docs/experience-platform/collection/js/commands/configure/onbeforeeventsend){target="_blank"} コールバックの前にWeb SDK を変更します。
 
 1. Adobe Experience Platform Web SDK 拡張機能と Adobe コンテンツ分析拡張機能を含む&#x200B;**[!UICONTROL タグ]**&#x200B;プロパティに移動します。
 1. ![プラグ](/help/assets/icons/Plug.svg) **[!UICONTROL 拡張機能]**&#x200B;を選択します。
@@ -196,7 +196,7 @@ Content Analytics ID データとWeb SDK ID データがフィールドレベル
 
 モバイルアプリでIDを操作する方法について詳しくは、[Identity for Experience Cloud ID Service拡張機能](https://developer.adobe.com/client-sdks/home/base/mobile-core/identity/)および[Identity for Edge Network モバイル拡張機能](https://developer.adobe.com/client-sdks/edge/identity-for-edge-network/)を参照してください。
 
-モバイルアプリでIDが変更されるとすぐに、Content Analytics データの現在の[ バッチ ](https://developer.adobe.com/client-sdks/solution/adobe-content-analytics/#batching-settings)がリセットされ、新しいIDのContent Analytics データの新しいコレクションが開始されます。
+モバイルアプリでIDが変更されるとすぐに、Content Analytics データの現在の[&#x200B; バッチ &#x200B;](https://developer.adobe.com/client-sdks/solution/adobe-content-analytics/#batching-settings)がリセットされ、新しいIDのContent Analytics データの新しいコレクションが開始されます。
 
 ## スキーマ
 
