@@ -22,16 +22,16 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 88e67c92fc170b340149c9ab73ad5eea2122da2b
+source-git-commit: 2a6805aeba3616c6567aa642dcb4b7e1a92baaa5
 workflow-type: tm+mt
-source-wordcount: '1960'
-ht-degree: 1%
+source-wordcount: '1936'
+ht-degree: 0%
 ---
 # 従業員が製品内で体験できるようにしたい
 
->[!AVAILABILITY]
+>[!NOTE]
 >
->このセクションで説明している機能は、リリースの限定テスト段階にあり、お使いの環境ではまだ利用できない可能性があります。 さらに、チームメンバーが生成AIを利用すると、不正確な結果や予期しない結果が生じる可能性があります。 共同作業者の反応と、それがプロジェクトに加えた変更を確認してから、それらを実行したり、プロジェクトを共有したりします。
+>チームメンバーが生成AIを利用すると、不正確な結果や予期しない結果が生じる可能性があります。 共同作業者の反応と、それがプロジェクトに加えた変更を確認してから、それらを実行したり、プロジェクトを共有したりします。
 
 Adobe Analysis Workspaceの右側のチャットパネルには、Adobe Workfrontの製品内エクスペリエンスが表示されます。 Coworkerでは、オープンなプロジェクトをコンテキストとして使用するので、分析について尋ねたり、プロジェクトに何が含まれているかを説明することなく、プロジェクトを構築してもらったりできます。
 
@@ -118,7 +118,7 @@ Coworkerに次のようなことを依頼できます。
 
 1. Customer Journey Analyticsで、既存のWorkspace プロジェクトを開くか、新しいプロジェクトを作成します。
 
-1. ヘッダーの右上隅にある&#x200B;**同僚** アイコン ![同僚](/help/assets/icons/coworker.svg)を選択して、同僚のチャットパネルを開きます。
+1. ヘッダーの右上隅にある&#x200B;**Coworker** アイコン ![Coworker](/help/assets/icons/coworker.svg)をSelectして、Coworker チャットパネルを開きます。
 
 1. チャットパネルで、共同作業者に何を求めるかを記述します。
 
@@ -153,7 +153,7 @@ Coworkerに次のようなことを依頼できます。
 
 1. Customer Journey Analyticsで、既存のWorkspace プロジェクトを開くか、新しいプロジェクトを作成します。
 
-1. ヘッダーの右上隅にある&#x200B;**同僚** アイコン ![同僚](/help/assets/icons/coworker.svg)を選択して、同僚のチャットパネルを開きます。
+1. ヘッダーの右上隅にある&#x200B;**Coworker** アイコン ![Coworker](/help/assets/icons/coworker.svg)をSelectして、Coworker チャットパネルを開きます。
 
 1. チャットパネルで、共同作業者に何を求めるかを記述します。
 

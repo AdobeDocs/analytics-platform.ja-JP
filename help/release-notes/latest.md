@@ -49,14 +49,14 @@ topic_v2:
     internal-label: Implementation
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: abba8ac9f616261dfe6a0996968ff3af4bd10043
+source-git-commit: 2a6805aeba3616c6567aa642dcb4b7e1a92baaa5
 workflow-type: tm+mt
-source-wordcount: '1351'
+source-wordcount: '1353'
 ht-degree: 16%
 ---
 # 最新のCustomer Journey Analytics リリースノート（2026年10月～12月）
 
-**最終更新**: 2026年11月6日
+**最終更新**: 2026年12月7日（PT）
 
 これらのリリースノートは、2026年10月のリリース期間をカバーしています。 Adobe Customer Journey Analytics リリースは、[継続的な配信モデル](releases.md)に基づいて動作します。このモデルにより、機能のデプロイメントに対する、よりスケーラブルかつ段階的なアプローチが可能になります。 したがって、これらのリリースノートは月に数回更新されます。 リリースノートを定期的に確認してください。
 
@@ -71,7 +71,7 @@ ht-degree: 16%
 | **ビジュアライゼーションの簡潔な凡例ラベル**<br/> ビジュアライゼーションの凡例ラベルを短くできるようになりました。一目で見分けることができます。 [!UICONTROL 簡潔なラベル &#x200B;]設定では、すべてのラベルが共有する指標、セグメント、ディメンション項目、日付範囲名を削除することで、1つのラベルを他のラベルと区別する情報にインテリジェントに焦点を当てています。<p>簡潔なラベルを使用しない場合、すべての凡例ラベルは共有名を繰り返します。これにより、ホバーでのみ違いが表示される長いラベルが作成される場合があります。</p><p>簡潔なラベルはデフォルトでオフになっており、積み重ねバージョンを含むエリア、バー、コンボ、ドーナツ、ヒストグラム、水平バー、線、ベンのビジュアライゼーションで使用できます。</p><p>詳しくは、[簡潔ラベル &#x200B;](/help/analysis-workspace/visualizations/freeform-analysis-visualizations.md#concise-labels)を参照してください。</p> | | 2026年10月29日（PT） |
 | **コンポーネントとプロジェクトの説明を自動的に生成する** <br/> ディメンション、指標、計算指標、セグメント、日付範囲の説明を自動的に生成できるようになりました。 これにより、Workspace ユーザーは、特に大規模なコンポーネントライブラリを持つ組織で、使用するコンポーネントを理解できます。 <p>1つのコンポーネントに対して説明を生成したり、同時に多くのコンポーネントに対して説明を生成したりできます。 詳しくは、[説明の自動生成](/help/components/add-component-descriptions.md#automatically-generate-descriptions)を参照してください。</p><p>また、[&#x200B; プロジェクトを保存](/help/analysis-workspace/build-workspace-project/save-projects.md)するとき、または[&#x200B; プロジェクト情報と設定](/help/analysis-workspace/build-workspace-project/create-projects.md#project-info-settings)からWorkspace プロジェクトの説明を生成することもできます。</p> | 2026年10月29日（PT） | 2026年11月18日（PT） |
 | **CX Enterprise Coworker: コンテンツに関する質問** <br/>Content Analyticsからコンテンツに関する正確な回答を得るために、共同作業者チャットを使用できるようになりました。 「前四半期に最も売上を伸ばした画像は？」などの具体的な質問や、「どのようなコンテンツを優先すればよいか？」などの一般的な質問を考えてみましょう。 Adobe Content Analyticsのデータがどのように構造化されているかを理解し、経験豊富なアナリストならではのレポートルールを適用します。そのため、Content Analyticsの専門知識がなくても、マーケターやビジネスユーザーは信頼性の高い結果を得ることができます。<p></p>詳しくは、[同僚チャットでのコンテンツに関する質問](https://experienceleague.adobe.com/ja/docs/coworker/content/chat/use-cases/data-insights/content-performance/ask-content-questions)を参照してください | 2026年10月14日（PT） | 2026年11月3日（PT） |
-| **Coworkerの製品内エクスペリエンス**<br/> Coworkerは、Analysis Workspaceのチャットパネルで利用できるようになりました。 共同作業者は、開いているプロジェクトをコンテキストとして使用するので、プロジェクトに何が含まれているかを説明せずに分析について質問できます。<p>Adobe Workfrontの製品体験を活用することで、次のことが可能になります。</p><ul><li>進行中のプロジェクトを要約し、インサイトを見つけ出して、根本原因の分析を実行します。</li><li>自然言語プロンプトを使用してプロジェクトを構築および編集します。 例えば、パネルや表を追加したり、データを分類したり、ビジュアライゼーションタイプや日付範囲を変更したり、セグメントを作成したりできます。</li></ul><p>詳しくは、[共同作業者に対する製品内エクスペリエンスの使用](/help/analysis-workspace/coworker.md)を参照してください。</p> | 2026年10月29日（PT） | 未定 |
+| **Coworkerの製品内エクスペリエンス**<br/> Coworkerは、Analysis Workspaceのチャットパネルで利用できるようになりました。 共同作業者は、開いているプロジェクトをコンテキストとして使用するので、プロジェクトに何が含まれているかを説明せずに分析について質問できます。<p>Adobe Workfrontの製品体験を活用することで、次のことが可能になります。</p><ul><li>進行中のプロジェクトを要約し、インサイトを見つけ出して、根本原因の分析を実行します。</li><li>自然言語プロンプトを使用してプロジェクトを構築および編集します。 例えば、パネルや表を追加したり、データを分類したり、ビジュアライゼーションタイプや日付範囲を変更したり、セグメントを作成したりできます。</li></ul><p>詳しくは、[共同作業者に対する製品内エクスペリエンスの使用](/help/analysis-workspace/coworker.md)を参照してください。</p> | 2026年10月29日（PT） | 2026年12月7日（PT） |
 | **Customer Journey Analytics API：高度な日付傾向レポート**<br/>&#x200B;日付範囲の比較やセグメントの追加など、日付傾向レポートの高度な機能について説明する新しいガイドです。<p>詳しくは、Customer Journey Analytics API ドキュメントの[高度な日付トレンドレポート &#x200B;](https://developer.adobe.com/cja-apis/docs/endpoints/reporting/advanced)を参照してください。</p> | | 2026年11月1日（PT） |
 
 
