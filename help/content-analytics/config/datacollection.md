@@ -25,17 +25,23 @@ topic_v2:
     internal-label: Measurement
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: d9715c3da9893e1c47b702acb4daef5e666bedd7
+source-git-commit: d46b652e5cc3179fe9d76e67a7abe8e38bbe008d
 workflow-type: tm+mt
-source-wordcount: 1093
-ht-degree: 52%
-
+source-wordcount: '1297'
+ht-degree: 36%
 ---
-
 
 # Content Analytics のデータ収集
 
-この記事では、Content Analytics でデータを収集する方法について詳しく説明します。
+この記事では、Content Analyticsがデータを収集する方法について詳しく説明します。
+
+>[!IMPORTANT]
+>
+>Adobe Content Analyticsを設定および実装し、コンテンツ分析データの収集を効果的に開始する場合は、Content Analyticsに個人データを送信しないように設定してください。
+>また、Content Analyticsを通じて、機密性の高い個人データを収集、処理、保存しないようにする必要があります。
+>収集したデータがContent Analyticsに適しており、組織のプライバシー要件に準拠していることを確認するには、データ収集を有効にする前に、設定を確認してください。
+>
+
 
 ## 定義
 
@@ -64,10 +70,27 @@ Content Analytics ライブラリでは、次の場合にデータを収集し�
 * ページ URLとアセット URLは、含まれるタグライブラリの一部である[Content Analytics web拡張機能](https://experienceleague.adobe.com/ja/docs/experience-platform/tags/extensions/client/content-analytics/overview){target="_blank"}で設定されます。
 * アセット URL、アセットの場所またはエクスペリエンスの場所は、[Content Analytics モバイル拡張機能](https://developer.adobe.com/client-sdks/solution/adobe-content-analytics/)では除外されません。
 
+### エクスペリエンス
+
+Content Analyticsでは、ページの公開バージョンを指定します。これは、そのURLに基づきます。
+
+パーソナライゼーションまたは動的コンテンツが、関連するURL設定（クエリパラメーターなど）のパラメーターを通じて実装される場合、そのパーソナライゼーションまたは動的コンテンツから生じる様々なエクスペリエンスはすべてキャプチャされます。
+
+プロファイル、Cookie、DOMの変更にもとづくパーソナライゼーションや動的コンテンツの結果として生じるエクスペリエンスは取り込まれません。
+
+
+### アセット
+
+Assetsは、ページの表示時にHTMLに表示されるアセット URLに基づいて機能します。
+
+ページのHTMLにURLが表示されるAssetsは、すべての訪問で探され、カウントされます。 そのため、パーソナライゼーションや動的コンテンツのために、あるバージョンのページには表示されますが、別のページには表示されない画像も、引き続き表示され、特徴化され、カウントされます。
+
+
+
 
 ## Content Analytics イベント
 
-この節では、web Content Analytics イベントの詳細について説明します。 モバイル Content Analytics イベントの詳細については、[&#x200B; エクスペリエンスのトラッキング &#x200B;](https://developer.adobe.com/client-sdks/solution/adobe-content-analytics/experience-tracking/)を参照してください。
+この節では、web Content Analytics イベントの詳細について説明します。 モバイル Content Analytics イベントの詳細については、[&#x200B; エクスペリエンスのトラッキング &#x200B;](https://developer.adobe.com/client-sdks/solution/adobe-content-analytics/experience-tracking)を参照してください。
 Content Analytics イベントは、以下で構成されます。
 
 * 標準フィールド
@@ -83,7 +106,7 @@ Content Analytics イベントは、次のシーケンスとして収集され�
 1. [録画ビューまたはクリック &#x200B;](#recorded-view-or-click)。
 1. Content Analytics イベントを送信するための[トリガー](#trigger-to-send-a-content-analytics-event)。
 
-コンテンツ分析では、ビューまたはクリックを個別に収集し、そのビューまたはクリックの直後のイベントを収集する代わりに、シーケンスを反映するのにこの方法でデータを収集します。 また、Content Analytics データをこの方法により収集することで、収集されるデータの量も削減されます。
+Content Analyticsは、ビューを収集したり、そのビューまたはクリックの直後のイベントを個別に収集したりする代わりに、このシーケンスでデータを収集します。 Content Analyticsを使用すれば、収集されるデータ量を削減できます。
 
 ### 記録されたビューまたはクリック
 
@@ -97,7 +120,7 @@ Content Analytics イベントは、次のシーケンスとして収集され�
 
 * アセットが表示される。
 * Content Analytics 拡張機能の設定に基づいて、そのアセットが除外されていない。
-* リンクであるアセットを直接クリックすると、別のページに移動します。
+* アセットがクリックされます。 アセットの宛先URLも記録するには、アセット上のリンクが必要で、そのリンクをクリックします。
 
 エクスペリエンスビューは、次の場合に記録されます。
 
@@ -124,12 +147,12 @@ Content Analytics イベントは、次のシーケンスとして収集され�
 
 >[!NOTE]
 >
->追加の Content Analytics イベントは、セッションまたはページ内のイベント数に基づくバウンス率の定義に影響を与える可能性が高くなります。
+>追加のContent Analytics イベントは、セッションまたはページ内のイベントの数に基づくバウンス率の定義に影響します。
 >
 
 ## ID
 
-この節では、Content AnalyticsでのIDの処理方法について説明します。
+このセクションでは、Content AnalyticsでのIDの処理方法について説明します。
 
 ### Web
 
@@ -137,10 +160,10 @@ Content Analyticsは、次の方法でweb チャネルのIDを処理します。
 
 * ECID は、コンテンツ分析スキーマの `identityMap` 部分に自動的に入力されます。
 * `identityMap` に他の ID 値が必要な場合は、Web SDK 拡張機能内の `onBeforeEventSend` コールバックでこれらの値を設定する必要があります。
-* スキーマはシステム所有なので、フィールドベースのステッチはサポートされていません。 したがって、フィールドベースのステッチをサポートするために、スキーマに別のフィールドを追加することはできません。
+* スキーマがシステムによって管理されているため、フィールドベースのステッチはサポートされていません。 フィールドベースの合成をサポートするには、別のフィールドをスキーマに追加することはできません。
 
 
-Content Analytics ID データとWeb SDK データ ID データがフィールドレベルで正しく結合されていることを確認するには、イベント send[&#128279;](https://experienceleague.adobe.com/ja/docs/experience-platform/collection/js/commands/configure/onbeforeeventsend){target="_blank"} コールバックの前にWeb SDK を変更します。
+Content Analytics ID データとWeb SDK ID データがフィールドレベルで正しく結合されていることを確認するには、イベント send[&#128279;](https://experienceleague.adobe.com/ja/docs/experience-platform/collection/js/commands/configure/onbeforeeventsend){target="_blank"} コールバックの前にWeb SDK を変更します。
 
 1. Adobe Experience Platform Web SDK 拡張機能と Adobe コンテンツ分析拡張機能を含む&#x200B;**[!UICONTROL タグ]**&#x200B;プロパティに移動します。
 1. ![プラグ](/help/assets/icons/Plug.svg) **[!UICONTROL 拡張機能]**&#x200B;を選択します。
