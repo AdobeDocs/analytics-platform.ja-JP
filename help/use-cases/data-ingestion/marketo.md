@@ -47,25 +47,25 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 06501e010875aa3838948e7b977f85b508f66299
+source-git-commit: 9d4f64103cb8a270fd34e2ff4b55806b83fb3215
 workflow-type: tm+mt
-source-wordcount: '1476'
-ht-degree: 9%
+source-wordcount: '1497'
+ht-degree: 7%
 ---
 # Marketo Engage データに関するレポート
 
-Experience Platformで利用可能なMarketo Engageデータセットを活用し、B2B マーケターに価値ある分析とレポートソリューションを提供できます。 Customer Journey Analyticsのデータセットでレポートを作成できます。
+B2B マーケターに価値ある分析およびレポートソリューションを提供するには、Experience Platformで利用可能なMarketo Engageデータセットを活用します。 Customer Journey Analyticsのデータセットでレポートを作成できます。
 
 次の点に注意してください。
 
 * Marketo Engageのレポート機能は、Marketoでのマーケティングプログラムの測定と最適化に最適で、迅速かつ処方しやすく、マーケターにも使いやすい機能です。
-* Customer Data Analyticsは、Marketo データを含むがこれに限定されない、複数のチャネル、製品、事業部門にまたがるカスタマージャーニー向けに、より広範でカスタマイズ可能なジャーニーソリューションを提供します。
+* Customer Journey Analyticsは、複数のチャネル、製品、事業部門にまたがるカスタマージャーニー向けに、Marketoデータを含むがこれらに限定されない、より広範でカスタマイズ可能な分析ソリューションを提供します。
 
 詳しくは、[&#x200B; レポート比較](#reporting-comparison)を参照してください。
 
 >[!NOTE]
 >
->[Customer Journey Analytics B2B edition](/help/getting-started/cja-b2b-edition.md)を検討すると、Marketo Engage データからより多くの価値を得ることができます。 Marketo Engage データセットをアカウントおよびルックアップデータセットと組み合わせることができます。 アカウントレベルと商談レベルに関するレポートを作成できます。
+>Marketo Engage データからより多くの価値を得るには、[Customer Journey Analytics B2B edition](/help/getting-started/cja-b2b-edition.md)を検討してください。 Marketo Engage データセットをアカウントおよびルックアップデータセットと組み合わせることができます。 アカウントレベルと商談レベルに関するレポートを作成できます。
 >
 
 
@@ -89,23 +89,25 @@ MarketoとCustomer Journey Analytics データをリンクするには、関連�
 
 グラフベースのステッチングは、次のような点で役立ちます。
 
-* Web イベントに永続的IDを保持します。
+* Web イベントに永続的なIDを保持します。
 * 可能な限り、ID グラフを使用して既知のID （電子メールなど）を解決します。
 * 決定論的な一致が存在しない場合、グラフベースの合成は、イベントをドロップするのではなく、永続的なIDにフォールバックします。
 
 グラフベースの合成は、MarketoとCustomer Journey Analyticsのデータをリンクする実行可能なソリューションです。
 
 * Web イベントデータには、すべての行に永続的なID （ECIDなど）があります。
-* Marketoのデータには、Munckin ID、ECID、および電子メールを含む信頼性の高いIDが含まれています。
+* Marketoのデータには、Munchkin ID、ECID、および電子メールを含む信頼性の高いIDが含まれています。
 * グラフベースの合成は、ECIDを決定的にMunchkin ID、電子メール、またはMarketo データで使用可能なその他のIDに関連付けます。
 * グラフベースの合成では、明示的に設定されたID グラフのリンクルールと名前空間を使用します。
 
-このID戦略を検証するには、制御されたグラフベースのステッチパイロットを実行する必要があります。
+このID戦略を検証するには、制御されたグラフベースのステッチパイロットを実行します。
 
-1. MarketoでECIDをカスタムフィールドとして追加し、カスタムフィールドをMarketo Engage データ収集用のmunckin.js クライアントサイドのJavaScript コードに追加します。
+1. MarketoでECIDをカスタムフィールドとして追加し、カスタムフィールドをMarketo Engage データ収集用のmunchkin.js クライアントサイドのJavaScript コードに追加します。
 1. 少なくともMarketo データセットとweb イベントデータセットの両方を含む一時的な顧客ジャーニー接続を設定します。
-1. 狭いデータ範囲を定義して、表現可能な限られた量のデータを取り込みます。
+1. 狭いデータ範囲を定義して、表現可能な限られた量のデータを読み込みます。
 1. Workspaceのデータビューとレポートの設定を通じて、結合を検証します。 詳しくは、以下の手順を参照してください。
+
+データ収集とID管理のより安定した動作を提供するには、Experience Platform ドキュメントの「[人物データセットからActivity データセットへのECID マッピングの移行](https://experienceleague.adobe.com/ja/docs/experience-platform/sources/connectors/adobe-applications/marketo/migration){target="_blank"}」を参照してください。
 
 +++
 
@@ -130,13 +132,13 @@ Experience Platform データセットについてレポートを作成するに
 
 +++1つ以上のデータビューを作成する
 
-[データビュー](/help/data-views/data-views.md)は、Customer Journey Analytics に特有のコンテナで、接続からデータを解釈する方法を決定できます。 Analysis Workspace で使用可能なすべてのディメンションおよび指標（この場合、Marketo に特有の指標およびディメンション）を指定します。 また、それらのディメンションや指標がどの列からデータを取得するかも指定します。 データビューは、Analysis Workspace でのレポート作成の準備の際に定義します。
+[データビュー](/help/data-views/data-views.md)は、Customer Journey Analytics に特有のコンテナで、接続からデータを解釈する方法を決定できます。 Analysis Workspaceで使用できるすべてのディメンションと指標（Marketo固有の指標やディメンションを含む）を指定します。 また、それらのディメンションや指標がどの列からデータを取得するかも指定します。 データビューは、Analysis Workspaceでのレポートの準備のために定義されます。
 
 +++ 
 
 +++Analysis Workspaceのレポート
 
-調査したいユースケースのひとつは、「2020年4月から6月にかけて、リードがweb ページにアクセスした回数」です。
+調査すべきユースケースのひとつは、「2020年4月から6月にかけて、リードがweb ページにアクセスした回数は？」です。
 
 1. [Analytics Workspace](/help/analysis-workspace/home.md) を開いて、新しいプロジェクトを作成します。
 B2B/B2P CDPを導入しているお客様は、Customer Journey AnalyticsでB2C スタイルの分析を実施できます。 B2B オブジェクトは、まだ使用できません。
@@ -153,7 +155,7 @@ B2B/B2P CDPを導入しているお客様は、Customer Journey AnalyticsでB2C 
 
    イベントとworkEmail.AddressおよびWeb ページビューを示す![&#x200B; フリーフォームテーブル。](../assets/marketo-freeform2.png)
 
-Customer Journey AnalyticsのMarketo Engage データは、Marketo Engageのレポートに表示されるものとは異なる場合があります。
+Customer Journey AnalyticsのMarketo Engage データは、Marketo Engageのレポートと異なる場合があります。
 
 +++
 
@@ -180,7 +182,7 @@ Customer Journey Analyticsは、Adobe Experience Platform上に構築された�
 * 複数のチャネルと顧客接点をまたいだ、高度なカスタマージャーニーマッピング。
 * オンラインとオフラインのデータを複雑にセグメンテーションし、融合。
 * エグゼクティブレベルおよび運用レポート用のカスタム KPI ダッシュボード。
-* 包括的なアトリビューションモデリング（デジタルや電子メール以外）。
+* アトリビューションモデリング（デジタルや電子メール以外）。
 
 
 ### Marketo Engage
