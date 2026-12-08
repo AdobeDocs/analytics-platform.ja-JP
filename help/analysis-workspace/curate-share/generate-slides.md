@@ -124,7 +124,7 @@ Analysis Workspaceでは、次のプロジェクト要素を考慮してデー�
 
 1. スライドのプレゼンテーションのベースとして使用するデータを含むWorkspace プロジェクトに移動します。
 
-1. ページの右上隅にある「**[!UICONTROL スライドを生成]**」を選択します。
+1. Select **[!UICONTROL ページの右上隅にあるスライド]**&#x200B;を生成します。
 
    スライドを生成ダイアログが表示されます。
 
@@ -144,13 +144,13 @@ Analysis Workspaceでは、次のプロジェクト要素を考慮してデー�
    - **[!UICONTROL Annotations]** - Choose whether annotations are visible in your generated slide presentation. For more information about annotations, see [Annotations overview](/help/components/annotations/overview.md).  -  
    -->
 
-1. （条件付き）少ない手順でスライドを生成する場合や、スライドのプレゼンテーションに企業テーマが必要ない場合は、**[!UICONTROL デフォルトテーマ]**&#x200B;を選択します。
+1. （条件付き）Select **[!UICONTROL デフォルトのテーマ]**&#x200B;は、より少ない手順でスライドを生成する場合や、スライドのプレゼンテーションに企業テーマが必要でない場合に使用します。
 
    目的の色を選択して、プレゼンテーションのカラーテーマを選択するだけです。
 
    ![&#x200B; デフォルトのテーマを使用してスライドを生成](assets/generate-slides-default-theme.png)
 
-1. （条件付き）スライド プレゼンテーションを企業テーマと一致させる必要がある場合は、**[!UICONTROL テンプレートをアップロード]**&#x200B;を選択します。 このオプションでは、カスタムテンプレートをアップロードし、カスタムスタイルを適用する必要があります。
+1. （条件付き） Select **[!UICONTROL スライドのプレゼンテーションを企業のテーマと一致させる必要がある場合は、テンプレートをアップロード]**。 このオプションでは、カスタムテンプレートをアップロードし、カスタムスタイルを適用する必要があります。
 
    アップロードした最新のカスタムテンプレートは、ブラウザーキャッシュにローカルに保存され、今後のスライドプレゼンテーションの生成時に使用できます。
 
@@ -170,7 +170,7 @@ Analysis Workspaceでは、次のプロジェクト要素を考慮してデー�
 
       または
 
-      「**[!UICONTROL 参照]**」を選択し、ファイルシステムからカスタムスタイルが適用されている空白のテンプレートを参照して選択します。
+      Select **[!UICONTROL 参照]**&#x200B;して、ファイルシステムからカスタムスタイルが適用されている空白のテンプレートを参照して選択します。
 
    1. **[!UICONTROL レイアウトマッピング]** セクションでは、生成されたプレゼンテーションで使用される各スライドレイアウトが、アップロードしたテーマのスライドに自動的にマッピングされます。 選択内容を確認して、正しいことを確認します。
 
@@ -188,7 +188,7 @@ Analysis Workspaceでは、次のプロジェクト要素を考慮してデー�
 
       または
 
-      「**[!UICONTROL 参照]**」を選択し、ファイルシステムからカスタムテンプレートを参照して選択します。
+      Select **[!UICONTROL 参照]**&#x200B;してから、ファイルシステムからカスタムテンプレートを参照して選択します。
 
       アップロードしたファイルに、「Title_Slide」、「Section_Divider」、「Title_Text」、「Title_Chart」、「Title_Two_Content_Mixed」、「Title_Three_Content_Mixed」という名前のマスターレイアウトがあることを確認します。
 
@@ -206,7 +206,7 @@ Analysis Workspaceでは、次のプロジェクト要素を考慮してデー�
 
    +++
 
-1. 「**[!UICONTROL PPTを書き出し]**」を選択します。
+1. Select **[!UICONTROL PPTを書き出し]**。
 
    .pptx プレゼンテーションが自動的にワークステーションにダウンロードされます。
 
@@ -224,10 +224,10 @@ Analysis Workspaceでは、次のプロジェクト要素を考慮してデー�
 
 [!UICONTROL Adobe Admin Console]では、[!UICONTROL &#x200B; レポートツール &#x200B;] **[!UICONTROL データstorytelling]**&#x200B;権限によって、この機能へのアクセス権が決まります。 [製品プロファイル管理者](https://helpx.adobe.com/jp/enterprise/using/manage-product-profiles.html)は、アクセスを無効にする場合、[!UICONTROL Admin Console]で次の手順に従う必要があります。
 1. **[!UICONTROL Admin Console]**／**[!UICONTROL 製品とサービス]**／**[!UICONTROL Customer Journey Analytics]**／**[!UICONTROL 製品プロファイル]**&#x200B;に移動します。
-1. [!UICONTROL Data storytelling]へのアクセスを提供する製品プロファイルのタイトルを選択します。
+1. Select [!UICONTROL Data storytelling]へのアクセスを提供する製品プロファイルのタイトル。
 1. 特定の製品プロファイルで、「**[!UICONTROL 権限]**」を選択します。
 1. ![編集](/help/assets/icons/Edit.svg) を選択して、**[!UICONTROL レポートツール]**&#x200B;を編集します。
-1. ![AddCircle](/help/assets/icons/RemoveCircle.svg)を選択して、**[!UICONTROL 含まれる権限項目]**&#x200B;から&#x200B;**Data storytelling**&#x200B;を削除します。
+1. Select ![AddCircle](/help/assets/icons/RemoveCircle.svg)を使用して、**[!UICONTROL 含まれる権限項目]**&#x200B;から&#x200B;**Data storytelling**&#x200B;を削除します。
 
    <!--add screenshot of permission in the admin console-->
 

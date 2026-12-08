@@ -560,7 +560,7 @@ ht-degree: 90%
 
    | 列 | 説明 |
    |---|---|
-   | **[!UICONTROL データセット]** | データセットの名前。 名前を選択すると、Adobe Experience Platform 上のデータセットに移動します。 ![InfoOutline](/help/assets/icons/InfoOutline.svg)を選択すると、データセットの詳細が表示されるポップアップが表示されます。 「**[!UICONTROL Platform で編集]**」を選択すると、Experience Platform でデータセットを直接編集できます。 |
+   | **[!UICONTROL データセット]** | データセットの名前。 名前を選択すると、Adobe Experience Platform 上のデータセットに移動します。 Select ![InfoOutline](/help/assets/icons/InfoOutline.svg)を使用して、データセットの詳細が記載されたポップアップを表示します。 「**[!UICONTROL Platform で編集]**」を選択すると、Experience Platform でデータセットを直接編集できます。 |
    | **[!UICONTROL データセットタイプ]** | データセットのタイプ：[イベント](#event-dataset)、[プロファイル](#profile-dataset)、[ルックアップ](#lookup-dataset)、[概要](#summary-dataset)、[アドホック](#ad-hoc-dataset)、[リレーショナル](#relational-dataset)。 |
    | **[!UICONTROL レコード数]** | Adobe Experience Platform のデータセットにおける先月のレコード総数。 |
    | **[!UICONTROL スキーマ]** | データセットのスキーマ。 名前を選択すると、Adobe Experience Platform のスキーマが表示されます。 |
@@ -593,11 +593,11 @@ ht-degree: 90%
    * テーブル内の各列の名前空間を表示するには、**[!UICONTROL 列名前空間を表示]**&#x200B;を有効にします。
    * サンプルデータを検索するには、![検索](/help/assets/icons/Search.svg)を使用します。
    * 表示する列を設定するには、![ColumnSetting](/help/assets/icons/ColumnSetting.svg)を選択します。 <br/> 「**[!UICONTROL テーブルをカスタマイズ]**」ダイアログ：
-     1. 表に表示する列を選択します。
-     1. **[!UICONTROL 適用]**&#x200B;を選択して選択範囲を適用するか、**[!UICONTROL キャンセル]**&#x200B;を選択して選択範囲をキャンセルします。
+     1. 表に表示する列をSelectします。
+     1. Select **[!UICONTROL 選択範囲を適用するには]**&#x200B;を適用し、選択範囲をキャンセルするには&#x200B;**[!UICONTROL キャンセル]**&#x200B;を適用します。
    * 配列またはオブジェクトデータを含む列のデータを表示するには、**[!UICONTROL 値]**&#x200B;を選択します。
 
-   **[!UICONTROL データセット情報]** ペインには、データセットに関する詳細が表示されます。 **[!UICONTROL Schema]**&#x200B;または&#x200B;**[!UICONTROL Dataset]**&#x200B;の値を選択して、新しいブラウザータブでExperience Platformの関連インターフェイスを開きます。
+   **[!UICONTROL データセット情報]** ペインには、データセットに関する詳細が表示されます。 **[!UICONTROL Schema]**&#x200B;または&#x200B;**[!UICONTROL Dataset]**&#x200B;の値をSelectして、Experience Platformで関連するインターフェイスを新しいブラウザータブで開きます。
 
    * 接続からデータセットを削除するには、![RemoveCircle](/help/assets/icons/RemoveCircle.svg) **[!UICONTROL Remove]**&#x200B;を選択します。
    * 一歩引くには、**[!UICONTROL 戻る]**&#x200B;を選択します。
@@ -656,8 +656,8 @@ ht-degree: 90%
 
 #### 統合プロファイルを作成できます
 
-1. ![編集](/help/assets/icons/Edit.svg) **[!UICONTROL 接続を編集]**&#x200B;を選択します。
-1. 編集するデータセットテーブルにリストされているデータセットの![詳細](/help/assets/icons/More.svg)を選択します。
+1. Select ![Edit](/help/assets/icons/Edit.svg) **[!UICONTROL Edit connection]**。
+1. 編集するデータセットテーブルにリストされているデータセットのSelect ![詳細](/help/assets/icons/More.svg)。
 1. ![編集](/help/assets/icons/Edit.svg) **[!UICONTROL データセットを編集]** を選択します。
 
 1. ❶ **[!UICONTROL データセット設定]**&#x200B;で、**[!UICONTROL データセットを編集：_データセット名_]**&#x200B;ダイアログで[&#x200B; データセット設定](#dataset-settings)を設定します。
@@ -685,11 +685,11 @@ ht-degree: 90%
    * テーブル内の各列の名前空間を表示するには、**[!UICONTROL 列名前空間を表示]**&#x200B;を有効にします。
    * サンプルデータを検索するには、![検索](/help/assets/icons/Search.svg)を使用します。
    * 表示する列を設定するには、![ColumnSetting](/help/assets/icons/ColumnSetting.svg)を選択します。 <br/> 「**[!UICONTROL テーブルをカスタマイズ]**」ダイアログ：
-     1. 表に表示する列を選択します。
-     1. **[!UICONTROL 適用]**&#x200B;を選択して選択範囲を適用するか、**[!UICONTROL キャンセル]**&#x200B;を選択して選択範囲をキャンセルします。
+     1. 表に表示する列をSelectします。
+     1. Select **[!UICONTROL 選択範囲を適用するには]**&#x200B;を適用し、選択範囲をキャンセルするには&#x200B;**[!UICONTROL キャンセル]**&#x200B;を適用します。
    * 配列またはオブジェクトデータを含む列のデータを表示するには、**[!UICONTROL 値]**&#x200B;を選択します。
 
-   **[!UICONTROL データセット情報]** ペインには、データセットに関する詳細が表示されます。 **[!UICONTROL Schema]**&#x200B;または&#x200B;**[!UICONTROL Dataset]**&#x200B;の値を選択して、新しいブラウザータブでExperience Platformの関連インターフェイスを開きます。
+   **[!UICONTROL データセット情報]** ペインには、データセットに関する詳細が表示されます。 **[!UICONTROL Schema]**&#x200B;または&#x200B;**[!UICONTROL Dataset]**&#x200B;の値をSelectして、Experience Platformで関連するインターフェイスを新しいブラウザータブで開きます。
 
    * 接続からデータセットを削除するには、![RemoveCircle](/help/assets/icons/RemoveCircle.svg) **[!UICONTROL Remove]**&#x200B;を選択します。
    * 一歩引くには、**[!UICONTROL 戻る]**&#x200B;を選択します。
@@ -700,8 +700,8 @@ ht-degree: 90%
 
 #### 統合プロファイルを作成できます
 
-1. ![編集](/help/assets/icons/Edit.svg) **[!UICONTROL 接続を編集]**&#x200B;を選択します。
-1. 編集するデータセットテーブルにリストされているデータセットの![詳細](/help/assets/icons/More.svg)を選択します。
+1. Select ![Edit](/help/assets/icons/Edit.svg) **[!UICONTROL Edit connection]**。
+1. 編集するデータセットテーブルにリストされているデータセットのSelect ![詳細](/help/assets/icons/More.svg)。
 1. ![編集](/help/assets/icons/Edit.svg) **[!UICONTROL データセットを編集]** を選択します。
 
 1. **[!UICONTROL データセットを編集：_データセット名_]**&#x200B;ダイアログで[データセット設定](#dataset-settings)を指定します。
@@ -760,8 +760,8 @@ ht-degree: 90%
 
 | 設定 | 説明 |
 | --- | --- |
-| **[!UICONTROL ユーザー ID]** | 使用可能な ID のドロップダウンメニューからユーザー ID を選択します。 これらの ID は、Experience Platform のデータセットのスキーマで定義されています。 ユーザー ID として ID マップを使用する方法について詳しくは、[ユーザー ID としての ID マップの使用](#use-identity-map-as-a-person-id)を参照してください。<p>選択できるユーザー ID がない場合は、スキーマでユーザー ID が定義されていないことを意味します。 詳しくは、[UI で ID フィールドを定義](https://experienceleague.adobe.com/ja/docs/experience-platform/xdm/ui/fields/identity)を参照してください。 <p>選択したユーザー ID の値は、大文字と小文字を区別するものと見なされます。 例えば、`abc123` と `ABC123` は 2 つの異なる値です。<p>イベントデータセットのユーザー ID として選択した ID の値がレコードに含まれていない場合、そのレコードはスキップされます。 |
-| **[!UICONTROL ID ステッチを有効にする]** | このイベントデータセットの[ID ステッチを有効にする](/help/stitching/overview.md)を選択します。 |
+| **[!UICONTROL ユーザー ID]** | 使用可能な ID のドロップダウンメニューからユーザー ID を選択します。 これらの ID は、Experience Platform のデータセットのスキーマで定義されています。 ユーザー ID として ID マップを使用する方法について詳しくは、[ユーザー ID としての ID マップの使用](#use-identity-map-as-a-person-id)を参照してください。<p>選択できるユーザー ID がない場合は、スキーマでユーザー ID が定義されていないことを意味します。 詳しくは、[UI で ID フィールドを定義](https://experienceleague.adobe.com/ja/docs/experience-platform/xdm/ui/fields/identity)を参照してください。 <p>選択したユーザー ID の値は、大文字と小文字を区別すると見なされます。 例えば、`abc123` と `ABC123` は 2 つの異なる値です。<p>イベントデータセットのユーザー ID として選択した ID の値がレコードに含まれていない場合、そのレコードはスキップされます。 |
+| **[!UICONTROL ID ステッチを有効にする]** | このイベントデータセットのID ステッチ [&#128279;](/help/stitching/overview.md)を有効にするには、Selectを使用します。 |
 | **[!UICONTROL タイムスタンプ]** | この設定は、Experience Platform のイベントベースのスキーマからデフォルトのタイムスタンプフィールドへと自動的に設定されます。 |
 | **[!UICONTROL データソースタイプ]** | データソースのタイプを選択します。 データソースのタイプを以下に示します。 <ul><li>[!UICONTROL Web データ]</li><li>[!UICONTROL モバイルアプリデータ]</li><li>[!UICONTROL POS データ]</li><li>[!UICONTROL CRM データ]</li><li>[!UICONTROL サーベイデータ]</li><li>[!UICONTROL コールセンターデータ]</li><li>[!UICONTROL 製品データ]</li><li> [!UICONTROL アカウントデータ]</li><li> [!UICONTROL トランザクションデータ]</li><li>[!UICONTROL 顧客フィードバックデータ]</li><li> [!UICONTROL その他]</li></ul>このフィールドは、使用中のデータソースのタイプを調査するために使用します。 |
 | **[!UICONTROL データソースの説明]** | データソースのタイプとして「その他」を選択した場合のデータソースの説明。 |
@@ -777,11 +777,11 @@ ht-degree: 90%
 
 | 設定 | 説明 |
 | --- | --- |
-| **[!UICONTROL グローバルアカウント ID]** | 接続にコンテナとしてグローバルアカウントを追加した際に適用されます。<br/>Experience Platformのデータセットスキーマで定義されている使用可能な非IDまたは非ユーザーID フィールドから、グローバルアカウント ID （アカウントの一意のID）を選択します。 ユーザーとアカウントのデータセットで関連するアカウント ID 情報が常に使用できない場合、含まれる値が行レベルでの一意のアカウント識別子として使用されます。  <p>イベントデータセットのアカウント ID として選択した ID の値がレコードに含まれていない場合、そのレコードはスキップされます。 |
+| **[!UICONTROL グローバルアカウント ID]** | 接続にコンテナとしてグローバルアカウントを追加した際に適用されます。<br/>Select Experience Platformのデータセットスキーマで定義された利用可能な非IDまたは非ID ID フィールドからグローバルアカウント ID （アカウントの一意のID）を取得します。 ユーザーとアカウントのデータセットで関連するアカウント ID 情報が常に使用できない場合、含まれる値が行レベルでの一意のアカウント識別子として使用されます。  <p>イベントデータセットのアカウント ID として選択した ID の値がレコードに含まれていない場合、そのレコードはスキップされます。 |
 | **[!UICONTROL アカウント ID]** | Experience Platform のデータセットのスキーマで定義されている使用可能な ID からアカウント ID（アカウントの一意の ID）を選択します。 接続にコンテナとしてグローバルアカウントを追加していない際に適用されます。 |
 | **[!UICONTROL 商談 ID]** | Experience Platform のデータセットのスキーマで定義されている使用可能な ID からオポチュニティ ID（オポチュニティの一意の ID）を選択します。 |
 | **[!UICONTROL 購買グループ ID]** | Experience Platform のデータセットのスキーマで定義されている使用可能な ID から購買グループ ID（購買グループの一意の ID）を選択します。 |
-| **[!UICONTROL ユーザー ID]** | 使用可能な ID のドロップダウンメニューからユーザー ID を選択します。 これらの ID は、Experience Platform 内のデータセットのスキーマで定義されています。 ユーザー ID として ID マップを使用する方法について詳しくは、[ユーザー ID としての ID マップの使用](#id-map)を参照してください。<p>選択するユーザー ID がない場合は、1 つ以上のユーザー ID がスキーマで定義されていないことを意味します。 詳しくは、[UI で ID フィールドを定義](https://experienceleague.adobe.com/ja/docs/experience-platform/xdm/ui/fields/identity)を参照してください。 <p>選択したユーザー ID の値は、大文字と小文字を区別するものと見なされます。 例えば、`abc123` と `ABC123` は 2 つの異なる値です。 |
+| **[!UICONTROL ユーザー ID]** | 使用可能な ID のドロップダウンメニューからユーザー ID を選択します。 これらの ID は、Experience Platform 内のデータセットのスキーマで定義されています。 ユーザー ID として ID マップを使用する方法について詳しくは、[ユーザー ID としての ID マップの使用](#id-map)を参照してください。<p>選択するユーザー ID がない場合は、1 つ以上のユーザー ID がスキーマで定義されていないことを意味します。 詳しくは、[UI で ID フィールドを定義](https://experienceleague.adobe.com/ja/docs/experience-platform/xdm/ui/fields/identity)を参照してください。 <p>選択したユーザー ID の値は、大文字と小文字を区別すると見なされます。 例えば、`abc123` と `ABC123` は 2 つの異なる値です。 |
 | **[!UICONTROL タイムスタンプ]** | この設定は、Experience Platform のイベントベースのスキーマからデフォルトのタイムスタンプフィールドへと自動的に設定されます。 |
 | **[!UICONTROL データソースタイプ]** | データソースのタイプを選択します。 データソースのタイプを以下に示します。 <ul><li>[!UICONTROL Web データ]</li><li>[!UICONTROL モバイルアプリデータ]</li><li>[!UICONTROL POS データ]</li><li>[!UICONTROL CRM データ]</li><li>[!UICONTROL サーベイデータ]</li><li>[!UICONTROL コールセンターデータ]</li><li>[!UICONTROL 製品データ]</li><li> [!UICONTROL アカウントデータ]</li><li> [!UICONTROL トランザクションデータ]</li><li>[!UICONTROL 顧客フィードバックデータ]</li><li> [!UICONTROL その他]</li></ul>このフィールドは、使用中のデータソースのタイプを調査するために使用します。 |
 | **[!UICONTROL データソースの説明]** | データソースのタイプとして「その他」を選択した場合のデータソースの説明。 |
@@ -1017,5 +1017,5 @@ ID マップは、[ExperienceEvent XDM](https://experienceleague.adobe.com/ja/do
 >[!MORELIKETHIS]
 >
 >* [データ取り込みの概要](/help/data-ingestion/data-ingestion.md)
->* ブログ：[Adobe Customer Journey Analytics でイベント、ルックアップ、プロファイルのデータセットを活用する方法](https://experienceleaguecommunities.adobe.com/adobe-analytics-3/how-to-leverage-event-lookup-and-profile-datasets-in-adobe-customer-journey-analytics-12699?profile.language=ja&lang=ja)
+>* ブログ：[Adobe Customer Journey Analytics でイベント、ルックアップ、プロファイルのデータセットを活用する方法](https://experienceleaguecommunities.adobe.com/adobe-analytics-3/how-to-leverage-event-lookup-and-profile-datasets-in-adobe-customer-journey-analytics-12699?lang=ja)
 

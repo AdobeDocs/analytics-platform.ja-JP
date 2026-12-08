@@ -160,7 +160,7 @@ ht-degree: 88%
     + [動作](../data-views/component-settings/behavior.md)
     + [形式](../data-views/component-settings/format.md)
     + [値を含む／除外](../data-views/component-settings/include-exclude-values.md)
-    + [指標の重複排除](../data-views/component-settings/metric-deduplication.md)
+    + [指標の重複の除外](../data-views/component-settings/metric-deduplication.md)
     + [値なしオプション](../data-views/component-settings/no-value-options.md)
     + [永続性](../data-views/component-settings/persistence.md)
     + {hide-from-toc}[範囲](/help/data-views/component-settings/scope.md)

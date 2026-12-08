@@ -1015,7 +1015,7 @@ Customer Journey Analytics では、次のデフォルトのコンテナモデ�
 
 ### 派生フィールド {#datemath-uc2-derivedfield}
 
-新しい `Days Since Visit To Shop` の派生フィールドを定義します。 [!UICONTROL DATE MATH] 関数を使用して、[!UICONTROL 重複排除範囲]が[!UICONTROL ユーザー]であるカスタム日時（[!UICONTROL 日付]で指定）と[!UICONTROL ローカル時間]（イベントデータセットの [!UICONTROL placeContext] フィールドグループから取得）の間の日数を計算するルールを定義します。 計算には最後のユーザー範囲の[!UICONTROL ローカル時間]値が使用されるように、「[!UICONTROL 最後を返す]」を選択します。 [!UICONTROL 出力精度]として「日」を選択します。
+新しい `Days Since Visit To Shop` の派生フィールドを定義します。 [!UICONTROL DATE MATH] 関数を使用して、[!UICONTROL 重複の除外範囲]が[!UICONTROL ユーザー]であるカスタム日時（[!UICONTROL 日付]で指定）と[!UICONTROL ローカル時間]（イベントデータセットの [!UICONTROL placeContext] フィールドグループから取得）の間の日数を計算するルールを定義します。 計算には最後のユーザー範囲の[!UICONTROL ローカル時間]値が使用されるように、「[!UICONTROL 最後を返す]」を選択します。 [!UICONTROL 出力精度]として「日」を選択します。
 
 ![日付計算ルールのスクリーンショット 2](assets/datemath-2.png)
 
@@ -1046,7 +1046,7 @@ Customer Journey Analytics では、次のデフォルトのコンテナモデ�
 >[!CONTEXTUALHELP]
 >id="dataview_derivedfields_deduplicate"
 >title="Deduplicate"
->abstract="この関数は、セッションレベルまたはユーザーレベルで同じ値を繰り返しカウントしないようにフィールドを設定する機能を提供します。 さらに、重複排除 ID を使用すると、特定の ID（購入 ID など）に基づいて、1 つの値（最初のインスタンスまたは最後のインスタンス）のみが使用されるようにすることができます。"
+>abstract="この関数は、セッションレベルまたはユーザーレベルで同じ値を繰り返しカウントしないようにフィールドを設定する機能を提供します。 さらに、重複の除外 ID を使用すると、特定の ID（購入 ID など）に基づいて、1 つの値（最初のインスタンスまたは最後のインスタンス）のみが使用されるようにすることができます。"
 
 
 値が複数回カウントされるのを防ぎます。
@@ -1058,7 +1058,7 @@ Customer Journey Analytics では、次のデフォルトのコンテナモデ�
 
 | 入力データタイプ | 入力 | 含まれる演算子 | 制限事項 | 出力 |
 |---|---|---|---|---|
-| <ul><li>文字列</li><li>数値</li></ul> | <ul><li>[!UICONTROL 値]：<ul><li>ルール</li><li>標準フィールド</li><li>フィールド</li><li>文字列</li></ul></li><li>[!UICONTROL 範囲]：<ul><li>ユーザー</li><li>セッション</li></ul></li><li>[!UICONTROL 重複排除 ID]：<ul><li>ルール</li><li>標準フィールド</li><li>フィールド</li><li>文字列</li></ul><li>[!UICONTROL 保持する値]：<ul><li>最初のインスタンスを維持</li><li>最後のインスタンスを維持</li></ul></li></ul> | <p>該当なし</p> | <p>派生フィールドごとに 5 つの関数</p> | <p>新しい派生フィールド</p> |
+| <ul><li>文字列</li><li>数値</li></ul> | <ul><li>[!UICONTROL 値]：<ul><li>ルール</li><li>標準フィールド</li><li>フィールド</li><li>文字列</li></ul></li><li>[!UICONTROL 範囲]：<ul><li>ユーザー</li><li>セッション</li></ul></li><li>[!UICONTROL 重複の除外 ID]：<ul><li>ルール</li><li>標準フィールド</li><li>フィールド</li><li>文字列</li></ul><li>[!UICONTROL 保持する値]：<ul><li>最初のインスタンスを維持</li><li>最後のインスタンスを維持</li></ul></li></ul> | <p>該当なし</p> | <p>派生フィールドごとに 5 つの関数</p> | <p>新しい派生フィールド</p> |
 
 {style="table-layout:auto"}
 
@@ -1079,7 +1079,7 @@ Customer Journey Analytics では、次のデフォルトのコンテナモデ�
 
 ### 派生フィールド {#deduplicate-uc1-derivedfield}
 
-`Booking Confirmation` の派生フィールドを定義します。 [!UICONTROL DEDUPLICATE] 関数を使用すると、[!UICONTROL 重複排除 ID] [!UICONTROL 予約確認 ID] を使用して[!UICONTROL 範囲] [!DNL Person] の[!UICONTROL 値] [!DNL Booking] の重複排除を行うルールを定義できます。 [!UICONTROL 最初のインスタンスを保持]を[!UICONTROL 保持する値]として選択します。
+`Booking Confirmation` の派生フィールドを定義します。 [!UICONTROL DEDUPLICATE] 関数を使用すると、[!UICONTROL 重複の除外 ID] [!UICONTROL 予約確認 ID] を使用して[!UICONTROL 範囲] [!DNL Person] の[!UICONTROL 値] [!DNL Booking] の重複の除外を行うルールを定義できます。 [!UICONTROL 最初のインスタンスを保持]を[!UICONTROL 保持する値]として選択します。
 
 ![連結ルールのスクリーンショット](assets/deduplicate-1.png)
 
@@ -1113,7 +1113,7 @@ Customer Journey Analytics では、次のデフォルトのコンテナモデ�
 
 ### 派生フィールド {#deduplicate-uc2-derivedfield}
 
-新しい `Tracking Code (deduplicated)` の派生フィールドを定義します。 [!UICONTROL DEDUPLICATE] 関数を使用すると、[!UICONTROL トラッキングコード]の重複を排除するルールを、[!UICONTROL 重複排除範囲]の[!UICONTROL セッション]と、[!UICONTROL 最初のインスタンスを保持]を[!UICONTROL 保持する値]として定義できます。
+新しい `Tracking Code (deduplicated)` の派生フィールドを定義します。 [!UICONTROL DEDUPLICATE] 関数を使用すると、[!UICONTROL トラッキングコード]の重複を排除するルールを、[!UICONTROL 重複の除外範囲]の[!UICONTROL セッション]と、[!UICONTROL 最初のインスタンスを保持]を[!UICONTROL 保持する値]として定義できます。
 
 ![連結ルールのスクリーンショット](assets/deduplicate-2.png)
 
