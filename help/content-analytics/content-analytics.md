@@ -41,13 +41,11 @@ topic_v2:
     internal-label: Machine learning
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: e3936b74ba4b4cf23e1b7235e545091a8cb546ed
+source-git-commit: 9e21b24fa4eb64ff084b406f2f780789e28591c4
 workflow-type: tm+mt
-source-wordcount: 1019
+source-wordcount: '1020'
 ht-degree: 43%
-
 ---
-
 
 # Content Analytics の概要
 
@@ -105,7 +103,7 @@ Content Analyticsでは、Experience Platform イベントデータセットか�
 
 >[!NOTE]
 >
->Privacy and Security Shield アドオンのライセンスを取得している場合、DULE ラベルまたはCustomer Managed Keysは、Content Analyticsの対象となるエクスペリエンスやアセットをカバーしていないことに注意してください。 また、Content Analytics は HIPAA 対応のサービスではありません。
+>Privacy and Security Shield アドオンのライセンスを取得している場合、データ使用ラベルやCustomer Managed Keysでは、Content Analyticsの対象となるエクスペリエンスやアセットはカバーされないことに注意してください。 また、Content Analytics は HIPAA 対応のサービスではありません。
 >
 
 >[!IMPORTANT]
@@ -118,6 +116,6 @@ Content Analyticsでは、Experience Platform イベントデータセットか�
 >
 >[Content Analytics レポート](report/report.md)
 >[Content Analytics の設定](config/configuration.md)
->[Customer Journey Analytics でのバウンス数とバウンス率の計算](https://experienceleaguecommunities.adobe.com/adobe-analytics-3/calculating-bounces-bounce-rate-in-adobe-customer-journey-analytics-options-and-implications-12722?profile.language=ja&lang=ja)
+>[Customer Journey Analytics でのバウンス数とバウンス率の計算](https://experienceleaguecommunities.adobe.com/adobe-analytics-3/calculating-bounces-bounce-rate-in-adobe-customer-journey-analytics-options-and-implications-12722?lang=ja)
 >
 
