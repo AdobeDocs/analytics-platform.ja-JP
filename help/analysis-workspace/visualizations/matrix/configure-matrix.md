@@ -46,11 +46,11 @@ ht-degree: 9%
 
    または
 
-   [&#x200B; ビジュアライゼーションの概要](/help/analysis-workspace/visualizations/freeform-analysis-visualizations.md)の「[&#x200B; ビジュアライゼーションをパネル &#x200B;](/help/analysis-workspace/visualizations/freeform-analysis-visualizations.md#add-visualizations-to-a-panel)に追加」セクションで説明されている方法で、行列ビジュアライゼーションを追加します。
+   [ ビジュアライゼーションの概要](/help/analysis-workspace/visualizations/freeform-analysis-visualizations.md)の「[ ビジュアライゼーションをパネル ](/help/analysis-workspace/visualizations/freeform-analysis-visualizations.md#add-visualizations-to-a-panel)に追加」セクションで説明されている方法で、行列ビジュアライゼーションを追加します。
 
    <!-- add screenshot of the Matrix configuration fields -->
 
-1. 次の情報を指定して、行列のビジュアライゼーションを設定します。 設定の例については、[&#x200B; マトリックスの概要](/help/analysis-workspace/visualizations/matrix/matrix.md)の[潜在的なインサイト &#x200B;](/help/analysis-workspace/visualizations/matrix/matrix.md#potential-insights)を参照してください。
+1. 次の情報を指定して、行列のビジュアライゼーションを設定します。 設定の例については、[ マトリックスの概要](/help/analysis-workspace/visualizations/matrix/matrix.md)の[潜在的なインサイト ](/help/analysis-workspace/visualizations/matrix/matrix.md#potential-insights)を参照してください。
 
    | フィールド | 関数 |
    |---------|----------|
@@ -62,7 +62,7 @@ ht-degree: 9%
 
 1. （オプション）行または列として表示されるディメンション項目を選択します。 デフォルトでは、マトリックスのビジュアライゼーションには、選択した指標の値が最も高いディメンション項目が表示されます。 代わりに特定のディメンション項目を表示するか、検索に一致するディメンション項目のみを表示するには：
 
-   1. [!UICONTROL **行ディメンション**]&#x200B;または&#x200B;[!UICONTROL **列ディメンション**] フィールドの横にある&#x200B;**フィルター** アイコン ![&#x200B; フィルター](/help/assets/icons/Filter.svg)をSelectします。 アイコンは、ディメンションを選択した後に表示されます。 _日_&#x200B;または&#x200B;_週_&#x200B;などの時間ディメンションでは使用できません。
+   1. [!UICONTROL **行ディメンション**]&#x200B;または&#x200B;[!UICONTROL **列ディメンション**] フィールドの横にある&#x200B;**フィルター** アイコン ![ フィルター](/help/assets/icons/Filter.svg)をSelectします。 アイコンは、ディメンションを選択した後に表示されます。 _日_&#x200B;または&#x200B;_週_&#x200B;などの時間ディメンションでは使用できません。
 
    1. [!UICONTROL **検索**] ダイアログで、[!UICONTROL **単語またはフレーズ**]&#x200B;に単語またはフレーズを入力します。
 
@@ -103,7 +103,7 @@ ht-degree: 9%
 
 <!-- markdownlint-enable MD034 -->
 
-[行列ビジュアライゼーション &#x200B;](#build-a-matrix-visualization)を作成する場合、[!UICONTROL **行列タイプ**] フィールドで重複数または相関強度を表示するかどうかを選択します。
+[行列ビジュアライゼーション ](#build-a-matrix-visualization)を作成する場合、[!UICONTROL **行列タイプ**] フィールドで重複数または相関強度を表示するかどうかを選択します。
 
 * [!UICONTROL **重複数**]：選択したコンテナ内で、各列ディメンション項目を持つ各行ディメンション項目に対して、どの程度の重複が存在するかを示します。 各セルには、行ディメンション項目と列ディメンション項目の両方を持つ人物、セッション、またはイベント（コンテナによって異なります）に対して選択した指標の値が表示されます。 個人またはセッションコンテナでは、他のディメンション項目を含むイベントを含め、これらの人物またはセッションからのすべてのイベントが含まれます。 重複としてカウントするユーザー、セッション、またはイベントを変更するには、[!UICONTROL **コンテナ**]&#x200B;設定を変更します。 詳しくは、[行列ビジュアライゼーションの作成](#build-a-matrix-visualization)を参照してください。
 
@@ -113,7 +113,7 @@ ht-degree: 9%
 
 マトリックスのビジュアライゼーションの右上隅にある凡例には、カラースケールが表示されます。重なりカウントの場合は低から高、相関強度の場合は負（–1）から正（+1）です。
 
-設定の例については、[&#x200B; マトリックスの概要](/help/analysis-workspace/visualizations/matrix/matrix.md)の[潜在的なインサイト &#x200B;](/help/analysis-workspace/visualizations/matrix/matrix.md#potential-insights)を参照してください。
+設定の例については、[ マトリックスの概要](/help/analysis-workspace/visualizations/matrix/matrix.md)の[潜在的なインサイト ](/help/analysis-workspace/visualizations/matrix/matrix.md#potential-insights)を参照してください。
 
 ## インサイトの表示
 
@@ -145,7 +145,7 @@ ht-degree: 9%
 
 ## トレンドデータの表示
 
-[行のビジュアライゼーション &#x200B;](/help/analysis-workspace/visualizations/line.md)で、セルの傾向データを表示できます。 線のビジュアライゼーションは、選択した指標がパネルの日付範囲でどのように変化するかを示します。 表示される行は、行列が[重複数または相関強度](#understand-overlap-count-and-correlation-strength)を示すかどうかに応じて異なります。
+[行のビジュアライゼーション ](/help/analysis-workspace/visualizations/line.md)で、セルの傾向データを表示できます。 線のビジュアライゼーションは、選択した指標がパネルの日付範囲でどのように変化するかを示します。 表示される行は、行列が[重複数または相関強度](#understand-overlap-count-and-correlation-strength)を示すかどうかに応じて異なります。
 
 トレンドデータを表示するには：
 
@@ -163,9 +163,9 @@ ht-degree: 9%
 
 ## ベンのビジュアライゼーションで重複を表示する
 
-[&#x200B; ベン ビジュアライゼーション &#x200B;](/help/analysis-workspace/visualizations/venn.md)では、行ディメンション項目とセルの列ディメンション項目の重なりを表示できます。
+[ ベン ビジュアライゼーション ](/help/analysis-workspace/visualizations/venn.md)では、行ディメンション項目とセルの列ディメンション項目の重なりを表示できます。
 
-行列のビジュアライゼーションまたはベンのビジュアライゼーションを使用するタイミングについて詳しくは、[行列の概要](/help/analysis-workspace/visualizations/matrix/matrix.md)の行列、フリーフォームテーブル、ベンまたは散布図のビジュアライゼーション [&#128279;](/help/analysis-workspace/visualizations/matrix/matrix.md#choose-between-matrix-freeform-table-venn-or-scatter-visualizations)を参照してください。
+行列のビジュアライゼーションまたはベンのビジュアライゼーションを使用するタイミングについて詳しくは、[行列の概要](/help/analysis-workspace/visualizations/matrix/matrix.md)の行列、フリーフォームテーブル、ベンまたは散布図のビジュアライゼーション ](/help/analysis-workspace/visualizations/matrix/matrix.md#choose-between-matrix-freeform-table-venn-or-scatter-visualizations)を参照してください。[
 
 ベンのビジュアライゼーションでオーバーラップを表示するには：
 
