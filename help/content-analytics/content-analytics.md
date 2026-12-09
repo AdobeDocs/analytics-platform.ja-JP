@@ -76,7 +76,7 @@ Content Analytics では、次の主要な用語を使用します。
 
 ## 仕組み
 
-Content Analyticsでは、Experience Platform イベントデータセットからwebおよびモバイルの画像ビューデータと有料メディアデータを使用して、[ コンテンツイベントデータを収集](config/datacollection.md)します。 これらのコンテンツエクスペリエンスイベントでは、Experience Platform Edge Network（Web SDK、モバイルSDK、サーバーAPI）またはExperience Platform ソースコネクタを通じてデータを収集する必要があります。
+Content Analyticsでは、Experience Platform イベントデータセットからwebおよびモバイルの画像ビューデータと有料メディアデータを使用して、[&#x200B; コンテンツイベントデータを収集](config/datacollection.md)します。 これらのコンテンツエクスペリエンスイベントでは、Experience Platform Edge Network（Web SDK、モバイルSDK、サーバーAPI）またはExperience Platform ソースコネクタを通じてデータを収集する必要があります。
 
 * 行動データは、Web SDK、モバイルSDK、Analytics Sourceコネクタを使用して収集できます。
 * 有料メディアの場合、エクスペリエンスデータは、利用可能な有料メディアソースコネクタを通じてExperience Platformで収集された有料メディアイベントデータソースから再構築されます。
@@ -84,12 +84,12 @@ Content Analyticsでは、Experience Platform イベントデータセットか�
 ![Content Analytics - 仕組み](assets/aca-overview-new-paid-media.gif)
 
 
-1. Content Analytics](config/configuration.md)用に設定された[ サイトまたはアプリにユーザーがアクセスすると、Experience Platform Webまたはモバイル SDKは、コンテンツに対するインプレッションとインタラクションを記録します。
-有料メディアデータは、ソースコネクタ（GoogleやMetaなど）から毎日データセットに収集されます。 Content Analyticsは、新しいアセットやエクスペリエンスに対して[設定された有料メディアデータセット ](config/configuration.md)を監視し、広告データセットのメタデータを使用してエクスペリエンスHTMLを構成します。 HTMLの体験は、有料メディア体験としてアセットの詳細と組み合わされています。
+1. Content Analytics[&#128279;](config/configuration.md)用に設定された サイトまたはアプリにユーザーがアクセスすると、Experience Platform Webまたはモバイル SDKは、コンテンツに対するインプレッションとインタラクションを記録します。
+有料メディアデータは、ソースコネクタ（GoogleやMetaなど）から毎日データセットに収集されます。 Content Analyticsは、新しいアセットやエクスペリエンスに対して[設定された有料メディアデータセット &#x200B;](config/configuration.md)を監視し、広告データセットのメタデータを使用してエクスペリエンスHTMLを構成します。 HTMLの体験は、有料メディア体験としてアセットの詳細と組み合わされています。
 
 1. IDおよび特徴量化サービスは、これらのインタラクション（webおよびモバイル）およびエクスペリエンス（有料メディア）を処理します。 このプロセスは、インタラクションを定義する設定されたURLの公開向けバージョンと、エクスペリエンスを定義するHTMLを再訪問する取得サービスで構成されます。 取得したすべてのURLとHTMLについて、ID サービスはエクスペリエンスとアセットを一意に識別します。 また、特徴量化サービスは、AI/マシンラーニングサービスを適用して、エクスペリエンスとアセットのメタデータと属性を発見します。
 
-1. IDおよび特徴量化サービス（[ コンポーネント、属性、およびID](/help/content-analytics/report/components.md)）の結果は、Experience Platformで関連する特定のContent Analytics データセットを更新するために使用されます。
+1. IDおよび特徴量化サービス（[&#x200B; コンポーネント、属性、およびID](/help/content-analytics/report/components.md)）の結果は、Experience Platformで関連する特定のContent Analytics データセットを更新するために使用されます。
 
 1. Customer Journey Analyticsの設定（[Connection](/help/connections/overview.md)、[Data view](/help/data-views/data-views.md)、[Workspace](/help/analysis-workspace/home.md)）では、Content Analytics データを行動データやその他のルックアップデータと組み合わせて使用できます。 この設定は、コンテンツに関する独自のマクロレベルのインサイトの基盤となります。 <br/>Content Analytics テンプレート [を使用して、Content Analytics レポートと分析をすばやく開始できます](/help/content-analytics/report/report.md#template)。
 
