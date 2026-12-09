@@ -55,10 +55,10 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 35c542234e621cd340f47015b1055d0729c963f2
+source-git-commit: e182afd27c3541b9cf06170e75d63b6b3082c724
 workflow-type: tm+mt
-source-wordcount: '7541'
-ht-degree: 91%
+source-wordcount: '7581'
+ht-degree: 90%
 ---
 
 # Customer Journey Analytics - ドキュメントのアップデート
@@ -70,6 +70,7 @@ Customer Journey Analytics ドキュメントには、初回リリース以降�
 | 機能 | 説明 |
 |---|---|
 | **2026年12月** | |
+| B2B バイヤーとアカウントの連携を強化するためのガードレール | アカウントごとのレポート可能な行に[&#x200B; ガードレール &#x200B;](/help/technotes/guardrails.md)を追加し、B2B ユーザーがルックバックウィンドウと再生頻度のステッチをアカウントに追加しました。 また、重複する行を削除し、データビューガードレールの名前を明確にしました。 |
 | 1年あたりの接続あたりの行のガードレール | 一部のデータセンターで上限が高くなっている接続ごとの行の[&#x200B; ガードレールを年](/help/technotes/guardrails.md#data-transfer-limits)ごとに更新しました。 |
 | **2026年11月** | |
 | Customer Journey Analyticsにアップグレードする際にCoworkerを使用する | アップグレード手順の生成やデータの検証など、新しいAdobe CX Enterprise Coworker機能へのリンクを含む[Adobe AnalyticsからCustomer Journey Analytics](/help/getting-started/cja-upgrade/cja-upgrade-recommendations.md)へのアップグレードを更新しました。 |
