@@ -13,7 +13,7 @@ feature_v2:
   - id: ae3aff40-b2f6-4df1-8c01-0b0720d1510f
     internal-label: AI Tools
   - id: d7a261eb-f9ac-4dd6-bd60-1637efcd3d36
-    internal-label: Conversation Insights (CJA)
+    internal-label: Conversation Insights
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
@@ -30,7 +30,7 @@ topic_v2:
     internal-label: Insights
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 113a215e26092c65d6eaf2c321f60d3f3a5015b8
+source-git-commit: 90c5f500d78fb7a9ff92f33d6e5e7f7c1f1e5043
 workflow-type: tm+mt
 source-wordcount: '1187'
 ht-degree: 18%
@@ -66,7 +66,7 @@ ht-degree: 18%
    | フィールド | 説明 |
    |---------|----------|
    | **[!UICONTROL 名前]** | 設定の名前を指定します。 |
-   | **[!UICONTROL サンドボックス]** | 接続に追加するプロンプト、応答、フィードバックイベントデータセットを含むExperience Platform サンドボックスを選択します。 選択したサンドボックスに互換性のあるデータセットがない場合は、通知が表示されます。 |
+   | **[!UICONTROL サンドボックス]** | Select接続に追加するプロンプト、応答、フィードバックイベントデータセットを含むExperience Platform サンドボックス。 選択したサンドボックスに互換性のあるデータセットがない場合は、通知が表示されます。 |
 
 1. 「**[!UICONTROL データセット]**」セクションで、次の情報を指定します。
 
@@ -74,9 +74,9 @@ ht-degree: 18%
 
    | フィールド | 説明 |
    |---------|----------|
-   | **[!UICONTROL イベントデータセットのプロンプト]** | プロンプトイベントデータを含むデータセットを選択します。 |
-   | **[!UICONTROL 応答イベントデータセット]** | 応答イベントデータを含むデータセットを選択します。 |
-   | **[!UICONTROL フィードバックイベントデータセット]** | フィードバックイベントデータを含むデータセットを選択します。 |
+   | **[!UICONTROL イベントデータセットのプロンプト]** | Select プロンプトイベントデータを含むデータセット。 |
+   | **[!UICONTROL 応答イベントデータセット]** | Select応答イベントデータを含むデータセット。 |
+   | **[!UICONTROL フィードバックイベントデータセット]** | Select フィードバックイベントデータを含むデータセット。 |
 
    データセットにプロンプトと応答の両方が含まれている場合、**[!UICONTROL プロンプトイベントデータセット]**&#x200B;と&#x200B;**[!UICONTROL 応答イベントデータセット]**&#x200B;に対して同じデータセットを選択します。
 
@@ -85,7 +85,7 @@ ht-degree: 18%
    * すべてのデータセットを利用できます。
    * Customer Journey Analytics [接続を編集する権限](/help/technotes/access-control.md)があります。
 
-1. **[!UICONTROL 接続]** セクションで、接続が既に設定されていない場合は、**[!UICONTROL 接続を選択]**&#x200B;して接続を選択します。
+1. **[!UICONTROL Connection]** セクションで、接続が既に設定されていない場合は、**[!UICONTROL Select a connection]**&#x200B;を使用して接続を選択します。
 
    ![会話インサイト接続](assets/conversation-insights-configuration-connection.png)
 
@@ -93,44 +93,44 @@ ht-degree: 18%
 
    ![会話インサイト編集接続](assets/conversation-insights-configuration-edit-connection.png)
 
-   **[!UICONTROL 接続を選択]** ダイアログで、次の操作を行います。
+   **[!UICONTROL Select a connection]** ダイアログで、次の操作を行います。
 
-   ![会話インサイト選択の接続](assets/conversation-insights-configuration-select-connection.png)
+   ![会話インサイト Select Connection](assets/conversation-insights-configuration-select-connection.png)
 
-   1. プロンプト、応答、フィードバックイベントデータセットを追加する接続の横にあるチェックボックスを選択します。
-   1. 「**[!UICONTROL 接続を使用]**」を選択します。
+   1. プロンプト、応答、フィードバックイベントデータセットを追加する接続の横にあるチェックボックスをSelectします。
+   1. Select **[!UICONTROL 接続を使用]**。
 
    * 選択する接続のリストで検索するには、![検索](/help/assets/icons/Search.svg) フィールドを使用します。
    * テーブルに表示する列を設定するには、![ColumnSetting](/help/assets/icons/ColumnSetting.svg)を選択します。 **[!UICONTROL テーブルをカスタマイズ]** ダイアログで、表示する列を選択します。 次に、**[!UICONTROL 適用]**&#x200B;を選択します。
 
-1. 「**[!UICONTROL データビュー]**」セクションで、データビューが既に設定されていない場合は、「**[!UICONTROL データビューを選択]**」を選択してデータビューを選択します。
+1. 「**[!UICONTROL データビュー]**」セクションで、データビューが既に設定されていない場合は、「**[!UICONTROL Select データビュー]**」を選択してデータビューを選択します。
 
    データビューが既に設定されている場合は、「![編集](/help/assets/icons/Edit.svg) **[!UICONTROL データビュー選択を編集]**」を選択して、データビューの選択を再設定します。
 
-   **[!UICONTROL 複数のデータビューを選択]** ダイアログ：
+   **[!UICONTROL Selectの複数のデータビュー]** ダイアログで、次の操作を行います。
 
-   ![会話インサイト データビューの選択](assets/conversation-insights-configuration-select-data-views.png)
+   ![会話インサイト Select データビュー](assets/conversation-insights-configuration-select-data-views.png)
 
-   1. 会話インサイト設定に使用する1つ以上のデータビューを選択します。
+   1. 会話インサイト設定に使用する1つ以上のデータビューをSelectします。
 
-   1. 「**[!UICONTROL データビューを使用]**」を選択して、データビューを使用します。 キャンセルするには、「キャンセル」を選択します。
+   1. Select **[!UICONTROL データビュー]**&#x200B;を使用して、データビューを使用します。 キャンセルするには、「キャンセル」を選択します。
 
    * 選択するデータビューのリストで検索するには、![検索](/help/assets/icons/Search.svg) フィールドを使用します。
    * テーブルに表示する列を設定するには、![ColumnSetting](/help/assets/icons/ColumnSetting.svg)を選択します。 **[!UICONTROL テーブルをカスタマイズ]** ダイアログで、表示する列を選択します。 次に、**[!UICONTROL 適用]**&#x200B;を選択します。
 
 1. 設定を完了するには：
 
-   * 作成されていない新しい設定の場合は、**[!UICONTROL Discard]**&#x200B;を選択します。
+   * Select **[!UICONTROL 新しい設定が作成されていないため、]**&#x200B;を破棄します。
 
-   * 保存する新しい設定で、アーティファクトを作成しない（データビューの更新など）場合は、**[!UICONTROL 後で保存]**&#x200B;を選択します。 後で設定を再確認し、設定の実際の作成を完了できます。
+   * 保存する新しいコンフィギュレーション用にSelect **[!UICONTROL 後で保存]**&#x200B;しますが、のアーティファクトを作成しません（データビューの更新など）。 後で設定を再確認し、設定の実際の作成を完了できます。
 
-   * **[!UICONTROL 作成]**&#x200B;を選択して、新しい設定を作成します。
+   * 新しい設定を作成するSelect **[!UICONTROL Create]**。
 
-   * 変更した設定を保存するには、**[!UICONTROL 保存]**&#x200B;を選択します。
+   * 変更した設定を保存するには、Select **[!UICONTROL Save]**&#x200B;してください。
 
-   * **[!UICONTROL 復元]**&#x200B;を選択して設定を復元し、設定の新しいブレンドデータセットを再生成します。
+   * Select **[!UICONTROL Restore]**&#x200B;を使用して設定を復元し、設定の新しいブレンド データセットを再生成します。
 
-   * 設定の変更を無視するには、**[!UICONTROL 終了]**&#x200B;を選択します。
+   * Select **[!UICONTROL 設定の変更を無視するには、]**&#x200B;を終了します。
 
 ## ブレンド仕様
 
@@ -155,7 +155,7 @@ ht-degree: 18%
 
 ブレンドされた会話を指定するには：
 
-1. **[!UICONTROL ブレンド仕様の設定]**&#x200B;を選択します。
+1. Select **[!UICONTROL 描画の仕様を設定]**。
 
 1. **[!UICONTROL ブレンドの仕様]** ダイアログで、各&#x200B;**[!UICONTROL フィールド名]**&#x200B;について、提案された&#x200B;**[!UICONTROL データセットの勝者]**&#x200B;を確認し、必要に応じて別のデータセットを選択します。
 
@@ -173,7 +173,7 @@ ht-degree: 18%
 
    * **[!UICONTROL 会話ID]**&#x200B;や&#x200B;**[!UICONTROL ターン ID]**&#x200B;など、特定のID フィールドに使用できる&#x200B;**[!UICONTROL データセットの勝者]**&#x200B;の選択はありません。
 
-1. **[!UICONTROL 保存]**&#x200B;を選択して、仕様を保存します。 指定をキャンセルするには、**[!UICONTROL キャンセル]**&#x200B;を選択します。
+1. Select **[!UICONTROL Save]**&#x200B;を使用して仕様を保存します。 指定をキャンセルするには、Select **[!UICONTROL キャンセル]**&#x200B;してください。
 
 ## データビューの検証
 
