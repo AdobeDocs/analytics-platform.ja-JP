@@ -38,10 +38,10 @@ topic_v2:
     internal-label: Data collection
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 06501e010875aa3838948e7b977f85b508f66299
+source-git-commit: 15411e8ab3a6c728ee5788a7f8ded22dbc49c71e
 workflow-type: tm+mt
-source-wordcount: '707'
-ht-degree: 54%
+source-wordcount: '744'
+ht-degree: 52%
 ---
 # Customer Journey Analytics へのデータレイヤー送信というアップグレードの代替案 {#data-collection-data-layer}
 
@@ -95,6 +95,8 @@ XDM オブジェクトでデータを収集する代わりに、データレイ�
 データレイヤー全体をCustomer Journey Analyticsに送信するための基本的な手順は次のとおりです。
 
 1. 実装を設定して、目的のタイミングでアドビにデータを送信し、JSON ペイロード全体がデータレイヤーになるように設定します。
+
+   サイトでAdobe Client Data Layerを使用している場合は、計算状態を`data` オブジェクトに送信します。 データストリーム [&#128279;](https://experienceleague.adobe.com/ja/docs/experience-platform/collection/acdl/web-sdk#data)でマッピングするデータレイヤーを送信するを参照してください。
 
 1. すべてのデータレイヤーの要素を、目的の XDM フィールドにマッピングします。
 

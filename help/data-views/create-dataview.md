@@ -41,10 +41,10 @@ topic_v2:
     internal-label: Governance
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 06501e010875aa3838948e7b977f85b508f66299
+source-git-commit: bee7d50a93c222e945f8a5f9a30e50a410d3f1f2
 workflow-type: tm+mt
-source-wordcount: '3192'
-ht-degree: 76%
+source-wordcount: '3274'
+ht-degree: 74%
 ---
 # データビューの作成または編集
 
@@ -130,7 +130,7 @@ Customer Journey Analytics だけでなく、Adobe Journey Optimizer を使用�
 
 <!-- markdownlint-enable MD034 -->
 
-「**[!UICONTROL Data Insights Agentに対して有効にする]**」を選択して、Data Insights Agentのデータビューを有効にします。 Data Insights Agentは、テキストプロンプトを使用してデータを迅速に分析できる生成AI会話型エージェントです。 担当者は、データビューのコンポーネントと実際のデータを使用して、Analysis Workspaceで関連するビジュアライゼーションを作成します。
+Select **[!UICONTROL Data Insights Agentに対して有効にする]** Data Insights Agentのデータビューを有効にします。 Data Insights Agentは、テキストプロンプトを使用してデータを迅速に分析できる生成AI会話型エージェントです。 担当者は、データビューのコンポーネントと実際のデータを使用して、Analysis Workspaceで関連するビジュアライゼーションを作成します。
 
 
 ### カレンダー
@@ -182,7 +182,7 @@ Customer Journey Analytics だけでなく、Adobe Journey Optimizer を使用�
 
 システムコンテナの名前を変更するには：
 
-1. ![編集](/help/assets/icons/Edit.svg)を選択して、コンテナの&#x200B;**[!UICONTROL 表示名]**&#x200B;を編集します。
+1. Select ![Edit](/help/assets/icons/Edit.svg): コンテナの&#x200B;**[!UICONTROL 表示名]**&#x200B;を編集します。
 1. コンテナの新しい名前を定義します。
 1. 「**[!UICONTROL 保存]**」を選択します。
 
@@ -197,16 +197,16 @@ Customer Journey Analytics だけでなく、Adobe Journey Optimizer を使用�
 
 カスタムコンテナを追加するには：
 
-1. **[!UICONTROL カスタムコンテナを追加]**&#x200B;を選択します。
+1. Select **[!UICONTROL カスタムコンテナを追加]**。
 1. **[!UICONTROL コンテナを追加]** ダイアログで、以下を行います。
-   1. **[!UICONTROL Container]** ドロップダウンメニューからコンテナを選択します。 例：**[!UICONTROL productListItems.productCategories]**。 選択すると、**[!UICONTROL スキーマパス]**&#x200B;と&#x200B;**[!UICONTROL スキーマタイプ]**&#x200B;の値が更新されます。
+   1. **[!UICONTROL Container]** ドロップダウンメニューからコンテナをSelectします。 例：**[!UICONTROL productListItems.productCategories]**。 選択すると、**[!UICONTROL スキーマパス]**&#x200B;と&#x200B;**[!UICONTROL スキーマタイプ]**&#x200B;の値が更新されます。
 
    1. コンテナの&#x200B;**[!UICONTROL 表示名]**&#x200B;を入力します。 例：`Product Categories`。
    1. 「**[!UICONTROL 保存]**」を選択します。
 
 カスタムコンテナを編集するには：
 
-1. **[!UICONTROL 表示名]**&#x200B;列のカスタムコンテナに![詳細](/help/assets/icons/More.svg)を選択します。
+1. **[!UICONTROL 表示名]**&#x200B;列のカスタムコンテナのSelect ![詳細](/help/assets/icons/More.svg)。
 1. コンテキストメニューから ![編集](/help/assets/icons/Edit.svg) **[!UICONTROL 編集]** を選択します。
 1. **[!UICONTROL コンテナを編集]** ダイアログで、次の操作を行います。
    1. **[!UICONTROL コンテナ]**&#x200B;または&#x200B;**[!UICONTROL 表示名]**&#x200B;またはその両方を変更します。
@@ -214,8 +214,8 @@ Customer Journey Analytics だけでなく、Adobe Journey Optimizer を使用�
 
 カスタムコンテナを削除するには：
 
-1. 表示名列のカスタムコンテナに「![詳細](/help/assets/icons/More.svg)」を選択します。
-1. コンテキストメニューから「![削除](/help/assets/icons/Delete.svg) **[!UICONTROL 削除]**」を選択します。
+1. 表示名列のカスタムコンテナのSelect ![詳細](/help/assets/icons/More.svg)。
+1. Select ![削除](/help/assets/icons/Delete.svg) **[!UICONTROL 削除]**&#x200B;をコンテキストメニューから削除します。
 
    >[!NOTE]
    >
@@ -224,9 +224,9 @@ Customer Journey Analytics だけでなく、Adobe Journey Optimizer を使用�
 
 カスタムコンテナのリストを変更するには：
 
-1. ![ColumnSetting](/help/assets/icons/ColumnSetting.svg)を選択します。
+1. Select ![ColumnSetting](/help/assets/icons/ColumnSetting.svg)。
 1. **[!UICONTROL テーブルのカスタマイズ]**&#x200B;で：
-   1. 表示する列を選択します。
+   1. 表示する列をSelectします。
    1. 「**[!UICONTROL 保存]**」を選択します。
 
 
@@ -260,7 +260,7 @@ Customer Journey Analytics だけでなく、Adobe Journey Optimizer を使用�
    * [[!UICONTROL 動作]](component-settings/behavior.md)
    * [[!UICONTROL 書式]](component-settings/format.md)
    * [[!UICONTROL 値を含める / 除外]](component-settings/include-exclude-values.md)
-   * [[!UICONTROL 指標の重複排除]](component-settings/metric-deduplication.md)
+   * [[!UICONTROL 指標の重複の除外]](component-settings/metric-deduplication.md)
    * [[!UICONTROL 値オプションなし]](component-settings/no-value-options.md)
    * [[!UICONTROL 永続性]](component-settings/persistence.md)
    * [[!UICONTROL 値のバケット化]](component-settings/value-bucketing.md)
@@ -269,7 +269,7 @@ Customer Journey Analytics だけでなく、Adobe Journey Optimizer を使用�
 
 ### 指標またはディメンションの複製
 
-指標やディメンションを複製し、特定の設定を変更することは、単一のスキーマフィールドから複数の指標やディメンションを効率的に作成する方法です。 右上の指標またはディメンションの名前の下にある「[!UICONTROL 重複]」設定を選択します。 新しいディメンションまたは指標を変更し、わかりやすい名前で保存します。
+指標やディメンションを複製し、特定の設定を変更することは、単一のスキーマフィールドから複数の指標やディメンションを効率的に作成する方法です。 右上の指標またはディメンションの名前の下にある[!UICONTROL 重複]設定をSelectします。 新しいディメンションまたは指標を変更し、わかりやすい名前で保存します。
 
 ### スキーマフィールドまたはデータセットのフィルタリング
 
@@ -340,8 +340,8 @@ Customer Journey Analytics だけでなく、Adobe Journey Optimizer を使用�
 
   * **[!UICONTROL データタイプ]** - [!UICONTROL 文字列]、[!UICONTROL 整数]、[!UICONTROL 短整数]、[!UICONTROL ブール値]、[!UICONTROL 倍精度]、[!UICONTROL バイト]、[!UICONTROL 長整数]、[!UICONTROL 日付]、[!UICONTROL 日時]から 1 つ以上のデータタイプを選択できます。
   * **[!UICONTROL データセット]** - 1 つ以上のデータセットを選択します。
-  * **[!UICONTROL データガバナンス]**: [!UICONTROL &#x200B; カスタムラベル &#x200B;]、[!UICONTROL 契約ラベル &#x200B;]、[!UICONTROL ID ラベル &#x200B;]、[!UICONTROL 機密性ラベル &#x200B;]、[!UICONTROL &#x200B; パートナーエコシステム &#x200B;]、または[!UICONTROL &#x200B; ポリシー] サブカテゴリから1つ以上のラベルを選択します。
-  * **[!UICONTROL その他]** – 次の1つ以上のオプションを選択します。
+  * **[!UICONTROL データガバナンス]**: [!UICONTROL &#x200B; カスタムラベル &#x200B;]、[!UICONTROL 契約ラベル &#x200B;]、[!UICONTROL ID ラベル &#x200B;]、[!UICONTROL 機密性ラベル &#x200B;]、[!UICONTROL &#x200B; パートナーエコシステム &#x200B;]、または[!UICONTROL &#x200B; ポリシー] サブカテゴリの1つ以上のラベルをSelectで取得します。
+  * **[!UICONTROL その他]** - Selectには、次の1つ以上のオプションがあります。
 
     * [!UICONTROL &#x200B; データを含む]
 
@@ -363,7 +363,7 @@ Customer Journey Analytics だけでなく、Adobe Journey Optimizer を使用�
 
    ![データビュー設定](assets/dataview-settings.png)
 
-1. データビュー全体に適用するセグメントを設定します。 以下の[設定（セグメント）](#settings-filters)を参照してください。
+1. データビュー全体に適用するセグメントを設定します。 以下の[設定（セグメント）](#segment-settings)を参照してください。
 1. セッションのタイムアウトと指標を設定します。 以下の[セッション設定](#session-settings)を参照してください。
 
 1. 「**[!UICONTROL 保存して続行]**」を選択して、新規または既存のデータ ビューの設定を続行します。 「**[!UICONTROL 保存]**」を選択して、既存のデータビューの設定を保存します。
@@ -371,6 +371,8 @@ Customer Journey Analytics だけでなく、Adobe Journey Optimizer を使用�
 ### 設定（セグメント） {#segment-settings}
 
 データビュー全体に適用するセグメントを追加できます。 このセグメントは、Workspace で実行するすべてのレポートに適用されます。 左側のパネルのコンポーネントから「**[!UICONTROL セグメントを追加]**」フィールドにセグメントをドラッグします。
+
+例えば、[datastream bot detection](https://experienceleague.adobe.com/ja/docs/experience-platform/datastreams/bot-detection)が有効になっているEdge Networkを通じてデータを収集する場合、各イベントには`botDetection.score` フィールドに`0`から`1`までのボットスコアが含まれます。 このフィールドを指標としてデータビューに追加し、その指標が選択しきい値以上のイベントを除外するセグメントを作成します。 このセグメントをここに追加すると、このデータビューを使用するすべてのレポートからボットトラフィックが除外されます。
 
 ### セッション設定
 

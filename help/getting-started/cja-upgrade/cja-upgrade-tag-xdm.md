@@ -28,10 +28,10 @@ topic_v2:
     internal-label: Customer journeys
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: ff8dd2ce69882beaf23249929b0a3803dbec3550
+source-git-commit: 15411e8ab3a6c728ee5788a7f8ded22dbc49c71e
 workflow-type: tm+mt
-source-wordcount: '1377'
-ht-degree: 95%
+source-wordcount: '1412'
+ht-degree: 90%
 ---
 # タグへの XDM データ収集ロジックを追加 {#upgrade-tag-xdm}
 
@@ -94,9 +94,7 @@ ht-degree: 95%
 
      ![ページ情報を使用した日付要素の作成](assets/create-dataelement-1.png)
 
-     または、データレイヤーの変数の値（`pageName` や [!UICONTROL JavaScript 変数] データ要素タイプなど）を使用して、データ要素を定義できました。
-
-     ![JavaScript 変数を使用したデータ要素の作成](assets/create-dataelement-2.png)
+     または、サイトで[Adobe Client Data Layer](https://experienceleague.adobe.com/ja/docs/experience-platform/collection/acdl/overview)を使用している場合は、代わりにデータレイヤーの値を使用することもできます。 Adobe Client Data Layer拡張機能をインストールし、その[Data layer計算状態](https://experienceleague.adobe.com/ja/docs/experience-platform/tags/extensions/client/client-data-layer/data-element-types#computed-state) データ要素タイプを`page.name`などのパスで使用します。
 
 1. 「**[!UICONTROL 保存]**」を選択します。
 
