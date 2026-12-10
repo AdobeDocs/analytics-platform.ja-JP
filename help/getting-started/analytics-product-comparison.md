@@ -23,9 +23,9 @@ topic_v2:
     internal-label: Reporting
   - id: d00e9f03-e50b-4162-b143-0c0817c937c2
     internal-label: Customer journeys
-source-git-commit: 86424aaa6a40c7d3fb4f8ae6559f9ec2dfa4c6dd
+source-git-commit: 15411e8ab3a6c728ee5788a7f8ded22dbc49c71e
 workflow-type: tm+mt
-source-wordcount: '461'
+source-wordcount: '399'
 ht-degree: 43%
 ---
 
@@ -33,14 +33,14 @@ ht-degree: 43%
 
 このページでは、主要な属性に関するCustomer Journey Analyticsのレポートツールとエクスポートツールを比較し、分析やデータ書き出しのニーズに適したツールを選択するのに役立ちます。
 
-| 製品名とヘルプリンク | [Analysis Workspace](/help/analysis-workspace/home.md) | [Report Builder](/help/report-builder/rb-overview.md) | [完全なテーブルの書き出し](/help/analysis-workspace/export/export-cloud.md) | [データフィード](/help/components/exports/cja-data-feeds/data-feed-overview.md) | [API](https://developer.adobe.com/cja-apis/docs/) | MCP | BI 拡張機能 | 同僚 |
+| 製品名とヘルプリンク | [Analysis Workspace](/help/analysis-workspace/home.md) | [Report Builder](/help/report-builder/rb-overview.md) | [完全なテーブルの書き出し](/help/analysis-workspace/export/export-cloud.md) | [データフィード](/help/components/exports/cja-data-feeds/data-feed-overview.md) | [API](https://developer.adobe.com/cja-apis/docs/) | MCP | BI 拡張機能 | Coworker |
 |---|---|---|---|---|---|---|---|---|
 | **アクセス方法** | ブラウザー | Microsoft Excel | ブラウザー | ブラウザーで設定 | RESTful API ツール | MCP対応ツール | BI ツール | MCP対応ツール |
 | **データの精度** | 集計 | 集計 | 集計 | イベント | 集計 | 集計 | 集計 | 集計 |
 | **ECIDが利用可能** | いいえ | いいえ | いいえ | はい | いいえ | いいえ | いいえ | いいえ |
 | **タイムスタンプが使用可能** | いいえ | いいえ | いいえ | はい | いいえ | いいえ | いいえ | いいえ |
 | **処理レベル** | 完全処理 | 完全に処理され、個別のリアルタイムレポートが表示されます | 完全処理 | 完全処理 | 完全処理 | 完全処理 | 完全処理 | 完全処理 |
-| **ボットフィルタリングが適用される場所** | [&#x200B; データストリーム &#x200B;](https://experienceleague.adobe.com/ja/docs/experience-platform/datastreams/bot-detection)内および/または[CJA](/help/data-views/derived-fields/derived-fields.md#simple-bot-detection)内 | [&#x200B; データストリーム &#x200B;](https://experienceleague.adobe.com/ja/docs/experience-platform/datastreams/bot-detection)内および/または[CJA](/help/data-views/derived-fields/derived-fields.md#simple-bot-detection)内 | [&#x200B; データストリーム &#x200B;](https://experienceleague.adobe.com/ja/docs/experience-platform/datastreams/bot-detection)内および/または[CJA](/help/data-views/derived-fields/derived-fields.md#simple-bot-detection)内 | [&#x200B; データストリーム &#x200B;](https://experienceleague.adobe.com/ja/docs/experience-platform/datastreams/bot-detection)内および/または[CJA](/help/data-views/derived-fields/derived-fields.md#simple-bot-detection)内 |  |  | [&#x200B; データストリーム &#x200B;](https://experienceleague.adobe.com/ja/docs/experience-platform/datastreams/bot-detection)内および/または[CJA](/help/data-views/derived-fields/derived-fields.md#simple-bot-detection)内 | |
+| **ボットフィルタリングが適用される場所** <br> [詳細情報](/help/data-views/create-dataview.md#segment-settings) | データビュー | データビュー | データビュー | データビュー | データビュー | データビュー | データビュー | データビュー |
 | **表示される行数制限（ページ分割前）** | 400 | 50,000 | 階層に応じて、300 万行、3,000 万行、1 億 5,000 万行、3 億行の制限 | 層に依存 | 50,000 | 50,000 | 50,000 | 50,000 |
 | **複数のデータビュー** | はい。プロジェクトには複数のデータビューのデータを含めることができます | はい。プロジェクトには複数のデータビューのデータを含めることができます | いいえ。書き出しには、1つのデータビューのデータのみを含めることができます | いいえ。書き出しには、1つのデータビューのデータのみを含めることができます | いいえ。各クエリは1つのデータビューのみを参照できます | いいえ。各クエリは1つのデータビューのみを参照できます | いいえ。各クエリは1つのデータビューのみを参照できます | はい、ユーザーからプロンプトが表示された場合 |
 | **ディメンション列の数** | 最大5 | ? | 最大10 | 制限なし | 最大5 | ? | ? | ? |
