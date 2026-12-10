@@ -80,7 +80,7 @@ XDM オブジェクトでデータを収集する代わりに、データレイ�
 
 ## メリットとデメリット
 
-このメソッドは、Customer Journey Analytics](/help/getting-started/cja-upgrade/cja-upgrade-alternative-appmeasurement.md)でAppMeasurement データ収集ロジックを使用する[と相互に排他的です。両方のメソッドで同じタスクが実行されます。
+このメソッドは、Customer Journey Analytics[&#128279;](/help/getting-started/cja-upgrade/cja-upgrade-alternative-appmeasurement.md)でAppMeasurement データ収集ロジックを使用すると相互に排他的です。両方のメソッドで同じタスクが実行されます。
 
 次に、このアップグレードの代替手段を使用する利点と欠点を示します。
 
@@ -96,7 +96,7 @@ XDM オブジェクトでデータを収集する代わりに、データレイ�
 
 1. 実装を設定して、目的のタイミングでアドビにデータを送信し、JSON ペイロード全体がデータレイヤーになるように設定します。
 
-   サイトでAdobe Client Data Layerを使用している場合は、計算状態を`data` オブジェクトに送信します。 データストリーム ](https://experienceleague.adobe.com/en/docs/experience-platform/collection/acdl/web-sdk#data)でマッピングするデータレイヤーを[送信するを参照してください。
+   サイトでAdobe Client Data Layerを使用している場合は、計算状態を`data` オブジェクトに送信します。 データストリーム [&#128279;](https://experienceleague.adobe.com/en/docs/experience-platform/collection/acdl/web-sdk#data)でマッピングするデータレイヤーを送信するを参照してください。
 
 1. すべてのデータレイヤーの要素を、目的の XDM フィールドにマッピングします。
 

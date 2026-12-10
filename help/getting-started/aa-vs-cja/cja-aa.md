@@ -130,7 +130,7 @@ ht-degree: 96%
 | **異常値検出** | フルサポート |
 | **アセットの転送** | フルサポート |
 | **アトリビューション機能** | フルサポート |
-| **ボット検出** | フルサポート。 [ データストリームボット検出](https://experienceleague.adobe.com/ja/docs/experience-platform/datastreams/bot-detection)は、`botDetection.score` フィールドの各イベントにボットスコアを追加します。これにより、ボットデータを含めるセグメントや除外するセグメントを作成できます。 [簡易ボット検出](/help/data-views/derived-fields/derived-fields.md#botdetection)派生フィールドテンプレートを使用することもできます。 |
+| **ボット検出** | フルサポート。 [&#x200B; データストリームボット検出](https://experienceleague.adobe.com/ja/docs/experience-platform/datastreams/bot-detection)は、`botDetection.score` フィールドの各イベントにボットスコアを追加します。これにより、ボットデータを含めるセグメントや除外するセグメントを作成できます。 [簡易ボット検出](/help/data-views/derived-fields/derived-fields.md#botdetection)派生フィールドテンプレートを使用することもできます。 |
 | **計算指標** | フルサポート。 従来の Analysis Workspace の既存の計算指標は、Customer Journey Analytics に移植されません。 |
 | **カレンダーイベント** | フルサポート。 カレンダーイベントは、ワークスペースの[注釈](/help/components/annotations/overview.md)として実装されています。 |
 | **CSV のダウンロード** | フルサポート |
