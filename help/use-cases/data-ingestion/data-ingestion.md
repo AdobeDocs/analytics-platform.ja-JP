@@ -55,7 +55,7 @@ Customer Journey Analytics へのデータの取り込みには、様々なオ�
 
 ### Adobe Experience Platform（以前の [!UICONTROL Launch]）のタグを使用する場合
 
-1. [まだデータレイヤーを作成していない場合は、](https://experienceleague.adobe.com/en/docs/analytics/implementation/prepare/data-layer)します。 データレイヤーとは、実装で使用するデータを公開する、サイト上のJavaScript構造のことです。 データレイヤーを使用すると、実装をより詳細に制御することができ、メンテナンスが容易になります。 Adobeでは、[Adobe Client Data Layer](https://experienceleague.adobe.com/en/docs/experience-platform/collection/acdl/overview)をお勧めします。
+1. [まだデータレイヤーを作成していない場合は、](https://experienceleague.adobe.com/ja/docs/analytics/implementation/prepare/data-layer)します。 データレイヤーとは、実装で使用するデータを公開する、サイト上のJavaScript構造のことです。 データレイヤーを使用すると、実装をより詳細に制御することができ、メンテナンスが容易になります。 Adobeでは、[Adobe Client Data Layer](https://experienceleague.adobe.com/ja/docs/experience-platform/collection/acdl/overview)をお勧めします。
 1. [Adobe Experience Platform タグ](https://experienceleague.adobe.com/docs/analytics/implementation/launch/overview.html?lang=ja)を使用して、データ収集用のコードをサイトに導入します（まだ導入していない場合）。 このタグ管理ソリューションを使用すると、他のタグ要件と共に Analytics コードを導入できます。 タグは、他のソリューションや製品との統合を提供し、カスタムコードの導入に対応します。 これらのタスクはすべて、組織内の開発チームに依頼してサイト上のコードを更新してもらわなくても実行できます。
 1. Adobe Experience Platform で [Adobe Analytics ソースコネクタ](https://experienceleague.adobe.com/docs/experience-platform/sources/ui-tutorials/create/adobe-applications/analytics.html?lang=ja)を作成します。 このソースコネクタは、[エクスペリエンスデータモデル（XDM）システム](https://experienceleague.adobe.com/docs/experience-platform/xdm/home.html?lang=ja)と呼ばれる、標準化されたフレームワーク内で Experience Platform に Analytics データを取り込みます。 詳しくは、[Customer Journey Analytics での Adobe Analytics レポートスイートデータの利用](/help/getting-started/aa-vs-cja/aa-data-in-cja.md)を参照してください。
 1. [Customer Journey Analytics](https://experienceleague.adobe.com/docs/analytics-platform/using/cja-overview/cja-getting-started.html?lang=ja) を使用して、クロスチャネルレポートのための 1 つ以上の接続とデータ表示を作成します。
@@ -83,7 +83,7 @@ Adobe Experience Platform では、複数のソースからのデータを統合
 
 ## Google Analytics データを取り込んで Customer Journey Analytics で分析する
 
-[Customer Journey Analyticsを使用して Google Analytics データを解析する方法](https://experienceleague.adobe.com/docs/platform-learn/comprehensive-technical-tutorial-v22/module12/ex5.html)について、このチュートリアルをご確認ください。
+[Customer Journey Analyticsを使用して Google Analytics データを解析する方法](https://experienceleague.adobe.com/docs/platform-learn/comprehensive-technical-tutorial-v22/module12/ex5.html?lang=ja)について、このチュートリアルをご確認ください。
 
 ## Bulk Data Insertion APIを使用してデータをAnalyticsに取り込み、Experience PlatformのAnalytics ソースコネクタを介して取り込みます
 

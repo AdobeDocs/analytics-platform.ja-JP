@@ -343,7 +343,7 @@ Web SDKはEdge NetworkからECIDを取得するので、[!UICONTROL Experience C
 
      ![ページ情報を使用した日付要素の作成](./assets/create-dataelement-1.png)
 
-     または、サイトで[Adobe Client Data Layer](https://experienceleague.adobe.com/en/docs/experience-platform/collection/acdl/overview)を使用している場合は、代わりにデータレイヤーの値を使用することもできます。 Adobe Client Data Layer拡張機能をインストールし、その[Data layer計算状態](https://experienceleague.adobe.com/en/docs/experience-platform/tags/extensions/client/client-data-layer/data-element-types#computed-state) データ要素タイプを`page.name`などのパスで使用します。
+     または、サイトで[Adobe Client Data Layer](https://experienceleague.adobe.com/ja/docs/experience-platform/collection/acdl/overview)を使用している場合は、代わりにデータレイヤーの値を使用することもできます。 Adobe Client Data Layer拡張機能をインストールし、その[Data layer計算状態](https://experienceleague.adobe.com/ja/docs/experience-platform/tags/extensions/client/client-data-layer/data-element-types#computed-state) データ要素タイプを`page.name`などのパスで使用します。
 
    - 「**[!UICONTROL 保存]**」を選択します。
 

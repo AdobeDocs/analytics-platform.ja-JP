@@ -96,7 +96,7 @@ XDM オブジェクトでデータを収集する代わりに、データレイ�
 
 1. 実装を設定して、目的のタイミングでアドビにデータを送信し、JSON ペイロード全体がデータレイヤーになるように設定します。
 
-   サイトでAdobe Client Data Layerを使用している場合は、計算状態を`data` オブジェクトに送信します。 データストリーム [&#128279;](https://experienceleague.adobe.com/en/docs/experience-platform/collection/acdl/web-sdk#data)でマッピングするデータレイヤーを送信するを参照してください。
+   サイトでAdobe Client Data Layerを使用している場合は、計算状態を`data` オブジェクトに送信します。 データストリーム [&#128279;](https://experienceleague.adobe.com/ja/docs/experience-platform/collection/acdl/web-sdk#data)でマッピングするデータレイヤーを送信するを参照してください。
 
 1. すべてのデータレイヤーの要素を、目的の XDM フィールドにマッピングします。
 
