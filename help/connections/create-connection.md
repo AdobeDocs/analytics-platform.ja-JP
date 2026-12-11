@@ -5,6 +5,7 @@ exl-id: b4ac37ca-213b-4118-85e1-8e8f98553c6c
 solution: Customer Journey Analytics
 feature: Connections
 role: Admin
+hold: true
 TQID: 'https://experienceleague.adobe.com/90JULA8fFxPQSbVLHr3hJ8o5algJAfNz9SjjLFecyJc'
 product_v2:
   - id: e98b7246-966c-4318-9e95-cad2f7a17dc7
@@ -33,10 +34,10 @@ topic_v2:
     internal-label: Troubleshooting
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: cc31e50f01da63eaf1e7b6eb8465d187485b7816
+source-git-commit: ab6df3f1929a8a189878c3bdf394cf99b4b99230
 workflow-type: tm+mt
-source-wordcount: '10677'
-ht-degree: 90%
+source-wordcount: '11011'
+ht-degree: 86%
 ---
 # 接続の作成または編集 {#create-or-edit-a-connection}
 
@@ -194,18 +195,18 @@ ht-degree: 90%
 <!-- End of contextual help entries for CJA connection dialogs -->
 
 
-接続の作成および編集用のワークフローでは、補助的なワークフローにより、すべてのデータセットと接続の設定が画面中央に表示されます。 詳細なデータセットの選択、設定、確認のエクスペリエンスを提供します。 また、[データセットのタイプ](#dataset-types)、サイズ、スキーマ、データセット ID、バッチステータス、バックフィルステータス、ID などの重要な情報を指定できるので、誤った接続設定のリスクを軽減できます。 機能の概要を以下に示します。
+接続の作成および編集用のワークフローでは、補助的なワークフローにより、すべてのデータセットと接続の設定が画面中央に表示されます。 このワークフローでは、詳細なデータセット選択、設定、レビューエクスペリエンスが提供されます。 ワークフローでは、[ データセットの種類](#dataset-types)、サイズ、スキーマ、ID、ステータス、IDなどの重要な情報を指定して、設定エラーを減らすことができます。 機能の概要を以下に示します。
 
 * 接続を作成する際に、ローリングデータ保持ウィンドウを有効にすることができます。
 * 接続にデータセットを追加したり削除したりできます。 （データセットを削除すると、接続からデータセットが削除され、関連付けられたすべてのデータビューおよび基になる Analysis Workspace プロジェクトに影響します）。
 * データセットごとにバックフィルデータを有効にしたり、リクエストしたりできます。
-* 例えば、別のバックフィルをリクエストするために、データセットを編集できます。
+* 別のバックフィルをリクエストするには、データセットを編集します。
 * データセットごとに既存のデータを読み込むことができます。
 
 
 >[!BEGINSHADEBOX]
 
-デモ動画については、![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [&#x200B; データソースへの接続](https://experienceleague.adobe.com/ja/docs/customer-journey-analytics-learn/tutorials/connections/connecting-customer-journey-analytics-to-data-sources-in-platform){target="_blank"}を参照してください。
+デモ動画については、![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [ データソースへの接続](https://experienceleague.adobe.com/en/docs/customer-journey-analytics-learn/tutorials/connections/connecting-customer-journey-analytics-to-data-sources-in-platform){target="_blank"}を参照してください。
 
 >[!ENDSHADEBOX]
 
@@ -241,7 +242,7 @@ ht-degree: 90%
 
 ### Customer Journey Analytics
 
-**[!UICONTROL 接続]**／**[!UICONTROL *接続の名前&#x200B;*]**&#x200B;画面で、次の手順を実行します。
+**[!UICONTROL 接続]**／**[!UICONTROL *接続の名前&#x200B;*]**画面で、次の手順を実行します。
 
 ![名称未設定の接続設定](assets/create-conn1.png)
 
@@ -267,7 +268,7 @@ ht-degree: 90%
    | **[!UICONTROL レコード数]** | Adobe Experience Platform のデータセットにおける先月のレコード総数。 |
    | **[!UICONTROL スキーマ]** | Adobe Experience Platform で作成されたデータセット基づく[スキーマ](https://experienceleague.adobe.com/ja/docs/experience-platform/xdm/schema/composition)。 |
    | **[!UICONTROL データセットタイプ]** | Customer Journey Analytics は、この接続に追加した各データセットに対して、受信するデータに基づいて[データセットタイプ](#dataset-types)を自動的に設定します。 データセットには、イベントデータ、プロファイルデータおよびルックアップデータの 3 種類があります。 データセットのタイプについて詳しくは、次の表を参照してください。 |
-   | **[!UICONTROL ステッチ]** | 接続UI[&#128279;](/help/stitching/use-stitching-ui.md)でデータセットのステッチが[有効になっている場合、値は&#x200B;**[!UICONTROL true]**&#x200B;です。 それ以外の場合、値は&#x200B;**[!UICONTROL false]**&#x200B;です。 ステッチ プロシージャ &#x200B;](/help/stitching//use-stitching.md)に対する リクエストの結果であるステッチされたデータセットは、このテーブルでステッチされたものとして識別されず、デフォルトでは&#x200B;**[!UICONTROL false]**&#x200B;の値を持ちます。 |
+   | **[!UICONTROL ステッチ]** | 接続UI](/help/stitching/use-stitching-ui.md)でデータセットのステッチが[有効になっている場合、値は&#x200B;**[!UICONTROL true]**&#x200B;です。 それ以外の場合、値は&#x200B;**[!UICONTROL false]**&#x200B;です。 ステッチ プロシージャ ](/help/stitching//use-stitching.md)に対する[ リクエストの結果であるステッチされたデータセットは、このテーブルでステッチされたものとして識別されず、デフォルトでは&#x200B;**[!UICONTROL false]**&#x200B;の値を持ちます。 |
    | **[!UICONTROL 精度]** | データセット内のデータの精度。概要データセットにのみ適用できます。 |
    | **[!UICONTROL データソースタイプ]** | データセットのデータソースタイプ。 概要データセットには適用できません。 |
    | **[!UICONTROL ユーザー ID]** | データセットの人物ベースのレポートをサポートするために使用されるユーザー ID。 |
@@ -282,7 +283,7 @@ ht-degree: 90%
 
 [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/ja/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}
 
-**[!UICONTROL 接続]**／**[!UICONTROL *接続の名前&#x200B;*]**&#x200B;画面で、次の手順を実行します。
+**[!UICONTROL 接続]**／**[!UICONTROL *接続の名前&#x200B;*]**画面で、次の手順を実行します。
 
 ![名称未設定の接続設定](assets/create-conn1-b2b.png)
 
@@ -330,7 +331,7 @@ ht-degree: 90%
 
 >[!NOTE]
 >
->任意のタイプのデータセットの行の日付および日時フィールドの 1900年より前の値は、行が取り込まれる前に `null` の値に置き換えられます。<br/>イベントデータセットまたは概要データセット内のタイムスタンプ値が 1900年より前の行は、取り込みからドロップされます。
+>日付フィールドと日時フィールドの1900より前の値は、取り込み前に`null`に置き換えられます。<br/>1900より前のタイムスタンプを持つイベントまたはサマリーデータセットの行がドロップされます。
 
 
 {{relational-model-based}}
@@ -531,8 +532,8 @@ ht-degree: 90%
 | データセットタイプ | 説明 | タイムスタンプ | スキーマ | ユーザー ID <br/> アカウント ID [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/ja/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"} |
 |---|---|---|---|---|
 | **[!UICONTROL イベント]** | イベントの時間を表すデータ。 例えば、web 訪問数、インタラクション、トランザクション、POS データ、サーベイデータ、広告インプレッション データなどがあります。 このデータは、顧客 ID または Cookie ID とタイムスタンプを含む一般的なクリックストリームデータである可能性があります。 イベントデータでは、個人IDとしてどのIDを使用するかを柔軟に設定できます。 | [!UICONTROL Experience Platform] のイベントベースのスキーマからデフォルトのタイムスタンプフィールドへと設定されます。 | *時系列*&#x200B;動作を持つ XDM クラスに基づいたビルトインスキーマまたはカスタムスキーマ。 例には、*XDM エクスペリエンスイベント*&#x200B;や *XDM 決定イベント*&#x200B;が含まれます。 | 含めるユーザー ID またはアカウント ID [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/ja/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"} を選択できます。 Experience Platformで定義された各データセットスキーマには、1つ以上のIDを独自に定義し、ID名前空間に関連付けることができます。 これらの ID はいずれも、ユーザー ID またはアカウント ID [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/ja/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"} として使用できます。 例えば、cookie ID、ステッチ ID、ユーザー ID、トラッキングコード、アカウント ID [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/ja/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"} などがあります。 |
-| **[!UICONTROL ルックアップ]** | すべてのデータセットタイプ（プロファイルデータセット、ルックアップデータセット、イベントデータセット）内のフィールドのルックアップとしてデータセットを追加できます（後者は常にサポートされていました）。 この追加機能により、B2B を含む複雑なデータモデルをサポートする Customer Journey Analytics の機能が拡張されます。 このデータは、イベント、プロファイルまたはルックアップデータにある値やキーを検索するために使用します。 最大 3 レベルのルックアップを追加できます 例えば、イベントデータ内の数値 ID を製品名にマッピングするルックアップデータをアップロードできます。 詳しくは、[B2B の例](/help/use-cases/b2b/example.md)を参照してください。 <br/><br/>**メモ**: <ul><li>[派生フィールド &#x200B;](/help/data-views/derived-fields/derived-fields.md)は、接続内のルックアップに一致するキーとして使用できません。</li><li>[顧客管理キー](/help/privacy/cmk.md)および[&#x200B; アドホックデータセット &#x200B;](#ad-hoc-dataset)では、大規模なルックアップはサポートされていません。</li></ul> | 該当なし | *XDM 個別プロファイル*&#x200B;クラスを除いて、*レコード*&#x200B;動作を持つ XDM クラスに基づいたビルトインスキーマまたはカスタムスキーマ。 | 該当なし |
-| **[!UICONTROL プロファイル]** | [!UICONTROL イベント]データ内のアカウント、ユーザーまたは顧客に適用されるデータ。 例えば、顧客に関する CRM データをアップロードできます。 | 該当なし | *XDM 個別プロファイル*&#x200B;クラスに基づいたビルトインスキーマまたはカスタムスキーマ。 | 含めるユーザー ID／アカウント ID [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/ja/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"} を選択できます。 [!DNL Experience Platform] で定義された各データセット（概要データセットを除く）には、1 つ以上のユーザー ID またはアカウント ID [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/ja/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"} セットが定義されています。 例えば、Cookie ID、ステッチ ID、ユーザー ID、トラッキングコード、アカウント ID などがあります。<br>![ユーザー ID &#x200B;](assets/person-id.png)**メモ**：異なる ID のデータセットを含む接続を作成すると、レポートに反映されます。 データセットを結合するには、データセットをまたいで同じユーザー ID またはアカウント ID [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/ja/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"} を使用する必要があります。 |
+| **[!UICONTROL ルックアップ]** | すべてのデータセットタイプ（プロファイルデータセット、ルックアップデータセット、イベントデータセット）内のフィールドのルックアップとしてデータセットを追加できます（後者は常にサポートされていました）。 この追加機能により、B2B を含む複雑なデータモデルをサポートする Customer Journey Analytics の機能が拡張されます。 このデータは、イベント、プロファイルまたはルックアップデータにある値やキーを検索するために使用します。 最大 3 レベルのルックアップを追加できます 例えば、イベントデータ内の数値 ID を製品名にマッピングするルックアップデータをアップロードできます。 詳しくは、[B2B の例](/help/use-cases/b2b/example.md)を参照してください。 <br/><br/>**メモ**: <ul><li>[派生フィールド ](/help/data-views/derived-fields/derived-fields.md)は、接続内のルックアップに一致するキーとして使用できません。</li><li>[顧客管理キー](/help/privacy/cmk.md)および[ アドホックデータセット ](#ad-hoc-dataset)では、大規模なルックアップはサポートされていません。</li></ul> | 該当なし | *XDM 個別プロファイル*&#x200B;クラスを除いて、*レコード*&#x200B;動作を持つ XDM クラスに基づいたビルトインスキーマまたはカスタムスキーマ。 | 該当なし |
+| **[!UICONTROL プロファイル]** | [!UICONTROL イベント]データ内のアカウント、ユーザーまたは顧客に適用されるデータ。 例えば、顧客に関する CRM データをアップロードできます。 | 該当なし | *XDM 個別プロファイル*&#x200B;クラスに基づいたビルトインスキーマまたはカスタムスキーマ。 | 含めるユーザー ID／アカウント ID [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/ja/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"} を選択できます。 [!DNL Experience Platform] で定義された各データセット（概要データセットを除く）には、1 つ以上のユーザー ID またはアカウント ID [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/ja/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"} セットが定義されています。 例えば、Cookie ID、ステッチ ID、ユーザー ID、トラッキングコード、アカウント ID などがあります。<br>![ユーザー ID ](assets/person-id.png)**メモ**：異なる ID のデータセットを含む接続を作成すると、レポートに反映されます。 データセットを結合するには、データセットをまたいで同じユーザー ID またはアカウント ID [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/ja/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"} を使用する必要があります。 |
 | **概要** | 個人の人物 ID に関連付けられていない時系列データ。 概要データは、キャンペーンなど、様々な集計レベルでの集計データを表します。 このデータを Customer Journey Analytics で使用して、様々なユースケースをサポートできます。 詳しくは、[概要データ](/help/data-views/summary-data.md)を参照してください。 | Experience Platform のイベントベースの概要指標スキーマのデフォルトのタイムスタンプフィールドに自動的に設定されます。 時間単位または日単位の精度のみがサポートされます。 | *XDM 概要指標*&#x200B;クラスに基づいたビルトインスキーマまたはカスタムスキーマ。 | 該当なし |
 
 または、上記のデータセットタイプは、汎用の XDM ベースのスキーマではなく、アドホックスキーマまたはリレーショナルスキーマに基づく場合があります。
@@ -568,7 +569,7 @@ ht-degree: 90%
    | **[!UICONTROL データセット ID]** | データセットの ID。 |
    | **[!UICONTROL 最終更新日]** | データセットの最終更新日タイムスタンプ。 |
 
-   * データセットのリストに表示される列を変更するには、![ColumnSetting](/help/assets/icons/ColumnSetting.svg)を選択し、[!UICONTROL &#x200B; テーブルをカスタマイズ &#x200B;] ダイアログに表示する列を選択します。
+   * データセットのリストに表示される列を変更するには、![ColumnSetting](/help/assets/icons/ColumnSetting.svg)を選択し、[!UICONTROL  テーブルをカスタマイズ ] ダイアログに表示する列を選択します。
    * 特定のデータセットを検索するには、「![検索](/help/assets/icons/Search.svg)」検索フィールドを使用します。
    * 選択したデータセットの表示と非表示を切り替えるには、![SelectBoxAll](/help/assets/icons/SelectBoxAll.svg) **[!UICONTROL 選択したデータセットを非表示]**&#x200B;または&#x200B;**[!UICONTROL 選択したデータセットを表示]**&#x200B;を選択します。
    * 選択したデータセットのリストからデータセットを削除するには、「![閉じる](/help/assets/icons2/Close.svg)」を使用します。 選択したすべてのデータセットを削除するには、「**[!UICONTROL すべてクリア]**」を選択します。
@@ -660,7 +661,7 @@ ht-degree: 90%
 1. 編集するデータセットテーブルにリストされているデータセットのSelect ![詳細](/help/assets/icons/More.svg)。
 1. ![編集](/help/assets/icons/Edit.svg) **[!UICONTROL データセットを編集]** を選択します。
 
-1. ❶ **[!UICONTROL データセット設定]**&#x200B;で、**[!UICONTROL データセットを編集：_データセット名_]**&#x200B;ダイアログで[&#x200B; データセット設定](#dataset-settings)を設定します。
+1. ❶ **[!UICONTROL データセット設定]**&#x200B;で、**[!UICONTROL データセットを編集：_データセット名_]**ダイアログで[ データセット設定](#dataset-settings)を設定します。
 
    ![データセットを編集](assets/edit-dataset-b2c.png)
 
@@ -689,7 +690,7 @@ ht-degree: 90%
      1. Select **[!UICONTROL 選択範囲を適用するには]**&#x200B;を適用し、選択範囲をキャンセルするには&#x200B;**[!UICONTROL キャンセル]**&#x200B;を適用します。
    * 配列またはオブジェクトデータを含む列のデータを表示するには、**[!UICONTROL 値]**&#x200B;を選択します。
 
-   **[!UICONTROL データセット情報]** ペインには、データセットに関する詳細が表示されます。 **[!UICONTROL Schema]**&#x200B;または&#x200B;**[!UICONTROL Dataset]**&#x200B;の値をSelectして、Experience Platformで関連するインターフェイスを新しいブラウザータブで開きます。
+   **[!UICONTROL データセット情報]** ペインには、データセットに関する詳細が表示されます。 **[!UICONTROL Schema]**&#x200B;または&#x200B;**[!UICONTROL Dataset]**&#x200B;の値をSelectして、Experience Platformのインターフェイスを新しいタブで開きます。
 
    * 接続からデータセットを削除するには、![RemoveCircle](/help/assets/icons/RemoveCircle.svg) **[!UICONTROL Remove]**&#x200B;を選択します。
    * 一歩引くには、**[!UICONTROL 戻る]**&#x200B;を選択します。
@@ -704,7 +705,7 @@ ht-degree: 90%
 1. 編集するデータセットテーブルにリストされているデータセットのSelect ![詳細](/help/assets/icons/More.svg)。
 1. ![編集](/help/assets/icons/Edit.svg) **[!UICONTROL データセットを編集]** を選択します。
 
-1. **[!UICONTROL データセットを編集：_データセット名_]**&#x200B;ダイアログで[データセット設定](#dataset-settings)を指定します。
+1. **[!UICONTROL データセットを編集：_データセット名_]**ダイアログで[データセット設定](#dataset-settings)を指定します。
 
    ![データセットを編集](assets/edit-dataset-b2b.png)
 
@@ -720,7 +721,7 @@ ht-degree: 90%
 
 ### データセット設定
 
-データセットの追加や既存のデータセットの編集を行う場合は、データセットごとにデータセット設定を指定します。 使用可能な設定は、[データセットのタイプ](#dataset-types)によって異なり、一部のデータセットのタイプでは、接続のタイプ（ユーザーベースまたは [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/ja/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"} アカウントベース）によっても異なります。
+データセットの追加や既存のデータセットの編集を行う場合は、データセットごとにデータセット設定を指定します。 利用できる設定は、[ データセットの種類](#dataset-types)と接続の種類（個人ベースまたは[!BADGE B2B edition]{type=Informative url="https://experienceleague.adobe.com/ja/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"} アカウントベース）によって異なります。
 
 すべてのデータセットとデータセットタイプには、新しいデータを読み込むかどうかや、バックフィルをリクエストするかどうかなどの[一般的な設定と詳細](#general-dataset-settings-and-details)があります。
 
@@ -733,12 +734,12 @@ ht-degree: 90%
 >[!CONTEXTUALHELP]
 >id="connection_eventdataset_rowfilter"
 >title="行フィルタリングを有効にする"
->abstract="行フィルターは、Customer Journey Analytics に取り込むイベントを決定します。 包含ルールに一致するイベントのみが取り込まれます。 その他のすべてのイベントは永続的に除外され、Customer Journey Analytics でのレポート、セグメント化、または分析に使用できなくなります。<ul><li>最大 10 個のフィルターを作成できます。</li><li> フィルターの変更は、変更後に取り込まれた新しいデータにのみ適用され、以前に取り込まれたデータに遡って影響を与えたり、過去のバックフィルをトリガーしたりすることはありません。</li></ul>"
+>abstract="行フィルターは、Customer Journey Analytics に取り込むイベントを決定します。 包含ルールに一致するイベントのみが取り込まれます。 その他のイベントはすべて永続的に除外され、Customer Journey Analyticsでのレポート、セグメント化、分析には使用できません。<ul><li>最大 10 個のフィルターを作成できます。</li><li> フィルターの変更は、変更後に取り込まれた新しいデータにのみ適用され、以前に取り込まれたデータに遡って影響を与えたり、過去のバックフィルをトリガーしたりすることはありません。</li></ul>"
 
 >[!CONTEXTUALHELP]
 >id="connection_eventdataset_rowfilter_field"
 >title="フィールド"
->abstract="条件に使用するイベントデータセットからフィールドを選択します。 任意のタイプの任意のフィールドを使用できます。"
+>abstract="条件に使用するデータセットのフィールドをSelectします。 任意のタイプの任意のフィールドを使用できます。"
 
 >[!CONTEXTUALHELP]
 >id="connection_eventdataset_rowfilter_operator"
@@ -761,8 +762,9 @@ ht-degree: 90%
 | 設定 | 説明 |
 | --- | --- |
 | **[!UICONTROL ユーザー ID]** | 使用可能な ID のドロップダウンメニューからユーザー ID を選択します。 これらの ID は、Experience Platform のデータセットのスキーマで定義されています。 ユーザー ID として ID マップを使用する方法について詳しくは、[ユーザー ID としての ID マップの使用](#use-identity-map-as-a-person-id)を参照してください。<p>選択できるユーザー ID がない場合は、スキーマでユーザー ID が定義されていないことを意味します。 詳しくは、[UI で ID フィールドを定義](https://experienceleague.adobe.com/ja/docs/experience-platform/xdm/ui/fields/identity)を参照してください。 <p>選択したユーザー ID の値は、大文字と小文字を区別すると見なされます。 例えば、`abc123` と `ABC123` は 2 つの異なる値です。<p>イベントデータセットのユーザー ID として選択した ID の値がレコードに含まれていない場合、そのレコードはスキップされます。 |
-| **[!UICONTROL ID ステッチを有効にする]** | このイベントデータセットのID ステッチ [&#128279;](/help/stitching/overview.md)を有効にするには、Selectを使用します。 |
-| **[!UICONTROL タイムスタンプ]** | この設定は、Experience Platform のイベントベースのスキーマからデフォルトのタイムスタンプフィールドへと自動的に設定されます。 |
+| **[!UICONTROL ID ステッチを有効にする]** | このイベントデータセットのID ステッチ ](/help/stitching/overview.md)を[有効にするには、Selectを使用します。 |
+| **[!UICONTROL タイムスタンプ]** | この設定は、Experience Platform のイベントベースのスキーマにおけるデフォルトのタイムスタンプフィールドに自動的に設定されます。 |
+| **[!UICONTROL 行のフィルタリングを有効にする]** | Selectで[行のフィルタリングを有効にする](#enable-row-filtering)。 |
 | **[!UICONTROL データソースタイプ]** | データソースのタイプを選択します。 データソースのタイプを以下に示します。 <ul><li>[!UICONTROL Web データ]</li><li>[!UICONTROL モバイルアプリデータ]</li><li>[!UICONTROL POS データ]</li><li>[!UICONTROL CRM データ]</li><li>[!UICONTROL サーベイデータ]</li><li>[!UICONTROL コールセンターデータ]</li><li>[!UICONTROL 製品データ]</li><li> [!UICONTROL アカウントデータ]</li><li> [!UICONTROL トランザクションデータ]</li><li>[!UICONTROL 顧客フィードバックデータ]</li><li> [!UICONTROL その他]</li></ul>このフィールドは、使用中のデータソースのタイプを調査するために使用します。 |
 | **[!UICONTROL データソースの説明]** | データソースのタイプとして「その他」を選択した場合のデータソースの説明。 |
 
@@ -785,10 +787,51 @@ ht-degree: 90%
 | **[!UICONTROL タイムスタンプ]** | この設定は、Experience Platform のイベントベースのスキーマからデフォルトのタイムスタンプフィールドへと自動的に設定されます。 |
 | **[!UICONTROL データソースタイプ]** | データソースのタイプを選択します。 データソースのタイプを以下に示します。 <ul><li>[!UICONTROL Web データ]</li><li>[!UICONTROL モバイルアプリデータ]</li><li>[!UICONTROL POS データ]</li><li>[!UICONTROL CRM データ]</li><li>[!UICONTROL サーベイデータ]</li><li>[!UICONTROL コールセンターデータ]</li><li>[!UICONTROL 製品データ]</li><li> [!UICONTROL アカウントデータ]</li><li> [!UICONTROL トランザクションデータ]</li><li>[!UICONTROL 顧客フィードバックデータ]</li><li> [!UICONTROL その他]</li></ul>このフィールドは、使用中のデータソースのタイプを調査するために使用します。 |
 | **[!UICONTROL データソースの説明]** | データソースのタイプとして「その他」を選択した場合のデータソースの説明。 |
+| **[!UICONTROL 行のフィルタリングを有効にする]** | Selectで[行のフィルタリングを有効にする](#enable-row-filtering)。 |
+
+
+##### 行フィルタリングを有効にする
+
+Customer Journey Analyticsに取り込むイベントを判断するには、行のフィルタリングを有効にします。 条件に一致するイベントのみが取り込まれます。 その他のイベントはすべて永続的に除外され、Customer Journey Analyticsでのレポート、セグメント化、分析には使用できません。
+
+* 最大10件の条件を作成できます。
+* 行フィルタリングの条件の変更は、変更後に取り込まれた新しいデータにのみ適用され、以前に取り込まれたデータに過去にさかのぼって影響したり、過去のバックフィルをトリガーしたりすることはありません。
+
+>[!CAUTION]
+>
+>行のフィルタリングを慎重に使用します。 取り込み中に除外された行は、フィルターを削除して復元できません。 除外された履歴データを回復するには、完全なバックフィルが必要です。
+>
+
+接続を保存すると、任意のイベントデータセットに対して有効になっている行フィルタリングが、その時点から取り込まれた新しい行に適用されます。 Customer Journey Analyticsに既に取り込まれている現在の取り込み行は更新されません。
+
+既存の取り込まれた履歴データは、自動的には再処理されません。 行のフィルタリング条件を履歴データに適用する必要がある場合は、データセットのバックフィルが必要です。 現時点では、過去のバックフィルにはエンジニアリングの支援が必要であり、お客様は過去のバックフィルを直接開始することはできません。
+
+
+![行のフィルタリングを有効にする](./assets/enable-row-filtering.png)
+条件を追加するには：
+
+1. Select ![AddCircle](/help/assets/icons/AddCircle.svg) **[!UICONTROL 条件を追加]**。
+1. 条件の詳細を指定します。
+   1. イベントデータからフィールドを選択するには、**[!UICONTROL フィールド]** ドロップダウンメニューを使用します。 イベントデータセットに関連付けられたスキーマで定義されているすべてのフィールドを選択できます。
+   1. オペレーターを選択するには、**[!UICONTROL オペレーター]** ドロップダウンメニューを使用します。 次のいずれかを選択できます。
+      * **[!UICONTROL が]**&#x200B;に等しい。 選択したフィールドが指定した値に等しい行を含めます。
+      * **[!UICONTROL が]**&#x200B;のいずれかに等しい。 選択したフィールドが指定した値のいずれかに等しい行を含めます。
+      * **[!UICONTROL は]**&#x200B;と等しくありません。 選択したフィールドが指定した値と等しくない行を含めます。
+      * **[!UICONTROL はいずれも]**&#x200B;と等しくありません。 選択したフィールドが指定した値と等しくない行を含めます。
+   1. 1 つ以上の値を入力します。 正確な文字列値が使用されます。 値を区切るには、コンマ （`,`）を使用します。 各コンマ区切り値は一意と見なされ、条件に含まれます。 緑の![ チェックマーク ](/help/assets/icons/Checkmark.svg)は、有効な入力を示します。
+
+条件を削除するには：
+
+* 条件内のSelect ![CrossSize300](/help/assets/icons/CrossSize300.svg)。
+
+条件を組み合わせるには：
+
+* 各追加条件は、演算子&#x200B;**[!UICONTROL <span style="color: white; background-color: #1473e6;">および</span>]**&#x200B;または&#x200B;**[!UICONTROL <span style="color: white; background-color: #d83790;">または</span>]**&#x200B;を使用して、前の条件に結合されます。 値を切り替えるには、演算子をSelectします。
 
 #### Profile データセット
 
 プロファイルデータセットの特定の設定は、接続のタイプによって異なります。
+
 
 ##### ユーザーベースの接続
 
@@ -868,7 +911,7 @@ ht-degree: 90%
 
 >[!NOTE]
 >
->設定および選択は可能ですが、パフォーマンス上の理由から、時系列（イベント、概要）データにアドホックデータセットを使用することは避ける必要があります。 リレーショナルデータセットまたは汎用 XDM ベースのデータセットは、アドホックデータセットよりも時系列データにはるかに適しています。
+>設定および選択は可能ですが、パフォーマンス上の理由から、時系列（イベント、概要）データにアドホックデータセットを使用することは避けてください。 リレーショナルデータセットまたは汎用 XDM ベースのデータセットは、アドホックデータセットよりも時系列データにはるかに適しています。
 
 アドホックデータセットには次の特定の設定があります。
 
@@ -904,7 +947,7 @@ ht-degree: 90%
 
 #### 一般的なデータセット設定と詳細
 
-各データセットタイプには、次の共通設定があります。
+各（タイプの）データセットには、次の共通の設定があります。
 
 {{common-dataset-settings}}
 
@@ -936,7 +979,7 @@ ht-degree: 90%
 
 ### 過去のバックフィル
 
-インターフェイスで ![履歴](/help/assets/icons/History.svg) **[!UICONTROL 過去のバックフィル]** を選択すると、**[!UICONTROL 過去のバックフィル：_データセットの名前_]**&#x200B;ダイアログにデータセットからの最新のバックフィルが表示されます。
+インターフェイスで ![履歴](/help/assets/icons/History.svg) **[!UICONTROL 過去のバックフィル]** を選択すると、**[!UICONTROL 過去のバックフィル：_データセットの名前_]**ダイアログにデータセットからの最新のバックフィルが表示されます。
 
 
 ## 接続プレビュー {#preview}
@@ -959,7 +1002,7 @@ ht-degree: 90%
 
 ## ルックアップキーおよびルックアップ値としての数値フィールドの使用 {#numeric}
 
-このルックアップ機能は、文字列ベースのキーフィールドに、コストやマージンなどの数値フィールドを追加する場合に便利です。 この機能を使用すると、キーまたは値として、数値をルックアップの一部にすることができます。 ルックアップスキーマでは、例えば、製品名、COGS、キャンペーンマーケティングコスト、マージンなどに数値を関連付けることができます。 次の例は、Adobe Experience Platform のルックアップスキーマです。
+このルックアップ機能は、文字列ベースのキーフィールドに、コストやマージンなどの数値フィールドを追加する場合に便利です。 この機能を使用すると、キーまたは値として、数値をルックアップの一部にすることができます。 ルックアップスキーマでは、商品名、COG、マーケティングコスト、マージンに数値が関連付けられている場合があります。 次の例は、Adobe Experience Platform のルックアップスキーマです。
 
 ![ルックアップスキーマ](assets/schema.png)
 
@@ -992,8 +1035,8 @@ ID マップは、[ExperienceEvent XDM](https://experienceleague.adobe.com/ja/do
 
 | オプション | ID マップに ID が存在しない | 複数の ID、プライマリに指定されているものはない | 複数の ID がプライマリとして指定されている | 単一の ID、プライマリか非プライマリか指定されている | ID がプライマリとして指定されている無効な名前空間 |
 |---|---|---|---|---|---|
-| **[!UICONTROL プライマリ ID名前空間を使用] オン**<br/>![&#x200B; プライマリ ID名前空間を使用](assets/use-primary-identity-namespace.png) | Customer Journey Analytics によって行が削除されます。 | プライマリ ID が指定されていないので、Customer Journey Analytics によって行が削除されます。 | すべての名前空間の下で、プライマリと指定されたすべての ID がリストに抽出されます。 その後、アルファベット順に並べ替えられます。この新しい並べ替えでは、最初の ID を持つ最初の名前空間がユーザー ID として使用されます。 | 単一の ID がユーザー ID として使用されます。 | 名前空間が無効である（Adobe Experience Platform に存在しない）場合でも、Customer Journey Analytics は、その名前空間のプライマリ ID をユーザー ID として使用します。 |
-| **[!UICONTROL 特定のID マップ名前空間]が選択されました**<br/>![&#x200B; プライマリ ID名前空間を使用していません](assets/not-use-primary-identity-namespace.png) | Customer Journey Analytics によって行が削除されます。 | 選択した名前空間に属するすべての ID がリストに抽出され、最初の ID がユーザー ID として使用されます。 | 選択した名前空間に属するすべての ID がリストに抽出され、最初の ID がユーザー ID として使用されます。 | 選択した名前空間に属するすべての ID がリストに抽出され、最初の ID がユーザー ID として使用されます。 | 選択した名前空間に属するすべての ID がリストに抽出され、最初の ID がユーザー ID として使用されます。 （接続の作成時には有効な名前空間のみを選択できるので、無効な名前空間／ID をユーザー ID として使用することはできません）。 |
+| **[!UICONTROL プライマリ ID名前空間を使用] オン**<br/>![ プライマリ ID名前空間を使用](assets/use-primary-identity-namespace.png) | Customer Journey Analytics によって行が削除されます。 | プライマリ ID が指定されていないので、Customer Journey Analytics によって行が削除されます。 | すべての名前空間の下で、プライマリと指定されたすべての ID がリストに抽出されます。 その後、アルファベット順に並べ替えられます。この新しい並べ替えでは、最初の ID を持つ最初の名前空間がユーザー ID として使用されます。 | 単一の ID がユーザー ID として使用されます。 | 名前空間が無効である（Adobe Experience Platform に存在しない）場合でも、Customer Journey Analytics は、その名前空間のプライマリ ID をユーザー ID として使用します。 |
+| **[!UICONTROL 特定のID マップ名前空間]が選択されました**<br/>![ プライマリ ID名前空間を使用していません](assets/not-use-primary-identity-namespace.png) | Customer Journey Analytics によって行が削除されます。 | 選択した名前空間に属するすべての ID がリストに抽出され、最初の ID がユーザー ID として使用されます。 | 選択した名前空間に属するすべての ID がリストに抽出され、最初の ID がユーザー ID として使用されます。 | 選択した名前空間に属するすべての ID がリストに抽出され、最初の ID がユーザー ID として使用されます。 | 選択した名前空間に属するすべての ID がリストに抽出され、最初の ID がユーザー ID として使用されます。 （接続の作成時には有効な名前空間のみを選択できるので、無効な名前空間／ID をユーザー ID として使用することはできません）。 |
 
 {style="table-layout:auto"}
 
@@ -1003,7 +1046,7 @@ ID マップは、[ExperienceEvent XDM](https://experienceleague.adobe.com/ja/do
 
 1. [Adobe Experience Platform クエリサービス](https://experienceleague.adobe.com/ja/docs/experience-platform/query/home)に移動して、クエリを作成します。
 
-   クエリは次のようになります：
+   クエリは次のようになります。
 
    ```
    Select AVG(A.total_events) from (Select DISTINCT COUNT (*) as total_events, date(TIMESTAMP) from analytics_demo_data GROUP BY 2 Having total_events>0) A;
@@ -1017,5 +1060,5 @@ ID マップは、[ExperienceEvent XDM](https://experienceleague.adobe.com/ja/do
 >[!MORELIKETHIS]
 >
 >* [データ取り込みの概要](/help/data-ingestion/data-ingestion.md)
->* ブログ：[Adobe Customer Journey Analytics でイベント、ルックアップ、プロファイルのデータセットを活用する方法](https://experienceleaguecommunities.adobe.com/adobe-analytics-3/how-to-leverage-event-lookup-and-profile-datasets-in-adobe-customer-journey-analytics-12699?lang=ja)
+>* ブログ：[Adobe Customer Journey Analytics でイベント、ルックアップ、プロファイルのデータセットを活用する方法](https://experienceleaguecommunities.adobe.com/adobe-analytics-3/how-to-leverage-event-lookup-and-profile-datasets-in-adobe-customer-journey-analytics-12699)
 
