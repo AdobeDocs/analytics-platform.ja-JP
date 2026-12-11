@@ -5,6 +5,7 @@ exl-id: b4ac37ca-213b-4118-85e1-8e8f98553c6c
 solution: Customer Journey Analytics
 feature: Connections
 role: Admin
+hold: true
 TQID: 'https://experienceleague.adobe.com/90JULA8fFxPQSbVLHr3hJ8o5algJAfNz9SjjLFecyJc'
 product_v2:
   - id: e98b7246-966c-4318-9e95-cad2f7a17dc7
@@ -33,10 +34,10 @@ topic_v2:
     internal-label: Troubleshooting
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: cc31e50f01da63eaf1e7b6eb8465d187485b7816
+source-git-commit: ab6df3f1929a8a189878c3bdf394cf99b4b99230
 workflow-type: tm+mt
-source-wordcount: '10677'
-ht-degree: 90%
+source-wordcount: '11011'
+ht-degree: 86%
 ---
 # 接続の作成または編集 {#create-or-edit-a-connection}
 
@@ -194,12 +195,12 @@ ht-degree: 90%
 <!-- End of contextual help entries for CJA connection dialogs -->
 
 
-接続の作成および編集用のワークフローでは、補助的なワークフローにより、すべてのデータセットと接続の設定が画面中央に表示されます。 詳細なデータセットの選択、設定、確認のエクスペリエンスを提供します。 また、[データセットのタイプ](#dataset-types)、サイズ、スキーマ、データセット ID、バッチステータス、バックフィルステータス、ID などの重要な情報を指定できるので、誤った接続設定のリスクを軽減できます。 機能の概要を以下に示します。
+接続の作成および編集用のワークフローでは、補助的なワークフローにより、すべてのデータセットと接続の設定が画面中央に表示されます。 このワークフローでは、詳細なデータセット選択、設定、レビューエクスペリエンスが提供されます。 ワークフローでは、[&#x200B; データセットの種類](#dataset-types)、サイズ、スキーマ、ID、ステータス、IDなどの重要な情報を指定して、設定エラーを減らすことができます。 機能の概要を以下に示します。
 
 * 接続を作成する際に、ローリングデータ保持ウィンドウを有効にすることができます。
 * 接続にデータセットを追加したり削除したりできます。 （データセットを削除すると、接続からデータセットが削除され、関連付けられたすべてのデータビューおよび基になる Analysis Workspace プロジェクトに影響します）。
 * データセットごとにバックフィルデータを有効にしたり、リクエストしたりできます。
-* 例えば、別のバックフィルをリクエストするために、データセットを編集できます。
+* 別のバックフィルをリクエストするには、データセットを編集します。
 * データセットごとに既存のデータを読み込むことができます。
 
 
@@ -330,7 +331,7 @@ ht-degree: 90%
 
 >[!NOTE]
 >
->任意のタイプのデータセットの行の日付および日時フィールドの 1900年より前の値は、行が取り込まれる前に `null` の値に置き換えられます。<br/>イベントデータセットまたは概要データセット内のタイムスタンプ値が 1900年より前の行は、取り込みからドロップされます。
+>日付フィールドと日時フィールドの1900より前の値は、取り込み前に`null`に置き換えられます。<br/>1900より前のタイムスタンプを持つイベントまたはサマリーデータセットの行がドロップされます。
 
 
 {{relational-model-based}}
@@ -689,7 +690,7 @@ ht-degree: 90%
      1. Select **[!UICONTROL 選択範囲を適用するには]**&#x200B;を適用し、選択範囲をキャンセルするには&#x200B;**[!UICONTROL キャンセル]**&#x200B;を適用します。
    * 配列またはオブジェクトデータを含む列のデータを表示するには、**[!UICONTROL 値]**&#x200B;を選択します。
 
-   **[!UICONTROL データセット情報]** ペインには、データセットに関する詳細が表示されます。 **[!UICONTROL Schema]**&#x200B;または&#x200B;**[!UICONTROL Dataset]**&#x200B;の値をSelectして、Experience Platformで関連するインターフェイスを新しいブラウザータブで開きます。
+   **[!UICONTROL データセット情報]** ペインには、データセットに関する詳細が表示されます。 **[!UICONTROL Schema]**&#x200B;または&#x200B;**[!UICONTROL Dataset]**&#x200B;の値をSelectして、Experience Platformのインターフェイスを新しいタブで開きます。
 
    * 接続からデータセットを削除するには、![RemoveCircle](/help/assets/icons/RemoveCircle.svg) **[!UICONTROL Remove]**&#x200B;を選択します。
    * 一歩引くには、**[!UICONTROL 戻る]**&#x200B;を選択します。
@@ -720,7 +721,7 @@ ht-degree: 90%
 
 ### データセット設定
 
-データセットの追加や既存のデータセットの編集を行う場合は、データセットごとにデータセット設定を指定します。 使用可能な設定は、[データセットのタイプ](#dataset-types)によって異なり、一部のデータセットのタイプでは、接続のタイプ（ユーザーベースまたは [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/ja/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"} アカウントベース）によっても異なります。
+データセットの追加や既存のデータセットの編集を行う場合は、データセットごとにデータセット設定を指定します。 利用できる設定は、[&#x200B; データセットの種類](#dataset-types)と接続の種類（個人ベースまたは[!BADGE B2B edition]{type=Informative url="https://experienceleague.adobe.com/ja/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"} アカウントベース）によって異なります。
 
 すべてのデータセットとデータセットタイプには、新しいデータを読み込むかどうかや、バックフィルをリクエストするかどうかなどの[一般的な設定と詳細](#general-dataset-settings-and-details)があります。
 
@@ -733,12 +734,12 @@ ht-degree: 90%
 >[!CONTEXTUALHELP]
 >id="connection_eventdataset_rowfilter"
 >title="行フィルタリングを有効にする"
->abstract="行フィルターは、Customer Journey Analytics に取り込むイベントを決定します。 包含ルールに一致するイベントのみが取り込まれます。 その他のすべてのイベントは永続的に除外され、Customer Journey Analytics でのレポート、セグメント化、または分析に使用できなくなります。<ul><li>最大 10 個のフィルターを作成できます。</li><li> フィルターの変更は、変更後に取り込まれた新しいデータにのみ適用され、以前に取り込まれたデータに遡って影響を与えたり、過去のバックフィルをトリガーしたりすることはありません。</li></ul>"
+>abstract="行フィルターは、Customer Journey Analytics に取り込むイベントを決定します。 包含ルールに一致するイベントのみが取り込まれます。 その他のイベントはすべて永続的に除外され、Customer Journey Analyticsでのレポート、セグメント化、分析には使用できません。<ul><li>最大 10 個のフィルターを作成できます。</li><li> フィルターの変更は、変更後に取り込まれた新しいデータにのみ適用され、以前に取り込まれたデータに遡って影響を与えたり、過去のバックフィルをトリガーしたりすることはありません。</li></ul>"
 
 >[!CONTEXTUALHELP]
 >id="connection_eventdataset_rowfilter_field"
 >title="フィールド"
->abstract="条件に使用するイベントデータセットからフィールドを選択します。 任意のタイプの任意のフィールドを使用できます。"
+>abstract="条件に使用するデータセットのフィールドをSelectします。 任意のタイプの任意のフィールドを使用できます。"
 
 >[!CONTEXTUALHELP]
 >id="connection_eventdataset_rowfilter_operator"
@@ -762,7 +763,8 @@ ht-degree: 90%
 | --- | --- |
 | **[!UICONTROL ユーザー ID]** | 使用可能な ID のドロップダウンメニューからユーザー ID を選択します。 これらの ID は、Experience Platform のデータセットのスキーマで定義されています。 ユーザー ID として ID マップを使用する方法について詳しくは、[ユーザー ID としての ID マップの使用](#use-identity-map-as-a-person-id)を参照してください。<p>選択できるユーザー ID がない場合は、スキーマでユーザー ID が定義されていないことを意味します。 詳しくは、[UI で ID フィールドを定義](https://experienceleague.adobe.com/ja/docs/experience-platform/xdm/ui/fields/identity)を参照してください。 <p>選択したユーザー ID の値は、大文字と小文字を区別すると見なされます。 例えば、`abc123` と `ABC123` は 2 つの異なる値です。<p>イベントデータセットのユーザー ID として選択した ID の値がレコードに含まれていない場合、そのレコードはスキップされます。 |
 | **[!UICONTROL ID ステッチを有効にする]** | このイベントデータセットのID ステッチ [&#128279;](/help/stitching/overview.md)を有効にするには、Selectを使用します。 |
-| **[!UICONTROL タイムスタンプ]** | この設定は、Experience Platform のイベントベースのスキーマからデフォルトのタイムスタンプフィールドへと自動的に設定されます。 |
+| **[!UICONTROL タイムスタンプ]** | この設定は、Experience Platform のイベントベースのスキーマにおけるデフォルトのタイムスタンプフィールドに自動的に設定されます。 |
+| **[!UICONTROL 行のフィルタリングを有効にする]** | Selectで[行のフィルタリングを有効にする](#enable-row-filtering)。 |
 | **[!UICONTROL データソースタイプ]** | データソースのタイプを選択します。 データソースのタイプを以下に示します。 <ul><li>[!UICONTROL Web データ]</li><li>[!UICONTROL モバイルアプリデータ]</li><li>[!UICONTROL POS データ]</li><li>[!UICONTROL CRM データ]</li><li>[!UICONTROL サーベイデータ]</li><li>[!UICONTROL コールセンターデータ]</li><li>[!UICONTROL 製品データ]</li><li> [!UICONTROL アカウントデータ]</li><li> [!UICONTROL トランザクションデータ]</li><li>[!UICONTROL 顧客フィードバックデータ]</li><li> [!UICONTROL その他]</li></ul>このフィールドは、使用中のデータソースのタイプを調査するために使用します。 |
 | **[!UICONTROL データソースの説明]** | データソースのタイプとして「その他」を選択した場合のデータソースの説明。 |
 
@@ -785,10 +787,51 @@ ht-degree: 90%
 | **[!UICONTROL タイムスタンプ]** | この設定は、Experience Platform のイベントベースのスキーマからデフォルトのタイムスタンプフィールドへと自動的に設定されます。 |
 | **[!UICONTROL データソースタイプ]** | データソースのタイプを選択します。 データソースのタイプを以下に示します。 <ul><li>[!UICONTROL Web データ]</li><li>[!UICONTROL モバイルアプリデータ]</li><li>[!UICONTROL POS データ]</li><li>[!UICONTROL CRM データ]</li><li>[!UICONTROL サーベイデータ]</li><li>[!UICONTROL コールセンターデータ]</li><li>[!UICONTROL 製品データ]</li><li> [!UICONTROL アカウントデータ]</li><li> [!UICONTROL トランザクションデータ]</li><li>[!UICONTROL 顧客フィードバックデータ]</li><li> [!UICONTROL その他]</li></ul>このフィールドは、使用中のデータソースのタイプを調査するために使用します。 |
 | **[!UICONTROL データソースの説明]** | データソースのタイプとして「その他」を選択した場合のデータソースの説明。 |
+| **[!UICONTROL 行のフィルタリングを有効にする]** | Selectで[行のフィルタリングを有効にする](#enable-row-filtering)。 |
+
+
+##### 行フィルタリングを有効にする
+
+Customer Journey Analyticsに取り込むイベントを判断するには、行のフィルタリングを有効にします。 条件に一致するイベントのみが取り込まれます。 その他のイベントはすべて永続的に除外され、Customer Journey Analyticsでのレポート、セグメント化、分析には使用できません。
+
+* 最大10件の条件を作成できます。
+* 行フィルタリングの条件の変更は、変更後に取り込まれた新しいデータにのみ適用され、以前に取り込まれたデータに過去にさかのぼって影響したり、過去のバックフィルをトリガーしたりすることはありません。
+
+>[!CAUTION]
+>
+>行のフィルタリングを慎重に使用します。 取り込み中に除外された行は、フィルターを削除して復元できません。 除外された履歴データを回復するには、完全なバックフィルが必要です。
+>
+
+接続を保存すると、任意のイベントデータセットに対して有効になっている行フィルタリングが、その時点から取り込まれた新しい行に適用されます。 Customer Journey Analyticsに既に取り込まれている現在の取り込み行は更新されません。
+
+既存の取り込まれた履歴データは、自動的には再処理されません。 行のフィルタリング条件を履歴データに適用する必要がある場合は、データセットのバックフィルが必要です。 現時点では、過去のバックフィルにはエンジニアリングの支援が必要であり、お客様は過去のバックフィルを直接開始することはできません。
+
+
+![行のフィルタリングを有効にする](./assets/enable-row-filtering.png)
+条件を追加するには：
+
+1. Select ![AddCircle](/help/assets/icons/AddCircle.svg) **[!UICONTROL 条件を追加]**。
+1. 条件の詳細を指定します。
+   1. イベントデータからフィールドを選択するには、**[!UICONTROL フィールド]** ドロップダウンメニューを使用します。 イベントデータセットに関連付けられたスキーマで定義されているすべてのフィールドを選択できます。
+   1. オペレーターを選択するには、**[!UICONTROL オペレーター]** ドロップダウンメニューを使用します。 次のいずれかを選択できます。
+      * **[!UICONTROL が]**&#x200B;に等しい。 選択したフィールドが指定した値に等しい行を含めます。
+      * **[!UICONTROL が]**&#x200B;のいずれかに等しい。 選択したフィールドが指定した値のいずれかに等しい行を含めます。
+      * **[!UICONTROL は]**&#x200B;と等しくありません。 選択したフィールドが指定した値と等しくない行を含めます。
+      * **[!UICONTROL はいずれも]**&#x200B;と等しくありません。 選択したフィールドが指定した値と等しくない行を含めます。
+   1. 1 つ以上の値を入力します。 正確な文字列値が使用されます。 値を区切るには、コンマ （`,`）を使用します。 各コンマ区切り値は一意と見なされ、条件に含まれます。 緑の![&#x200B; チェックマーク &#x200B;](/help/assets/icons/Checkmark.svg)は、有効な入力を示します。
+
+条件を削除するには：
+
+* 条件内のSelect ![CrossSize300](/help/assets/icons/CrossSize300.svg)。
+
+条件を組み合わせるには：
+
+* 各追加条件は、演算子&#x200B;**[!UICONTROL <span style="color: white; background-color: #1473e6;">および</span>]**&#x200B;または&#x200B;**[!UICONTROL <span style="color: white; background-color: #d83790;">または</span>]**&#x200B;を使用して、前の条件に結合されます。 値を切り替えるには、演算子をSelectします。
 
 #### Profile データセット
 
 プロファイルデータセットの特定の設定は、接続のタイプによって異なります。
+
 
 ##### ユーザーベースの接続
 
@@ -868,7 +911,7 @@ ht-degree: 90%
 
 >[!NOTE]
 >
->設定および選択は可能ですが、パフォーマンス上の理由から、時系列（イベント、概要）データにアドホックデータセットを使用することは避ける必要があります。 リレーショナルデータセットまたは汎用 XDM ベースのデータセットは、アドホックデータセットよりも時系列データにはるかに適しています。
+>設定および選択は可能ですが、パフォーマンス上の理由から、時系列（イベント、概要）データにアドホックデータセットを使用することは避けてください。 リレーショナルデータセットまたは汎用 XDM ベースのデータセットは、アドホックデータセットよりも時系列データにはるかに適しています。
 
 アドホックデータセットには次の特定の設定があります。
 
@@ -904,7 +947,7 @@ ht-degree: 90%
 
 #### 一般的なデータセット設定と詳細
 
-各データセットタイプには、次の共通設定があります。
+各（タイプの）データセットには、次の共通の設定があります。
 
 {{common-dataset-settings}}
 
@@ -959,7 +1002,7 @@ ht-degree: 90%
 
 ## ルックアップキーおよびルックアップ値としての数値フィールドの使用 {#numeric}
 
-このルックアップ機能は、文字列ベースのキーフィールドに、コストやマージンなどの数値フィールドを追加する場合に便利です。 この機能を使用すると、キーまたは値として、数値をルックアップの一部にすることができます。 ルックアップスキーマでは、例えば、製品名、COGS、キャンペーンマーケティングコスト、マージンなどに数値を関連付けることができます。 次の例は、Adobe Experience Platform のルックアップスキーマです。
+このルックアップ機能は、文字列ベースのキーフィールドに、コストやマージンなどの数値フィールドを追加する場合に便利です。 この機能を使用すると、キーまたは値として、数値をルックアップの一部にすることができます。 ルックアップスキーマでは、商品名、COG、マーケティングコスト、マージンに数値が関連付けられている場合があります。 次の例は、Adobe Experience Platform のルックアップスキーマです。
 
 ![ルックアップスキーマ](assets/schema.png)
 
@@ -1003,7 +1046,7 @@ ID マップは、[ExperienceEvent XDM](https://experienceleague.adobe.com/ja/do
 
 1. [Adobe Experience Platform クエリサービス](https://experienceleague.adobe.com/ja/docs/experience-platform/query/home)に移動して、クエリを作成します。
 
-   クエリは次のようになります：
+   クエリは次のようになります。
 
    ```
    Select AVG(A.total_events) from (Select DISTINCT COUNT (*) as total_events, date(TIMESTAMP) from analytics_demo_data GROUP BY 2 Having total_events>0) A;
