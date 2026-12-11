@@ -33,11 +33,9 @@ topic_v2:
     internal-label: Insights
 source-git-commit: a05097c6a462301be1f1e45e0c1aa3cfa0676ff6
 workflow-type: tm+mt
-source-wordcount: 1517
+source-wordcount: '1517'
 ht-degree: 1%
-
 ---
-
 # オーディエンス分析のユースケース {#analyze-audiences-use-cases}
 
 Audience Analysisでは、Customer Journey AnalyticsのExperience Platform オーディエンスメンバーシップデータのレポートを有効にします。 これは、オーディエンス分析の設定ウィザードで管理される設定によって実現されます。このウィザードでは、取り込むプロファイルデータセットとその他のパラメーターおよび設定の詳細を判断できます。 （詳細な概要については、[Audience Analysisの概要](/help/connections/audience-analysis/audience-analysis-overview.md)を参照してください。 )

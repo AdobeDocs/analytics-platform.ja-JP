@@ -34,11 +34,9 @@ topic_v2:
     internal-label: Insights
 source-git-commit: a05097c6a462301be1f1e45e0c1aa3cfa0676ff6
 workflow-type: tm+mt
-source-wordcount: 1490
+source-wordcount: '1490'
 ht-degree: 78%
-
 ---
-
 # 業界ユースケース
 
 このページでは、アナリストから製品チーム、マーケターに至るまで、カスタマーエクスペリエンスチームがガイド付き分析を使って何を達成できるかを示す業種別の例をいくつか紹介します。
