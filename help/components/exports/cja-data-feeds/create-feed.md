@@ -26,7 +26,7 @@ topic_v2:
     internal-label: Implementation
   - id: d00e9f03-e50b-4162-b143-0c0817c937c2
     internal-label: Customer journeys
-source-git-commit: a0a98bb46e4229eb163e8df334d0907c1b52f682
+source-git-commit: 16e9418d605faa198af3eea3608ba907d23ae4cc
 workflow-type: tm+mt
 source-wordcount: '4344'
 ht-degree: 14%
@@ -353,8 +353,8 @@ Customer Journey Analyticsで利用可能になるまでに、データの種類
 | 接続のデータセット | デフォルトの処理遅延 |
 |---|---|
 | 少なくとも1つのAnalytics ソースコネクタデータセットと少なくとも1つのステッチされたデータセット | 8 時間 |
-| 1つ以上のAnalytics ソースコネクタデータセットと、ステッチされたデータセットがない | 4 時間 |
 | 少なくとも1つのステッチ済みデータセットとAnalytics ソースコネクタデータセットがない | 6 時間 |
+| 1つ以上のAnalytics ソースコネクタデータセットと、ステッチされたデータセットがない | 4 時間 |
 | ステッチされたデータセットはなく、Analytics ソースコネクタデータセットもありません | 2 時間 |
 
 最小2時間までの短い遅延を選択できますが、一部のデータがデータフィードに含まれていない可能性があるため、警告が表示されます。
