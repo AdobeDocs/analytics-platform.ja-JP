@@ -810,7 +810,7 @@ Customer Journey Analyticsに取り込むイベントを判断するには、行
 ![行のフィルタリングを有効にする](./assets/enable-row-filtering.png)
 条件を追加するには：
 
-1. Select ![AddCircle](/help/assets/icons/AddCircle.svg) **[!UICONTROL 条件を追加]**。
+1. ![AddCircle](/help/assets/icons/AddCircle.svg) **[!UICONTROL 条件を追加]**&#x200B;を選択します。
 1. 条件の詳細を指定します。
    1. イベントデータからフィールドを選択するには、**[!UICONTROL フィールド]** ドロップダウンメニューを使用します。 イベントデータセットに関連付けられたスキーマで定義されているすべてのフィールドを選択できます。
    1. オペレーターを選択するには、**[!UICONTROL オペレーター]** ドロップダウンメニューを使用します。 次のいずれかを選択できます。
