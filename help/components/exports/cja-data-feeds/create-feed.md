@@ -45,7 +45,7 @@ ht-degree: 14%
 
 データフィードを作成する前に、データフィードの基本を理解し、すべての前提条件を満たしていることを確認することが重要です。 詳しくは、[データフィードの概要](data-feed-overview.md)を参照してください。
 
->[!VIDEO](https://video.tv.adobe.com/v/3510442/?quality=12&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3510453/?captions=jpn&quality=12&learn=on)
 
 ## データフィードの作成と設定 {#create-and-configure-data-feed}
 
