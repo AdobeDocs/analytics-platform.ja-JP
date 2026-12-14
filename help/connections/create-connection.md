@@ -5,7 +5,6 @@ exl-id: b4ac37ca-213b-4118-85e1-8e8f98553c6c
 solution: Customer Journey Analytics
 feature: Connections
 role: Admin
-hold: true
 TQID: 'https://experienceleague.adobe.com/90JULA8fFxPQSbVLHr3hJ8o5algJAfNz9SjjLFecyJc'
 product_v2:
   - id: e98b7246-966c-4318-9e95-cad2f7a17dc7
@@ -34,7 +33,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: ab6df3f1929a8a189878c3bdf394cf99b4b99230
+source-git-commit: 7ffe9c7b8c59bbc67c4692f08ae3f6d14117c9f5
 workflow-type: tm+mt
 source-wordcount: '11011'
 ht-degree: 86%
@@ -792,6 +791,8 @@ ht-degree: 86%
 
 ##### 行フィルタリングを有効にする
 
+{{release-limited-testing-section}}
+
 Customer Journey Analyticsに取り込むイベントを判断するには、行のフィルタリングを有効にします。 条件に一致するイベントのみが取り込まれます。 その他のイベントはすべて永続的に除外され、Customer Journey Analyticsでのレポート、セグメント化、分析には使用できません。
 
 * 最大10件の条件を作成できます。
@@ -810,7 +811,7 @@ Customer Journey Analyticsに取り込むイベントを判断するには、行
 ![行のフィルタリングを有効にする](./assets/enable-row-filtering.png)
 条件を追加するには：
 
-1. ![AddCircle](/help/assets/icons/AddCircle.svg) **[!UICONTROL 条件を追加]**&#x200B;を選択します。
+1. Select ![AddCircle](/help/assets/icons/AddCircle.svg) **[!UICONTROL 条件を追加]**。
 1. 条件の詳細を指定します。
    1. イベントデータからフィールドを選択するには、**[!UICONTROL フィールド]** ドロップダウンメニューを使用します。 イベントデータセットに関連付けられたスキーマで定義されているすべてのフィールドを選択できます。
    1. オペレーターを選択するには、**[!UICONTROL オペレーター]** ドロップダウンメニューを使用します。 次のいずれかを選択できます。
@@ -826,7 +827,7 @@ Customer Journey Analyticsに取り込むイベントを判断するには、行
 
 条件を組み合わせるには：
 
-* 各追加条件は、演算子&#x200B;**[!UICONTROL <span style="color: white; background-color: #1473e6;">および</span>]**&#x200B;または&#x200B;**[!UICONTROL <span style="color: white; background-color: #d83790;">または</span>]**&#x200B;を使用して、前の条件に結合されます。 値を切り替えるには、演算子をSelectします。
+* 追加の各条件は、演算子&#x200B;**[!UICONTROL AND]**&#x200B;または&#x200B;**[!UICONTROL OR]**&#x200B;を使用して前の条件に結合されます。 値を切り替えるには、演算子をSelectします。
 
 #### Profile データセット
 

@@ -22,9 +22,9 @@ role_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 86424aaa6a40c7d3fb4f8ae6559f9ec2dfa4c6dd
+source-git-commit: ca72ed92ca28fe546e8e4e669e5139c3fc0986f4
 workflow-type: tm+mt
-source-wordcount: '1297'
+source-wordcount: '1259'
 ht-degree: 0%
 ---
 
@@ -57,9 +57,7 @@ Customer Journey Analyticsには、エンゲージメントセッション指標
 
 ### バウンス率
 
-GA4では、バウンスはエンゲージメントセッションの逆であるため、GA4のバウンス率は`1 - Engagement Rate`になります。 Customer Journey Analyticsで、その数式を使用して2番目の計算指標として作成します。
-
-Customer Journey Analyticsには&#x200B;**[!UICONTROL バウンス率]**&#x200B;指標も組み込まれていますが、デフォルトの定義は異なります。これは、1つのイベントのみが記録されたセッションをカウントし、多くのサイトのGA4の定義とは正反対です。 GA4のバウンス率を、`1 - Engagement Rate`の計算ではなく、デフォルトの[!UICONTROL &#x200B; バウンス率]指標と比較すると、大きく異なる数値が生成されます。
+GA4では、バウンスはエンゲージメントセッションの逆であるため、GA4のバウンス率は`1 - Engagement Rate`になります。 Customer Journey Analyticsには、標準装備の&#x200B;**[!UICONTROL バウンス率]**&#x200B;指標が用意されていません。 データビューごとに、GA4の定義と類似したバウンス率指標の定義を設定できます。
 
 >[!TIP]
 >

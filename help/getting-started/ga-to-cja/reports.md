@@ -28,9 +28,9 @@ role_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: cd12bd7f6943be6c58694af1374d32a1639d1578
+source-git-commit: ca72ed92ca28fe546e8e4e669e5139c3fc0986f4
 workflow-type: tm+mt
-source-wordcount: '3202'
+source-wordcount: '3201'
 ht-degree: 0%
 ---
 
@@ -63,7 +63,7 @@ Analysis Workspaceで、**[!UICONTROL ファーストタッチ]** アトリビ�
 
 1. **[!UICONTROL マーケティングチャネル]** ディメンションを[[!UICONTROL &#x200B; フリーフォームテーブル &#x200B;]](/help/analysis-workspace/visualizations/freeform-table/freeform-table.md)にドラッグします。
 2. 指標の列ヘッダーを右クリックし、**[!UICONTROL デフォルト以外のアトリビューションモデルを使用]**&#x200B;を選択します。
-3. 分析に適したルックバックウィンドウで&#x200B;**[!UICONTROL ファーストタッチ]**&#x200B;を選択します。
+3. 分析に適したルックバックウィンドウを含むSelect **[!UICONTROL ファーストタッチ]**。
 
 または、[[!UICONTROL &#x200B; アトリビューション &#x200B;] パネル &#x200B;](/help/analysis-workspace/c-panels/attribution.md)を使用して、ファーストタッチとラストタッチのチャネルのパフォーマンスを並べて比較することもできます。
 
@@ -92,12 +92,12 @@ ADVERTISINGのアトリビューションレポートでは、さまざまなチ
 
 Analysis Workspaceで、[[!UICONTROL &#x200B; アトリビューション &#x200B;] パネル &#x200B;](/help/analysis-workspace/c-panels/attribution.md)を使用します。
 
-1. パネルアイコンを選択し、**[!UICONTROL アトリビューション]** パネルをキャンバスにドラッグします。
+1. パネル アイコンをSelectし、**[!UICONTROL アトリビューション]** パネルをカンバスにドラッグします。
 2. **[!UICONTROL マーケティングチャネル]** ディメンションを&#x200B;**[!UICONTROL Dimensionを追加]** ボックスにドラッグします。
 3. コンバージョン指標（購入イベントなど）を「**[!UICONTROL 指標を追加]**」ボックスにドラッグします。
 4. 「**[!UICONTROL 作成]**」を選択します。
 
-[!UICONTROL &#x200B; アトリビューションパネル &#x200B;]は、モデル比較テーブルと、訪問者がコンバージョンに至る前に辿った上位パスを示す[!UICONTROL &#x200B; チャネルフロー] ビジュアライゼーションを生成します。 **[!UICONTROL モデルを追加]**&#x200B;を選択して、複数のアトリビューションモデルを同時に比較します。
+[!UICONTROL &#x200B; アトリビューションパネル &#x200B;]は、モデル比較テーブルと、訪問者がコンバージョンに至る前に辿った上位パスを示す[!UICONTROL &#x200B; チャネルフロー] ビジュアライゼーションを生成します。 Select **[!UICONTROL モデル]**&#x200B;を追加して、複数のアトリビューションモデルを同時に比較します。
 
 +++
 
@@ -168,7 +168,7 @@ GA4の購入ジャーニーレポートでは、利用者がショッピングfu
 
 Analysis Workspaceで、[**[!UICONTROL &#x200B; フォールアウト &#x200B;]**](/help/analysis-workspace/visualizations/fallout/fallout-flow.md) ビジュアライゼーションを使用します。
 
-1. ビジュアライゼーションアイコンを選択し、**[!UICONTROL フォールアウト]** ビジュアライゼーションをキャンバスにドラッグします。
+1. ビジュアライゼーションアイコンをSelectし、**[!UICONTROL フォールアウト]** ビジュアライゼーションをキャンバスにドラッグします。
 2. **[!UICONTROL ページ]** ディメンションを見つけて展開し、個々のページ値を表示します。
 3. 最初のfunnel ステップ（商品ページなど）を最初の&#x200B;**[!UICONTROL Add Touchpoint]** スロットにドラッグします。
 4. 各ステップごとに顧客接点を追加し続けます。
@@ -207,7 +207,7 @@ GA4のリテンションの概要レポートには、複数のリテンショ�
 
 **一定期間のリテンション**: [**[!UICONTROL &#x200B; コホートテーブル &#x200B;]**](/help/analysis-workspace/visualizations/cohort-table/cohort-analysis.md) ビジュアライゼーションを使用します。
 
-1. ビジュアライゼーションアイコンを選択し、**[!UICONTROL コホートテーブル]**&#x200B;をキャンバスにドラッグします。
+1. ビジュアライゼーションアイコンをSelectし、**[!UICONTROL コホートテーブル]**&#x200B;をキャンバスにドラッグします。
 2. **[!UICONTROL 人物]**&#x200B;指標を包含フィールドと返品条件フィールドの両方にドラッグし、**[!UICONTROL ビルド]**&#x200B;を選択します。
 
 [!UICONTROL &#x200B; コホートテーブル &#x200B;]は、最初の期間でユーザーをグループ化し、その後の期間のリターン動作を追跡します。インクルージョン、リターン、および粒度の条件はすべて設定可能です。
@@ -266,7 +266,7 @@ GA4のFunnel探索では、一連のステップを定義し、各ステップ�
 
 Analysis Workspaceで、[**[!UICONTROL &#x200B; フォールアウト &#x200B;]**](/help/analysis-workspace/visualizations/fallout/fallout-flow.md) ビジュアライゼーションを使用します。
 
-1. ビジュアライゼーションアイコンを選択し、**[!UICONTROL フォールアウト]** ビジュアライゼーションをキャンバスにドラッグします。
+1. ビジュアライゼーションアイコンをSelectし、**[!UICONTROL フォールアウト]** ビジュアライゼーションをキャンバスにドラッグします。
 2. 最初のステップを表すディメンション、指標、またはセグメントを、最初の&#x200B;**[!UICONTROL タッチポイントを追加]** スロットにドラッグします。
 3. シーケンス内の後続の各ステップに対して、引き続きタッチポイントを追加します。
 
@@ -280,7 +280,7 @@ GA4のパス探索（ユニバーサル分析では、このユーザーフロ�
 
 Analysis Workspaceで、[**[!UICONTROL Flow]**](/help/analysis-workspace/visualizations/c-flow/flow.md) ビジュアライゼーションを使用します。
 
-1. ビジュアライゼーションアイコンを選択し、**[!UICONTROL フロー]** ビジュアライゼーションをキャンバスにドラッグします。
+1. ビジュアライゼーションアイコンをSelectし、**[!UICONTROL フロー]** ビジュアライゼーションをキャンバスにドラッグします。
 2. パスするディメンションから値（例：**[!UICONTROL Page]**&#x200B;または&#x200B;**[!UICONTROL Event type]**&#x200B;の値）をフローの中心にドラッグします。
 3. ビジュアライゼーションには、ユーザーがそのポイントの前後に何をしたかが示されます。
 
@@ -294,7 +294,7 @@ GA4のセグメント重複の分析では、複数のユーザーセグメン�
 
 Analysis Workspaceで、[**[!UICONTROL Venn]**](/help/analysis-workspace/visualizations/venn.md) ビジュアライゼーションを使用します。
 
-1. ビジュアライゼーションアイコンを選択し、**[!UICONTROL ベン]** ビジュアライゼーションをキャンバスにドラッグします。
+1. ビジュアライゼーションアイコンをSelectし、**[!UICONTROL ベン]** ビジュアライゼーションをキャンバスにドラッグします。
 2. コンポーネントパネルから最大3つのセグメントをビジュアライゼーションにドラッグします。
 
 ベン図には積集合サイズが表示され、その下の[[!UICONTROL &#x200B; フリーフォームテーブル &#x200B;]](/help/analysis-workspace/visualizations/freeform-table/freeform-table.md)には基礎データが表示されます。
@@ -307,7 +307,7 @@ GA4のコホート探索では、共通の特徴（通常は獲得日）によ�
 
 Analysis Workspaceで、[**[!UICONTROL &#x200B; コホートテーブル &#x200B;]**](/help/analysis-workspace/visualizations/cohort-table/cohort-analysis.md) ビジュアライゼーションを使用します。
 
-1. ビジュアライゼーションアイコンを選択し、**[!UICONTROL コホートテーブル]**&#x200B;をキャンバスにドラッグします。
+1. ビジュアライゼーションアイコンをSelectし、**[!UICONTROL コホートテーブル]**&#x200B;をキャンバスにドラッグします。
 2. **[!UICONTROL 人物]**&#x200B;指標を「包含」フィールドと「返品条件」フィールドの両方にドラッグします。
 3. 「**[!UICONTROL 作成]**」を選択します。
 
@@ -404,7 +404,7 @@ Analysis Workspaceで：
 
 GA4の&#x200B;**バウンス率**&#x200B;は、エンゲージしなかったセッションの割合です（10秒未満、主要イベントなし、2 ページビュー未満）。 これはエンゲージメント率の逆です。
 
-Customer Journey Analyticsの&#x200B;**[!UICONTROL バウンス率]**&#x200B;指標は、デフォルトで異なる定義を使用し、データビューごとに設定可能です。 こうした違いにより、異なる行動を測定する数値が大きく異なります。
+Customer Journey Analyticsには、標準装備の&#x200B;**[!UICONTROL バウンス率]**&#x200B;指標が用意されていません。 データビューごとにバウンス率指標の定義を設定できます。
 
 Customer Journey AnalyticsでGA4のバウンス率を近似するには、「エンゲージメント率」指標を構築し、`1 - Engagement Rate`として定義された2番目の計算指標で反転させます。 ステップバイステップのビルドについては、[&#x200B; エンゲージメントセッション &#x200B;](compare-data.md#engagement-rate)を参照してください。
 
