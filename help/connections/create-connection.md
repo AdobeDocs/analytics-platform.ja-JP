@@ -33,10 +33,10 @@ topic_v2:
     internal-label: Troubleshooting
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 7ffe9c7b8c59bbc67c4692f08ae3f6d14117c9f5
+source-git-commit: 95fa3554038b5e0e9336b8685a19c8fb783a8058
 workflow-type: tm+mt
-source-wordcount: '11011'
-ht-degree: 86%
+source-wordcount: '11058'
+ht-degree: 85%
 ---
 # 接続の作成または編集 {#create-or-edit-a-connection}
 
@@ -728,27 +728,6 @@ ht-degree: 86%
 
 #### イベントデータセット {#event-dataset-settings}
 
-<!-- RIdM: Lengthy contextual help due to not yey allowed public facing docs. Modify when public facing docs are allowed. -->
-
->[!CONTEXTUALHELP]
->id="connection_eventdataset_rowfilter"
->title="行フィルタリングを有効にする"
->abstract="行フィルターは、Customer Journey Analytics に取り込むイベントを決定します。 包含ルールに一致するイベントのみが取り込まれます。 その他のイベントはすべて永続的に除外され、Customer Journey Analyticsでのレポート、セグメント化、分析には使用できません。<ul><li>最大 10 個のフィルターを作成できます。</li><li> フィルターの変更は、変更後に取り込まれた新しいデータにのみ適用され、以前に取り込まれたデータに遡って影響を与えたり、過去のバックフィルをトリガーしたりすることはありません。</li></ul>"
-
->[!CONTEXTUALHELP]
->id="connection_eventdataset_rowfilter_field"
->title="フィールド"
->abstract="条件に使用するデータセットのフィールドをSelectします。 任意のタイプの任意のフィールドを使用できます。"
-
->[!CONTEXTUALHELP]
->id="connection_eventdataset_rowfilter_operator"
->title="条件"
->abstract="演算子を選択します。 演算子は、選択したフィールドを値に対して検証するために使用されます。"
-
->[!CONTEXTUALHELP]
->id="connection_eventdataset_rowfilter_values"
->title="値"
->abstract="1 つ以上の値を入力します。 正確な文字列値が使用されます。 値を区切るにはコンマを使用します。 各コンマ区切り値は一意と見なされ、条件に含まれます。"
 
 イベントデータセットの特定の設定は、接続のタイプによって異なります。
 
@@ -791,43 +770,67 @@ ht-degree: 86%
 
 ##### 行フィルタリングを有効にする
 
+>[!CONTEXTUALHELP]
+>id="connection_eventdataset_rowfilter"
+>title="行フィルタリングを有効にする"
+>abstract="行フィルターは、Customer Journey Analytics に取り込むイベントを決定します。 一致するイベントのみが取り込まれます。その他はすべて永続的に除外され、レポート、セグメンテーション、分析に使用できません。<ul><li>最大 10 個のフィルターを作成できます。</li><li> 条件の変更は新しいデータにのみ適用され、過去に取り込まれたデータや過去のバックフィルのトリガーには過去にさかのぼって影響しません。</li></ul>"
+
+>[!CONTEXTUALHELP]
+>id="connection_eventdataset_rowfilter_field"
+>title="フィールド"
+>abstract="条件に使用するデータセットのフィールドをSelectします。 任意のタイプの任意のフィールドを使用できます。"
+
+>[!CONTEXTUALHELP]
+>id="connection_eventdataset_rowfilter_operator"
+>title="条件"
+>abstract="演算子を選択します。 演算子は、選択したフィールドを値に対して検証するために使用されます。"
+
+>[!CONTEXTUALHELP]
+>id="connection_eventdataset_rowfilter_values"
+>title="値"
+>abstract="1 つ以上の値を入力します。 正確な文字列値が使用されます。 値を区切るにはコンマを使用します。 各コンマ区切り値は一意と見なされ、条件に含まれます。"
+
+行フィルタリングは、イベントデータセットから取り込まれるデータ量を制限します。これにより、レポートと分析のためにCustomer Journey Analytics イベントコンテナで使用可能なデータが制限されます。 イベントデータセットの特定のデータをCustomer Journey Analyticsで使用しない場合は、行のフィルタリングを検討してください。
+
 {{release-limited-testing-section}}
 
 Customer Journey Analyticsに取り込むイベントを判断するには、行のフィルタリングを有効にします。 条件に一致するイベントのみが取り込まれます。 その他のイベントはすべて永続的に除外され、Customer Journey Analyticsでのレポート、セグメント化、分析には使用できません。
 
 * 最大10件の条件を作成できます。
-* 行フィルタリングの条件の変更は、変更後に取り込まれた新しいデータにのみ適用され、以前に取り込まれたデータに過去にさかのぼって影響したり、過去のバックフィルをトリガーしたりすることはありません。
+* 行フィルタリングの条件の変更は、変更後に取り込まれた新しいデータにのみ適用され、過去のデータや過去のバックフィルのトリガーには影響しません。
 
 >[!CAUTION]
 >
 >行のフィルタリングを慎重に使用します。 取り込み中に除外された行は、フィルターを削除して復元できません。 除外された履歴データを回復するには、完全なバックフィルが必要です。
 >
 
+行のフィルタリングを有効にするには、**[!UICONTROL 行のフィルタリングを有効にする]**&#x200B;を選択します。 次に、条件を追加、変更、結合および削除できます。
+
+![行のフィルタリングを有効にする](./assets/enable-row-filtering.png)
+
+* 条件を追加するには：
+
+  1. Select ![AddCircle](/help/assets/icons/AddCircle.svg) **[!UICONTROL 条件を追加]**。
+  1. 条件の詳細を指定します。
+     1. イベントデータからフィールドを選択するには、**[!UICONTROL フィールド]** ドロップダウンメニューを使用します。 イベントデータセットに関連付けられたスキーマで定義されているすべてのフィールドを選択できます。
+     1. オペレーターを選択するには、**[!UICONTROL オペレーター]** ドロップダウンメニューを使用します。 次のいずれかを選択できます。
+        * **[!UICONTROL が]**&#x200B;に等しい。 選択したフィールドが指定した値に等しい行を含めます。
+        * **[!UICONTROL が]**&#x200B;のいずれかに等しい。 選択したフィールドが指定した値のいずれかに等しい行を含めます。
+        * **[!UICONTROL は]**&#x200B;と等しくありません。 選択したフィールドが指定した値と等しくない行を含めます。
+        * **[!UICONTROL はいずれも]**&#x200B;と等しくありません。 選択したフィールドが指定した値と等しくない行を含めます。
+     1. 1 つ以上の値を入力します。 正確な文字列値が使用されます。 値を区切るには、コンマ （`,`）を使用します。 各コンマ区切り値は一意と見なされ、条件に含まれます。 緑の![&#x200B; チェックマーク &#x200B;](/help/assets/icons/Checkmark.svg)は、有効な入力を示します。
+
+* 条件を削除するには：
+
+  * 条件内のSelect ![CrossSize300](/help/assets/icons/CrossSize300.svg)。
+
+* 条件を組み合わせるには：
+
+  * 追加の各条件は、演算子&#x200B;**[!UICONTROL AND]**&#x200B;または&#x200B;**[!UICONTROL OR]**&#x200B;を使用して前の条件に結合されます。 値を切り替えるには、演算子をSelectします。
+
 接続を保存すると、任意のイベントデータセットに対して有効になっている行フィルタリングが、その時点から取り込まれた新しい行に適用されます。 Customer Journey Analyticsに既に取り込まれている現在の取り込み行は更新されません。
 
 既存の取り込まれた履歴データは、自動的には再処理されません。 行のフィルタリング条件を履歴データに適用する必要がある場合は、データセットのバックフィルが必要です。 現時点では、過去のバックフィルにはエンジニアリングの支援が必要であり、お客様は過去のバックフィルを直接開始することはできません。
-
-
-![行のフィルタリングを有効にする](./assets/enable-row-filtering.png)
-条件を追加するには：
-
-1. Select ![AddCircle](/help/assets/icons/AddCircle.svg) **[!UICONTROL 条件を追加]**。
-1. 条件の詳細を指定します。
-   1. イベントデータからフィールドを選択するには、**[!UICONTROL フィールド]** ドロップダウンメニューを使用します。 イベントデータセットに関連付けられたスキーマで定義されているすべてのフィールドを選択できます。
-   1. オペレーターを選択するには、**[!UICONTROL オペレーター]** ドロップダウンメニューを使用します。 次のいずれかを選択できます。
-      * **[!UICONTROL が]**&#x200B;に等しい。 選択したフィールドが指定した値に等しい行を含めます。
-      * **[!UICONTROL が]**&#x200B;のいずれかに等しい。 選択したフィールドが指定した値のいずれかに等しい行を含めます。
-      * **[!UICONTROL は]**&#x200B;と等しくありません。 選択したフィールドが指定した値と等しくない行を含めます。
-      * **[!UICONTROL はいずれも]**&#x200B;と等しくありません。 選択したフィールドが指定した値と等しくない行を含めます。
-   1. 1 つ以上の値を入力します。 正確な文字列値が使用されます。 値を区切るには、コンマ （`,`）を使用します。 各コンマ区切り値は一意と見なされ、条件に含まれます。 緑の![&#x200B; チェックマーク &#x200B;](/help/assets/icons/Checkmark.svg)は、有効な入力を示します。
-
-条件を削除するには：
-
-* 条件内のSelect ![CrossSize300](/help/assets/icons/CrossSize300.svg)。
-
-条件を組み合わせるには：
-
-* 追加の各条件は、演算子&#x200B;**[!UICONTROL AND]**&#x200B;または&#x200B;**[!UICONTROL OR]**&#x200B;を使用して前の条件に結合されます。 値を切り替えるには、演算子をSelectします。
 
 #### Profile データセット
 
@@ -998,7 +1001,7 @@ Customer Journey Analyticsに取り込むイベントを判断するには、行
 
 ![接続マップ](assets/connectionmap.png)
 
-このマップは、接続をどのように定義したかをより深く理解するのに役立ちます。 また、コンテナと識別子を使用して、イベント、プロファイル、ルックアップ、概要データセット間の関係を設定する方法も必要です。
+このマップは、接続をどのように定義したかを理解するのに役立ちます。 また、コンテナと識別子を使用して、イベント、プロファイル、ルックアップ、概要データセット間の関係を設定する方法も必要です。
 
 
 ## ルックアップキーおよびルックアップ値としての数値フィールドの使用 {#numeric}
