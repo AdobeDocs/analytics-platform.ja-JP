@@ -18,15 +18,15 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: d506cd3cb3024b970e4ef8af2fcd5be7d5ea3016
+source-git-commit: f0d52263c41937e480bca0da7f5884c49c3fec11
 workflow-type: tm+mt
-source-wordcount: '2073'
-ht-degree: 9%
+source-wordcount: '2077'
+ht-degree: 8%
 ---
 
 # 行列ビジュアライゼーションの設定
 
-マトリックスのビジュアライゼーションは、2つのディメンションのディメンション項目の重なり合いや相関関係を示す値のグリッドです。 各セルには、行のディメンション項目と列のディメンション項目との交点が表示されます。
+マトリックスのビジュアライゼーションは、2つのディメンションのディメンション項目の重なり合いや相関関係を示す値のグリッドです。 各セルには、行ディメンション項目と列ディメンション項目の交点が表示されます。
 
 ![行列の可視化](assets/matrix-overview.png)
 
@@ -46,15 +46,15 @@ ht-degree: 9%
 
    または
 
-   [&#x200B; ビジュアライゼーションの概要](/help/analysis-workspace/visualizations/freeform-analysis-visualizations.md)の「[&#x200B; ビジュアライゼーションをパネル &#x200B;](/help/analysis-workspace/visualizations/freeform-analysis-visualizations.md#add-visualizations-to-a-panel)に追加」セクションで説明されている方法で、行列ビジュアライゼーションを追加します。
+   [ ビジュアライゼーションの概要](/help/analysis-workspace/visualizations/freeform-analysis-visualizations.md)の「[ ビジュアライゼーションをパネル ](/help/analysis-workspace/visualizations/freeform-analysis-visualizations.md#add-visualizations-to-a-panel)に追加」セクションで説明されている方法で、行列ビジュアライゼーションを追加します。
 
    <!-- add screenshot of the Matrix configuration fields -->
 
-1. 次の情報を指定して、行列のビジュアライゼーションを設定します。 設定の例については、[&#x200B; マトリックスの概要](/help/analysis-workspace/visualizations/matrix/matrix.md)の[潜在的なインサイト &#x200B;](/help/analysis-workspace/visualizations/matrix/matrix.md#potential-insights)を参照してください。
+1. 次の情報を指定して、行列のビジュアライゼーションを設定します。 設定の例については、[ マトリックスの概要](/help/analysis-workspace/visualizations/matrix/matrix.md)の[潜在的なインサイト ](/help/analysis-workspace/visualizations/matrix/matrix.md#potential-insights)を参照してください。
 
    | フィールド | 関数 |
    |---------|----------|
-   | [!UICONTROL **行列タイプ**] | マトリックスのビジュアライゼーションに重複カウントまたは相関強度が表示されているかどうか。 一部の設定は、1つのタイプでのみ使用できます。<ul><li>[!UICONTROL **重複数**]：各セルは、選択した指標の値として、行ディメンション項目と列ディメンション項目の重複量を示します。</li><li>[!UICONTROL **相関強度**]：各セルは、行ディメンション項目と列ディメンション項目の選択した指標が時間の経過とともにどの程度密接に推移しているかを示します。</li></ul><p>詳しくは、[重複数と相関強度について](#understand-overlap-count-and-correlation-strength)を参照してください。</p><!-- FOLLOW-UP: Placeholder. The field name, its options, its position in the build settings, and the default type are TBD. --> |
+   | [!UICONTROL **行列タイプ**] | マトリックスのビジュアライゼーションに重複カウントまたは相関強度が表示されているかどうか。 一部の設定は、1つのタイプでのみ使用できます。<ul><li>[!UICONTROL **重複数**]：各セルは、選択した指標の値として、行ディメンション項目と列ディメンション項目の重複量を示します。</li><li>[!UICONTROL **相関強度**]：各セルは、選択した指標に対して、行ディメンション項目と列ディメンション項目のトレンドが時間の経過とともにどの程度密接に関連しているかを示します。</li></ul><p>詳しくは、[重複数と相関強度について](#understand-overlap-count-and-correlation-strength)を参照してください。</p><!-- FOLLOW-UP: Placeholder. The field name, its options, its position in the build settings, and the default type are TBD. --> |
    | [!UICONTROL **行ディメンション**] | 項目が行列の行として表示されるディメンション。 |
    | [!UICONTROL **列ディメンション**] | 項目が行列の列として表示されるディメンション。 <p>行ディメンションと列ディメンションの両方に同じディメンションを選択した場合、行列のビジュアライゼーションはディメンション項目を互いに比較します。 例えば、両方のディメンションが&#x200B;_デバイスタイプ_&#x200B;の場合、各セルには、2つのデバイスタイプ（_携帯電話_&#x200B;や&#x200B;_タブレット_&#x200B;など）の重複または相関関係が表示されます。 対角線上と対角線下の値は互いにミラーされます。</p> |
    | [!UICONTROL **指標**] | 行ディメンション項目と列ディメンション項目の組み合わせについて、各セルが示す指標。<ul><li>**重複数：**&#x200B;指標は、行ディメンション項目と列ディメンション項目の両方を持つユーザー、セッション、またはイベント（コンテナによって異なります）に対して計算されます。 個人またはセッションコンテナでは、他のディメンション項目を含むイベントを含め、これらの人物またはセッションからのすべてのイベントが含まれます。 ユーザーまたはセッション自体をカウントするには、_ユーザー_&#x200B;または&#x200B;_セッション_&#x200B;を選択します。</li><li>**相関強度：**&#x200B;指標は、ディメンション項目ごとに経時的にトレンド化されます。</li></ul><p>詳しくは、[重複数と相関強度について](#understand-overlap-count-and-correlation-strength)を参照してください。</p> |
@@ -62,7 +62,7 @@ ht-degree: 9%
 
 1. （オプション）行または列として表示されるディメンション項目を選択します。 デフォルトでは、マトリックスのビジュアライゼーションには、選択した指標の値が最も高いディメンション項目が表示されます。 代わりに特定のディメンション項目を表示するか、検索に一致するディメンション項目のみを表示するには：
 
-   1. [!UICONTROL **行ディメンション**]&#x200B;または&#x200B;[!UICONTROL **列ディメンション**] フィールドの横にある&#x200B;**フィルター** アイコン ![&#x200B; フィルター](/help/assets/icons/Filter.svg)をSelectします。 アイコンは、ディメンションを選択した後に表示されます。 _日_&#x200B;または&#x200B;_週_&#x200B;などの時間ディメンションでは使用できません。
+   1. [!UICONTROL **行ディメンション**] フィールドまたは&#x200B;[!UICONTROL **列ディメンション**] フィールドの横にある&#x200B;**フィルター** アイコン ![ フィルター](/help/assets/icons/Filter.svg)をSelectします。 アイコンは、ディメンションを選択した後に表示されます。 _日_&#x200B;または&#x200B;_週_&#x200B;などの時間ディメンションでは使用できません。
 
    1. [!UICONTROL **検索**] ダイアログで、[!UICONTROL **単語またはフレーズ**]&#x200B;に単語またはフレーズを入力します。
 
@@ -99,21 +99,21 @@ ht-degree: 9%
 >[!CONTEXTUALHELP]
 >id="cja_matrix_overlap_correlation"
 >title="重複カウントと相関の強さの比較"
->abstract="<p>**重複数**&#x200B;は、行ディメンション項目と列ディメンション項目の両方を持つ人物、セッション、またはイベント （コンテナによって異なります）に対して選択した指標の値です。 人物やセッションの場合は、これらの2つのディメンション項目を持つイベントだけでなく、すべてのイベントが含まれます。</p><p>**相関の強さ**&#x200B;は、2 つのディメンション項目の指標が時間の経過と共にどの程度連動して推移するかを示す -1 から +1 までの線形相関です。 値が +1 の場合は一緒に上昇および下降することを意味し、0 の場合は関係がないことを意味し、-1 の場合は反対方向に移動することを意味します。 相関の強さは重複とは別に計算されるので、重複がほとんどないディメンション項目でも強い相関を持つ場合があります。</p>"
+>abstract="<p>**重複数**&#x200B;は、行ディメンション項目と列ディメンション項目の両方を持つ人物、セッション、またはイベント （コンテナによって異なります）に対して選択した指標の値です。 人物やセッションの場合は、これらの2つのディメンション項目を持つイベントだけでなく、すべてのイベントが含まれます。</p><p>**相関強度**&#x200B;は、2つのディメンション項目が指標の時間の経過とともにどの程度密接に動くかを示す–1から+1までの線形相関関係です。 値が +1 の場合は一緒に上昇および下降することを意味し、0 の場合は関係がないことを意味し、-1 の場合は反対方向に移動することを意味します。 相関の強さは重複とは別に計算されるので、重複がほとんどないディメンション項目でも強い相関を持つ場合があります。</p>"
 
 <!-- markdownlint-enable MD034 -->
 
-[行列ビジュアライゼーション &#x200B;](#build-a-matrix-visualization)を作成する場合、[!UICONTROL **行列タイプ**] フィールドで重複数または相関強度を表示するかどうかを選択します。
+[行列ビジュアライゼーション ](#build-a-matrix-visualization)を作成する場合、[!UICONTROL **行列タイプ**] フィールドで重複数または相関強度を表示するかどうかを選択します。
 
 * [!UICONTROL **重複数**]：選択したコンテナ内で、各列ディメンション項目を持つ各行ディメンション項目に対して、どの程度の重複が存在するかを示します。 各セルには、行ディメンション項目と列ディメンション項目の両方を持つ人物、セッション、またはイベント（コンテナによって異なります）に対して選択した指標の値が表示されます。 個人またはセッションコンテナでは、他のディメンション項目を含むイベントを含め、これらの人物またはセッションからのすべてのイベントが含まれます。 重複としてカウントするユーザー、セッション、またはイベントを変更するには、[!UICONTROL **コンテナ**]&#x200B;設定を変更します。 詳しくは、[行列ビジュアライゼーションの作成](#build-a-matrix-visualization)を参照してください。
 
-* [!UICONTROL **相関強度**]：各行ディメンション項目と各列ディメンション項目に対して選択した指標が、パネルの日付範囲でどの程度密接に移動するかを、-1 ～ +1の線形相関関係として示します。 値+1は、2つのディメンション項目が常に一緒に上昇して落下することを意味し、0は関係がないことを意味し、-1は常に逆方向に移動することを意味します。 相関強度は重ね合わせとは別に計算されるので、重なり合いが少ないディメンション項目でも強い相関関係を持つことができます。<!-- SME CHECK: Confirm that the linear correlation is Pearson. -->
+* [!UICONTROL **相関強度**]：各行ディメンション項目と各列ディメンション項目が、選択した指標のパネルの日付範囲をどの程度近く移動するかを、-1 ～ +1の線形相関関係で示します。 値+1は、2つのディメンション項目が常に一緒に上昇して落下することを意味し、0は関係がないことを意味し、-1は常に逆方向に移動することを意味します。 相関強度は重ね合わせとは別に計算されるので、重なり合いが少ないディメンション項目でも強い相関関係を持つことができます。<!-- SME CHECK: Confirm that the linear correlation is Pearson. -->
 
   相関関係は、[!UICONTROL **相関精度**]&#x200B;設定で選択された時間粒度を使用して計算されます。これにより、結果に影響が出る可能性があります。 例えば、日次データは通常、月次データよりも変動するので、同じ2つのディメンション項目では、日次の精度に対する相関関係が弱く、月次の精度に対する相関関係が強くなる場合があります。 デフォルトでは、粒度はパネルの日付範囲に基づいているため、日付範囲を変更すると相関強度も変更されます。 相関関係を異なる精度で表示するには、[!UICONTROL **相関精度**]&#x200B;設定を変更します。 詳しくは、[行列の設定の編集](#edit-the-matrix-settings)を参照してください。
 
 マトリックスのビジュアライゼーションの右上隅にある凡例には、カラースケールが表示されます。重なりカウントの場合は低から高、相関強度の場合は負（–1）から正（+1）です。
 
-設定の例については、[&#x200B; マトリックスの概要](/help/analysis-workspace/visualizations/matrix/matrix.md)の[潜在的なインサイト &#x200B;](/help/analysis-workspace/visualizations/matrix/matrix.md#potential-insights)を参照してください。
+設定の例については、[ マトリックスの概要](/help/analysis-workspace/visualizations/matrix/matrix.md)の[潜在的なインサイト ](/help/analysis-workspace/visualizations/matrix/matrix.md#potential-insights)を参照してください。
 
 ## インサイトの表示
 
@@ -135,7 +135,7 @@ ht-degree: 9%
 
 行列の設定を編集するには：
 
-1. 行列ビジュアライゼーションで、ビジュアライゼーションの上部にある字幕の横にある![編集](/help/assets/icons/Edit.svg)を選択します。 サブタイトルには、指標やディメンションなどの現在の設定が要約されます。
+1. マトリックス ビジュアライゼーションで、ビジュアライゼーションの上部にある字幕の横にある&#x200B;**編集** アイコン ![編集](/help/assets/icons/Edit.svg)を選択します。 サブタイトルには、指標やディメンションなどの現在の設定が要約されます。
 
 1. [行列ビジュアライゼーションの作成](#build-a-matrix-visualization)で説明されているいずれかの設定を変更します。
 
@@ -145,7 +145,7 @@ ht-degree: 9%
 
 ## トレンドデータの表示
 
-[行のビジュアライゼーション &#x200B;](/help/analysis-workspace/visualizations/line.md)で、セルの傾向データを表示できます。 線のビジュアライゼーションは、選択した指標がパネルの日付範囲でどのように変化するかを示します。 表示される行は、行列が[重複数または相関強度](#understand-overlap-count-and-correlation-strength)を示すかどうかに応じて異なります。
+[行のビジュアライゼーション ](/help/analysis-workspace/visualizations/line.md)で、セルの傾向データを表示できます。 線のビジュアライゼーションは、選択した指標がパネルの日付範囲でどのように変化するかを示します。 表示される行は、行列が[重複数または相関強度](#understand-overlap-count-and-correlation-strength)を示すかどうかに応じて異なります。
 
 トレンドデータを表示するには：
 
@@ -163,9 +163,9 @@ ht-degree: 9%
 
 ## ベンのビジュアライゼーションで重複を表示する
 
-[&#x200B; ベン ビジュアライゼーション &#x200B;](/help/analysis-workspace/visualizations/venn.md)では、行ディメンション項目とセルの列ディメンション項目の重なりを表示できます。
+[ ベン ビジュアライゼーション ](/help/analysis-workspace/visualizations/venn.md)では、行ディメンション項目とセルの列ディメンション項目の重なりを表示できます。
 
-行列のビジュアライゼーションまたはベンのビジュアライゼーションを使用するタイミングについて詳しくは、[行列の概要](/help/analysis-workspace/visualizations/matrix/matrix.md)の行列、フリーフォームテーブル、ベンまたは散布図のビジュアライゼーション [&#128279;](/help/analysis-workspace/visualizations/matrix/matrix.md#choose-between-matrix-freeform-table-venn-or-scatter-visualizations)を参照してください。
+行列のビジュアライゼーションまたはベンのビジュアライゼーションを使用するタイミングについて詳しくは、[行列の概要](/help/analysis-workspace/visualizations/matrix/matrix.md)の行列、フリーフォームテーブル、ベンまたは散布図のビジュアライゼーション ](/help/analysis-workspace/visualizations/matrix/matrix.md#choose-between-matrix-freeform-table-venn-or-scatter-visualizations)を参照してください。[
 
 ベンのビジュアライゼーションでオーバーラップを表示するには：
 
@@ -201,7 +201,7 @@ ht-degree: 9%
 
 1. Select [!UICONTROL **Create segment**].
 
-   セグメントビルダーが表示されます。 [!UICONTROL **定義**] セクションでは、選択したセルの行ディメンション項目と列ディメンション項目に基づいてセグメント定義が作成されます。
+   セグメントビルダーが開きます。 [!UICONTROL **定義**] セクションでは、選択したセルの行ディメンション項目と列ディメンション項目に基づいてセグメント定義が作成されます。
 
 1. セグメントのタイトルを指定し、その他の変更を行います。 セグメントの作成について詳しくは、[セグメントビルダー](/help/components/segments/seg-builder.md)を参照してください。
 
