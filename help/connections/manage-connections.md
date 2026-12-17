@@ -6,6 +6,7 @@ exl-id: 0a87518c-3608-44ad-b5e3-976f97560433
 solution: Customer Journey Analytics
 feature: Connections
 role: Admin
+hold: true
 autotag-review: '2026-05-19T08:50:02.853Z'
 TQID: 'https://experienceleague.adobe.com/iJ5jp3wtWSrJzCnJqIceIHwwLideF-U2puXvit5GFac'
 product_v2:
@@ -35,10 +36,10 @@ topic_v2:
     internal-label: Insights
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 06501e010875aa3838948e7b977f85b508f66299
+source-git-commit: 04c2753d654733b9f66f5bf58385d3d51dc3b994
 workflow-type: tm+mt
-source-wordcount: '7127'
-ht-degree: 86%
+source-wordcount: '7300'
+ht-degree: 83%
 ---
 # 接続の管理 {#manage-connections}
 
@@ -71,9 +72,9 @@ ht-degree: 86%
 
 **[!UICONTROL リスト]**&#x200B;インターフェイスは、接続のデフォルトのインターフェイスです。 選択されていない場合は、「**[!UICONTROL リスト]**」タブを選択してインターフェイスにアクセスします。
 
-**[!UICONTROL リスト]**&#x200B;インターフェイスには、使用可能なすべての接続のテーブルが表示されます。
+**[!UICONTROL リスト]**インターフェイスには、使用可能なすべての接続のテーブルが表示されます。
 △
-![&#x200B; リストビュー](assets/list-view.png)
+![ リストビュー](assets/list-view.png)
 
 テーブルでは、次の列またはアイコンを使用できます。
 
@@ -102,7 +103,7 @@ ht-degree: 86%
 
 ### 接続を絞り込む
 
-接続のリストにフィルターを適用するには、![&#x200B; フィルター](/help/assets/icons/Filter.svg)を選択します。 次のフィルターオプションから選択します。
+接続のリストにフィルターを適用するには、![ フィルター](/help/assets/icons/Filter.svg)を選択します。 次のフィルターオプションから選択します。
 
 | フィルターオプション | 説明 |
 |---------|----------|
@@ -113,7 +114,7 @@ ht-degree: 86%
 | **[!UICONTROL CJA で使用]** | 「**[!UICONTROL オン]**」を選択すると、Customer Journey Analytics での使用が有効になっている接続のみが表示されます。 「**[!UICONTROL オフ]**」を選択すると、Customer Journey Analytics での使用がまだ有効になっていない接続のみが表示されます。 |
 | **[!UICONTROL 統合]** | 選択した統合を持つ接続のみが表示されます。 |
 
-「![&#x200B; フィルター](/help/assets/icons/Filter.svg) **[!UICONTROL フィルターを非表示]**」を選択して、フィルターペインを非表示にします。
+Select ![ フィルター](/help/assets/icons/Filter.svg) **[!UICONTROL フィルター]**&#x200B;を非表示にして、フィルターペインを非表示にします。
 
 ### 接続の編集
 
@@ -305,7 +306,7 @@ Customer Journey Analytics から接続を削除するには：
 | **[!UICONTROL 前回追加した日時]** | 接続に追加された最新のバッチのタイムスタンプ。 |
 | **[!UICONTROL データソースタイプ]** | ソースタイプ。 データセットを接続に追加する際に、ソースタイプを定義します。 |
 | **[!UICONTROL データセットタイプ]** | [データセットタイプ](create-connection.md#dataset-types)。 タイプには、**[!UICONTROL イベント]**、**[!UICONTROL プロファイル]**、**[!UICONTROL ルックアップ]**、**[!UICONTROL 概要]**&#x200B;を指定できます。 アドホックまたはリレーショナルデータセットは、**[!UICONTROL （Adhoc）]**&#x200B;または&#x200B;**[!UICONTROL （Relational）]**&#x200B;によって識別されます。 例えば、**[!UICONTROL イベント （アドホック）]**&#x200B;や&#x200B;**[!UICONTROL ルックアップ（リレーショナル）]**&#x200B;などです。 |
-| **[!UICONTROL ステッチ]** | 接続UI[&#128279;](/help/stitching/use-stitching-ui.md)でデータセットのステッチが[有効になっている場合、値は&#x200B;**[!UICONTROL true]**&#x200B;です。 それ以外の場合、値は&#x200B;**[!UICONTROL false]**&#x200B;です。 ステッチ プロシージャ &#x200B;](/help/stitching//use-stitching.md)に対する リクエストの結果であるステッチされたデータセットは、このテーブルでステッチされたものとして識別されず、デフォルトでは&#x200B;**[!UICONTROL false]**&#x200B;の値を持ちます。 |
+| **[!UICONTROL ステッチ]** | 接続UI](/help/stitching/use-stitching-ui.md)でデータセットのステッチが[有効になっている場合、値は&#x200B;**[!UICONTROL true]**&#x200B;です。 それ以外の場合、値は&#x200B;**[!UICONTROL false]**&#x200B;です。 ステッチ プロシージャ ](/help/stitching//use-stitching.md)に対する[ リクエストの結果であるステッチされたデータセットは、このテーブルでステッチされたものとして識別されず、デフォルトでは&#x200B;**[!UICONTROL false]**&#x200B;の値を持ちます。 |
 | **[!UICONTROL スキーマ]** | データセットのベースとなる Experience Platform スキーマ。 |
 | **[!UICONTROL 新しいデータをインポート]** | データセットの新しいデータの読み込みのステータス： <p>![ステータス（緑色）](assets/status-green.svg) **[!UICONTROL _x _オン]**：データセットが新しいデータを読み込むように設定されている場合。<p>![ステータス（グレー）](assets/status-gray.svg) **[!UICONTROL _x オフ_]**：データセットが新しいデータを読み込むように設定されていない場合。 |
 | **[!UICONTROL データセットを変換]** | 適用可能な B2B ルックアップデータセットの変換ステータス。 詳しくは、[B2B ルックアップ用にデータセットを変換](transform-datasets-b2b-lookups.md)を参照してください。<p>![ステータス（緑色）](assets/status-green.svg) **[!UICONTROL _x _オン]**：変換に対して有効である適用可能なデータセットの場合。 <p>![ステータス（グレー）](assets/status-gray.svg) **[!UICONTROL _x オフ_]**：変換に対して有効でない適用可能なデータセットの場合。<p>**[!UICONTROL 該当なし]**：変換に対して適用可能でない他のすべてのデータセットの場合。 |
@@ -346,13 +347,13 @@ Customer Journey Analytics から接続を削除するには：
 
 | 詳細 | 説明 |
 | --- | --- |
-| [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/ja/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}<br/>**[!UICONTROL グローバルアカウント ID &#x200B;]** | 接続のグローバルアカウント ID として指定した ID。 グローバルアカウントコンテナが設定されているアカウントベースの接続にのみ適用できます。 |
-| [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/ja/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}<br/>**[!UICONTROL アカウント ID &#x200B;]** | 接続のアカウント ID として指定した ID。 グローバルアカウントコンテナが設定されていないアカウントベースの接続にのみ適用できます。 |
+| [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/ja/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}<br/>**[!UICONTROL グローバルアカウント ID ]** | 接続のグローバルアカウント ID として指定した ID。 グローバルアカウントコンテナが設定されているアカウントベースの接続にのみ適用できます。 |
+| [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/ja/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}<br/>**[!UICONTROL アカウント ID ]** | 接続のアカウント ID として指定した ID。 グローバルアカウントコンテナが設定されていないアカウントベースの接続にのみ適用できます。 |
 | **[!UICONTROL ユーザー ID]** | 接続のユーザー ID として指定した ID。 |
 | **[!UICONTROL キー]** | ルックアップデータセットに指定したキー。 |
 | **[!UICONTROL 一致するキー]** | ルックアップデータセットに指定した一致するキー。 |
 | **[!UICONTROL タイムスタンプ]** | イベントデータセットに定義されたタイムスタンプ。 |
-| **[!UICONTROL 使用可能なレコード]** | カレンダーを通じて選択された特定の期間に、このデータセットに対して取り込まれた行の合計数。 データが追加されると、レポートにデータが表示されるまでの待ち時間は発生しません。 ただし、最新の接続を作成すると、[遅延](https://experienceleague.adobe.com/ja/docs/analytics-platform/using/cja-overview/cja-b2c-overview/cja-faq)が発生します。 |
+| **[!UICONTROL 使用可能なレコード]** | カレンダーを通じて選択された特定の期間に、このデータセットに対して取り込まれた行の合計数。 データが追加されると、レポートにデータが表示されるまでの待ち時間は発生しません。 ただし、最新の接続を作成すると、[遅延](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-overview/cja-b2c-overview/cja-faq)が発生します。 |
 | **[!UICONTROL 追加されたレコード]** | 選択した日付範囲で接続に追加されたデータセットのレコード（行）の数。 |
 | **[!UICONTROL スキップされたレコード]** | 選択した日付範囲で接続のデータ転送中にスキップされたデータセットのレコード（行）の数。 |
 | **[!UICONTROL 追加されたバッチ]** | 接続に追加されたバッチ数。 |
@@ -469,22 +470,22 @@ Customer Journey Analytics から接続を削除するには：
 
 
 >[!CONTEXTUALHELP]
->id="connections_b2b_coreportablebpp"
+>id="connections_b2b_coreportablebusinessperson profiles"
 >title="コアビジネスユーザープロファイルレポート可能行数"
 >abstract="先月と比較した変化率を含む、今月の過去 13 か月にわたって使用可能なビジネスプロファイルレポート可能行の合計数。  例えば、2024年2月1日（PT）の数値は、2023年1月から 2024年1月までのイベントタイムスタンプで使用できる行の合計数を示します。"
 
 >[!CONTEXTUALHELP]
->id="connections_b2b_historicalreportablebpp"
+>id="connections_b2b_historicalreportablebusinessperson profiles"
 >title="履歴ビジネスプロファイルレポート可能行数"
 >abstract="先月と比較した変化率を含む、今月の 13 か月を超える期間で使用可能なビジネスプロファイルレポート可能行の合計数。 例えば、2024年2月1日（PT）の数値は、2023年1月より古いイベントタイムスタンプで使用できる行の合計数を示します。"
 
 >[!CONTEXTUALHELP]
->id="connections_breakdown_b2b_corereportablebpp"
+>id="connections_breakdown_b2b_corereportablebusinessperson profiles"
 >title="コアビジネスプロファイルレポート可能行数"
 >abstract="コアビジネスプロファイルレポート可能行数はスナップショット値であり、集計合計ではありません。 これらの値は、選択した日付範囲の最後の月に基づいて動的に更新されます。 値は、選択した月のスナップショットを反映します。"
 
 >[!CONTEXTUALHELP]
->id="connections_breakdown_b2b_historicalreportablebpp"
+>id="connections_breakdown_b2b_historicalreportablebusinessperson profiles"
 >title="履歴ビジネスプロファイルレポート可能行数"
 >abstract="履歴ビジネスプロファイルレポート可能行数はスナップショット値であり、集計合計ではありません。 これらの値は、選択した日付範囲の最後の月に基づいて動的に更新されます。 値は、選択した月のスナップショットを反映します。"
 
@@ -512,26 +513,25 @@ Customer Journey Analytics から接続を削除するには：
 
 権限を持つモジュールごとに、使用の詳細を含む折りたたみ可能なセクションを使用できます。
 
-### CJA 使用状況
+### Customer Journey Analytics 使用状況
 
-**[!UICONTROL CJAの使用状況]** インターフェイスでは、次の指標が使用されます。
+
+**[!UICONTROL Customer Journey Analyticsの使用状況]** インターフェイスでは、次の指標が使用されます。
 
 | Metric name | 説明 |
 |---|---|
-| **履歴のレポート可能な行数** | 13 か月より前の期間における行数。 |
-| **コアのレポート可能な行数** | 過去 13 か月間の行数。 |
+| **コアデータレポート行** | 過去 13 か月間の行数。 |
+| **拡張データ容量行** | 13か月を超える期間に使用可能な行数。 |
+| **取り込まれた行数** | 特定の期間に取り込まれる行数。 |
 | **コアデータ量** | ディスクに保存されているデータの合計量。 |
 | **平均行サイズ** | 取り込まれて保存されたデータの行ごとに消費されるストレージの平均量。 |
-| **取り込まれた行数** | 特定の期間に取り込まれた行数。 |
-| **レポート可能な行数** | 特定の期間の接続の一部として保持されるデータの行数。 |
-| **累積行数** | 特定の月までに取り込まれた行数。 |
 
 >[!NOTE]
 >
 >データは、2024年7月からコア、履歴、合計レコードについて収集されます。 より前の履歴データについては、アドビセールス担当者または販売店にお問い合わせください。
 >
 
-**[!UICONTROL CJAの使用状況]** インターフェイスは、次の2つのパネルで構成されています。
+**[!UICONTROL Customer Journey Analyticsの使用状況]** インターフェイスは、次の2つのパネルで構成されています。
 
 * 次の項目を表示する&#x200B;**[!UICONTROL 主要使用状況指標]**&#x200B;パネル：
 
@@ -572,7 +572,7 @@ Customer Journey Analytics から接続を削除するには：
 
   **[!UICONTROL 詳細分類]**&#x200B;テーブルを使用すると、、接続別、データセット別別、サンドボックス別、タグ別に詳細な指標を表示できます。 データセット名はレポート期間中に変更される場合があるので、データセットは名前ではなく ID を使用してレポートされます。 不明なデータセットまたは接続は、ID を使用してレポートされます。
 
-  2024年9月より前の数か月間については、データはデータセットレベルで収集され、わかりやすくするために[!UICONTROL その他のデータセット]として表示されます。 2024年9月以降、データは詳細なデータセットレベルで収集され、[!UICONTROL その他のデータセット &#x200B;]は表示されなくなります。
+  2024年9月より前の数か月間については、データはデータセットレベルで収集され、わかりやすくするために[!UICONTROL その他のデータセット]として表示されます。 2024年9月以降、データは詳細なデータセットレベルで収集され、[!UICONTROL その他のデータセット ]は表示されなくなります。
 
   * 分類を変更するには、「**[!UICONTROL 表示別]**」と「**[!UICONTROL 分類別]**」の組み合わせを選択します。
 
@@ -583,7 +583,7 @@ Customer Journey Analytics から接続を削除するには：
     | **[!UICONTROL サンドボックス]** | **[!UICONTROL 接続]** |
     | **[!UICONTROL タグ]** | **[!UICONTROL 接続]** |
 
-  分類する月を選択できます。 **[!UICONTROL ブレークダウン月]**&#x200B;から月を選択します。
+  分類する月を選択できます。 **[!UICONTROL 内訳]**&#x200B;から1か月のSelect。
 
 
   +++
@@ -608,8 +608,8 @@ Customer Journey Analytics から接続を削除するには：
 
   * 2つの概要ビジュアライゼーション。前月の合計と割合の変化を表示します。
 
-    * **[!UICONTROL Core Analytics Core Reportable Rows]**。 先月と比較した変化率を含む、今月の過去 13 か月にわたって使用可能なコンテンツ分析の特定の行の合計数。  例えば、2024年2月1日（PT）の数値は、2023年1月から 2024年1月までのイベントタイムスタンプで使用できる行の合計数を示します。
-    * **毎月のContent Analytics行**。 レポートに使用できるコンテンツ分析行数を追跡します。 レポート可能行数とは、取り込まれた行数から、取り込み中にスキップおよび削除された行数を除いたものです。 レポート可能行数は、課金とデータ使用量の主要な指標として機能します。
+    * **[!UICONTROL Core Analytics コアのレポート対象行]**。 先月と比較した変化率を含む、今月の過去 13 か月にわたって使用可能なコンテンツ分析の特定の行の合計数。  例えば、2024年2月1日（PT）の数値は、2023年1月から 2024年1月までのイベントタイムスタンプで使用できる行の合計数を示します。
+    * **[!UICONTROL 毎月のContent Analytics行]**。 レポートに使用できるコンテンツ分析行数を追跡します。 レポート可能行数とは、取り込まれた行数から、取り込み中にスキップおよび削除された行数を除いたものです。 レポート可能行数は、課金とデータ使用量の主要な指標として機能します。
 
   * 過去13か月間の&#x200B;**[!UICONTROL Content Analytics Core Reportable Rows]**&#x200B;を表示する積み重ね縦棒ビジュアライゼーション。
 
@@ -621,7 +621,7 @@ Customer Journey Analytics から接続を削除するには：
 
   **[!UICONTROL 月間Content Analytics行]** サブパネルは、毎月システムに追加される月間Content Analytics レコードの合計数を測定し、insightにデータの増加と取り込み率を提供します。 サブパネルには、今月取り込まれた行数の合計数と前月からの変化の概要が表示されます。
 
-  ビジュアライゼーションのデータポイントにポインタを合わせると、詳細を含むポップアップが表示されます。 **[!UICONTROL 時間範囲]**&#x200B;を選択するか、![&#x200B; カレンダー](/help/assets/icons/Calendar.svg)を使用して時間範囲を選択できます。
+  ビジュアライゼーションのデータポイントにポインタを合わせると、詳細を含むポップアップが表示されます。 **[!UICONTROL 時間範囲]**&#x200B;を選択するか、![ カレンダー](/help/assets/icons/Calendar.svg)を使用して時間範囲を選択できます。
 
   +++
 
@@ -629,7 +629,7 @@ Customer Journey Analytics から接続を削除するには：
 
   **[!UICONTROL 詳細分類]**&#x200B;テーブルを使用すると、、接続別、データセット別別、サンドボックス別、タグ別に詳細な指標を表示できます。 データセット名はレポート期間中に変更される場合があるので、データセットは名前ではなく ID を使用してレポートされます。 不明なデータセットまたは接続は、ID を使用してレポートされます。
 
-  2024年9月より前の数か月間については、データはデータセットレベルで収集され、わかりやすくするために[!UICONTROL その他のデータセット]として表示されます。 2024年9月以降、データは詳細なデータセットレベルで収集され、[!UICONTROL その他のデータセット &#x200B;]は表示されなくなります。
+  2024年9月より前の数か月間については、データはデータセットレベルで収集され、わかりやすくするために[!UICONTROL その他のデータセット]として表示されます。 2024年9月以降、データは詳細なデータセットレベルで収集され、[!UICONTROL その他のデータセット ]は表示されなくなります。
 
   * 分類を変更するには、「**[!UICONTROL 表示別]**」と「**[!UICONTROL 分類別]**」の組み合わせを選択します。
 
@@ -640,40 +640,44 @@ Customer Journey Analytics から接続を削除するには：
     | **[!UICONTROL サンドボックス]** | **[!UICONTROL 接続]** |
     | **[!UICONTROL タグ]** | **[!UICONTROL 接続]** |
 
-  分類する月を選択できます。 **[!UICONTROL ブレークダウン月]**&#x200B;から月を選択します。
+  分類する月を選択できます。 **[!UICONTROL 内訳]**&#x200B;から1か月のSelect。
 
   +++
 
 
-### CJA B2B Edition 使用状況
+### Customer Journey Analytics B2B Edition 使用状況
 
-**[!UICONTROL CJA B2B editionの使用状況]** インターフェイスでは、次の指標が使用されます。
+**[!UICONTROL Customer Journey Analytics B2B editionの使用状況]** インターフェイスでは、次の指標が使用されます。
 
 | Metric name | 説明 |
 |---|---|
-| **Core Reportable BPP** | 当月の過去13か月間に利用可能なビジネスパーソン プロファイルのレポート可能な行の合計数。前月と比べてパーセンテージが変化しています。  例えば、2024年2月1日の数値は、2023年1月から2024年1月までのイベントタイムスタンプを持つ、使用可能な行の合計数を示します。 |
-| **履歴レポート可能なBPP** | 当月の13か月を超える期間に利用可能なビジネスパーソン プロファイルのレポート可能な行の合計数で、前月と比較してパーセンテージが変化します。 例えば、2024年2月1日（PT）の数値は、2023年1月より古いイベントタイムスタンプで使用できる行の合計数を示します。 |
+| **コアレポート可能なビジネスパーソンのプロファイル** | 当月の過去13か月間に利用可能なビジネスパーソン プロファイルのレポート可能な行の合計数。前月と比べてパーセンテージが変化しています。  例えば、2024年2月1日の数値は、2023年1月から2024年1月までのイベントタイムスタンプを持つ、使用可能な行の合計数を示します。 |
+| **過去の報告可能なビジネスパーソンのプロファイル** | 当月の13か月を超える期間に利用可能なビジネスパーソン プロファイルのレポート可能な行の合計数で、前月と比較してパーセンテージが変化します。 例えば、2024年2月1日（PT）の数値は、2023年1月より古いイベントタイムスタンプで使用できる行の合計数を示します。 |
+
+>[!IMPORTANT]
+>
+>報告されたビジネスパーソンのプロファイル番号は、各接続のビジネスパーソンのプロファイルの合計です。 ビジネスパーソンのプロファイルは、接続間で重複が排除されるのではなく、追加されます。
 
 >[!NOTE]
 >
 >データは、2024年7月からコア、履歴、合計レコードについて収集されます。 より前の履歴データについては、アドビセールス担当者または販売店にお問い合わせください。
 >
 
-**[!UICONTROL CJA B2B editionの使用状況]** インターフェイスは、次のサブパネルを表示する1つのパネルで構成されています。
+**[!UICONTROL Customer Journey Analytics B2B editionの使用状況]** インターフェイスは、次のサブパネルを表示する1つのパネルで構成されています。
 
-+++ Core Reportable BPP.
++++ 主要なレポート可能なビジネスパーソンのプロファイル：
 
-**[!UICONTROL Core Reportable BPP]** サブパネルは、毎月システムに追加されるCore Reportable Business Person プロファイル レコードの合計数を測定し、insightにデータの増加と取り込み率を提供します。 サブパネルには、今月取り込まれた行数の合計数と前月からの変化の概要が表示されます。
+**[!UICONTROL Core reportable business person profiles]** サブパネルは、毎月システムに追加されるCore reportable business person profile レコードの合計数を測定し、insightにデータの増加と取り込み率を提供します。 サブパネルには、今月取り込まれた行数の合計数と前月からの変化の概要が表示されます。
 
-ビジュアライゼーションのデータポイントにカーソルを合わせると、**[!UICONTROL Core Reportable BPP]**&#x200B;と&#x200B;**[!UICONTROL Historical Reportable BPP]**&#x200B;の両方に適用される詳細を含むポップアップが表示されます。 時間範囲を選択するには、![カレンダー](/help/assets/icons/Calendar.svg) を使用します。
+ビジュアライゼーションのデータポイントにカーソルを合わせると、**[!UICONTROL Core Reportable business person プロファイル]**&#x200B;と&#x200B;**[!UICONTROL Historical Reportable business person プロファイル]**&#x200B;の両方に適用される詳細を含むポップアップが表示されます。 時間範囲を選択するには、![カレンダー](/help/assets/icons/Calendar.svg) を使用します。
 
 +++
 
-+++ Historical Reportable BPP.
++++ 過去のレポート可能なビジネスパーソンのプロファイル：
 
-**[!UICONTROL Historical Reportable BPP]** サブパネルは、毎月システムに追加される月間Historical Reportable Business Person プロファイルレコードの合計数を測定し、insightにデータの増加と取り込み率を提供します。 サブパネルには、今月取り込まれた行数の合計数と前月からの変化の概要が表示されます。
+**[!UICONTROL 履歴レポート可能なビジネスパーソンのプロファイル]** サブパネルは、毎月追加される月別の履歴レポート可能なビジネスパーソンのプロファイルレコードの合計数を測定し、insightにデータの増加と取り込み率を提供します。 サブパネルには、今月取り込まれた行数の合計数と前月からの変化の概要が表示されます。
 
-ビジュアライゼーションのデータポイントにカーソルを合わせると、**[!UICONTROL Core Reportable BPP]**&#x200B;と&#x200B;**[!UICONTROL Historical Reportable BPP]**&#x200B;の両方に適用される詳細を含むポップアップが表示されます。 時間範囲を選択するには、![カレンダー](/help/assets/icons/Calendar.svg) を使用します。
+ビジュアライゼーションのデータポイントにカーソルを合わせると、**[!UICONTROL Core Reportable business person プロファイル]**&#x200B;と&#x200B;**[!UICONTROL Historical Reportable business person プロファイル]**&#x200B;の両方に適用される詳細を含むポップアップが表示されます。 時間範囲を選択するには、![カレンダー](/help/assets/icons/Calendar.svg) を使用します。
 
 +++
 
@@ -688,14 +692,31 @@ Customer Journey Analytics から接続を削除するには：
   | 「**[!UICONTROL 表示別]**」オプション | 「**[!UICONTROL 分類別]**」オプション |
   |---|---|
   | **[!UICONTROL 接続]** | **[!UICONTROL -]** および&#x200B;**[!UICONTROL データセット]** |
-  | **[!UICONTROL データセット]** | **[!UICONTROL -]** |
   | **[!UICONTROL サンドボックス]** | **[!UICONTROL 接続]** |
   | **[!UICONTROL タグ]** | **[!UICONTROL 接続]** |
 
-分類する月を選択できます。 **[!UICONTROL ブレークダウン月]**&#x200B;から月を選択します。
+分類する月を選択できます。 **[!UICONTROL 内訳]**&#x200B;から1か月のSelect。
 
 +++
 
+
+#### 接続のビジネスパーソンのプロファイルをレポート
+
+シンプルなレポートを使用して、Analysis Workspaceの1つの接続のおおよそのビジネスパーソンのプロファイルを取得できます。
+
+1. イベントフィルターを適用せずに、1つの接続のすべてのイベントを含むデータビューを使用します。
+1. フリーフォームテーブルを作成します。
+   1. **[!UICONTROL 月]** ディメンションを使用します。
+   1. **[!UICONTROL 人物]**&#x200B;指標を使用します。
+   1. データセット別のセグメント化を適用して、データセット別のビジネスパーソンのプロファイルを表示します。
+
+
+   ![1つの接続でビジネスパーソンのプロファイルについてレポートするWorkspace プロジェクト ](assets/report-bpp-connection.png)
+
+月次&#x200B;**[!UICONTROL 人物]**&#x200B;指標は、ビジネスパーソンのプロファイルと一致します。理由：
+
+* アカウントベースの接続では、データが取り込まれると、イベントデータセットに見つかったアカウントと人物のペアごとに一意のIDが作成されます。 このアカウントと人物のペアは、人物指標の人物IDとして使用されるものです。 個人IDが2つの異なるアカウントに関連付けられている場合、その個人は2人として扱われます。
+* Analysis Workspaceはイベント数のみをレポートし、Adobeの請求ではイベントデータセットのみが表示されます。
 
 ### ストリーミングメディア使用状況
 
@@ -729,7 +750,7 @@ Customer Journey Analytics から接続を削除するには：
 
   **[!UICONTROL 月次メディア開始]** サブパネルは、毎月システムに追加される月次メディア開始レコードの合計数を測定し、insightにデータの増加と取り込み率を提供します。 サブパネルには、今月取り込まれた行数の合計数と前月からの変化の概要が表示されます。
 
-  ビジュアライゼーションのデータポイントにポインタを合わせると、詳細を含むポップアップが表示されます。 **[!UICONTROL 時間範囲]**&#x200B;を選択するか、![&#x200B; カレンダー](/help/assets/icons/Calendar.svg)を使用して時間範囲を選択できます。
+  ビジュアライゼーションのデータポイントにポインタを合わせると、詳細を含むポップアップが表示されます。 **[!UICONTROL 時間範囲]**&#x200B;を選択するか、![ カレンダー](/help/assets/icons/Calendar.svg)を使用して時間範囲を選択できます。
 
   +++
 
@@ -748,7 +769,7 @@ Customer Journey Analytics から接続を削除するには：
     | **[!UICONTROL サンドボックス]** | **[!UICONTROL 接続]** |
     | **[!UICONTROL タグ]** | **[!UICONTROL 接続]** |
 
-  分類する月を選択できます。 **[!UICONTROL ブレークダウン月]**&#x200B;から月を選択します。
+  分類する月を選択できます。 **[!UICONTROL 内訳]**&#x200B;から1か月のSelect。
 
   +++
 
